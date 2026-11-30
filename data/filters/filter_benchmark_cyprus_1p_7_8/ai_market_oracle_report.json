@@ -3,15 +3,10 @@
     "headline": "Вылеты 09.12–21.12: цены стабильные, спешить с покупкой не нужно",
     "market_phase": "Спокойные цены (09.12–21.12)",
     "filter_title": "🇨🇾 Кипр • Эталон (1 взр • 7–8 дн)",
-    "charter_dynamics": "Ближайшие вылеты стартуют через 9 дн. (09.12), а дальний край охватывает даты до 21.12 (21 дн.). Вся подборка находится на стабильном уровне без резких скачков, средняя цена около 5,099 zł. Подборка живая и регулярно обновляется. Погода (Кипр): Самый теплый климат в Европе: днем +19..+23°C, солнце, море остывает медленно (+20..+21°C в ноябре). Отлично для прогулок, хайкинга и отдыха в качественных отелях.",
+    "charter_dynamics": "Ближайшие вылеты стартуют через 9 дн. (09.12), а дальний край охватывает даты до 21.12 (21 дн.). Вся подборка находится на стабильном уровне без резких скачков, средняя цена около 5,084 zł. Подборка живая и регулярно обновляется. Погода (Кипр): Самый теплый климат в Европе: днем +19..+23°C, солнце, море остывает медленно (+20..+21°C в ноябре). Отлично для прогулок, хайкинга и отдыха в качественных отелях.",
     "floor_status": "0 отелей (0.0%) сейчас отдают по минимальной цене за сезон.",
     "strategic_directive": "Спешить некуда, времени достаточно. За 10–14 дней до вылета на 09.12 начнут появляться первые скидки. Для дальних дат (21.12) сейчас имеет смысл бронировать только самые популярные отели, где быстро кончаются номера.",
     "key_anomalies": [
-      {
-        "type": "drop",
-        "title": "⚡ Резкий сброс: Mayfair Gardens",
-        "text": "Цена упала на 17% ниже обычного минимума (сейчас 3,429 zł). Туроператор может закрыть скидку в любой момент."
-      },
       {
         "type": "gem",
         "title": "💎 Скрытая жемчужина: Constantinos The Great Beach",
@@ -20,7 +15,7 @@
       {
         "type": "arbitrage",
         "title": "✈️ Разница вылетов: Katowice vs Gdańsk",
-        "text": "Вылет из Katowice в среднем на 1,795 zł дешевле, чем из Gdańsk"
+        "text": "Вылет из Katowice в среднем на 1,787 zł дешевле, чем из Gdańsk"
       }
     ],
     "synthesized_by": "Rule-Based Deterministic Engine (Offline)",
@@ -36,7 +31,7 @@
           "score": 120,
           "badge": "💎 Жемчужина 4.5★",
           "why_buy": "Высокий рейтинг 4.5★ по цене эконом-сегмента, хороший рейтинг 4.4★ (3,863 zł).",
-          "offer_url": "https://fly.pl/wycieczka/cypr,ayia-napa,protaras/constantinos-the-great/pR42L40ysKzvy4hTbf07vCAAogKxLStjnBqoJ58kxKH9351eom8FD9iHp4tlmkOyacrKEqBEVDQ1gw9dqz2AZIlx5QAVjUAWABagJBSXIdHBGtPKsEmpwYuQQBGP29LBuCtD8B99mk_gEBEmMFsNxh/?operator=ECCX&adults=1&objectId=5323&durationFrom=7&durationTo=8&departureDate=2026-12-09&returnDate=2026-12-16&departureLocation=Gda%C5%84sk&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+          "offer_url": "https://fly.pl/wycieczka/cypr,ayia-napa,protaras/constantinos-the-great/pR42L40ysKzvy4hTbf07vCAAogKxLStjnBqoJ58kxKH9351eom8FD9iHp4tlmkOyacrKEqBEVDQ1gwnaq22AZIlx5QAVjIAWABagJBSXIdHBGtPKsEmpwYuQQBGP29LBuCtD8B99mk_gEBEmNG28KE/?operator=ECCX&adults=1&objectId=5323&durationFrom=7&durationTo=8&departureDate=2026-12-09&returnDate=2026-12-16&departureLocation=Gda%C5%84sk&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
         },
         {
           "hotel_name": "St. George Beach Hotel & Spa Resort",
@@ -51,14 +46,32 @@
   },
   "hotel_dossiers": {
     "Acapulco Resort": {
-      "verdict": "WAIT",
-      "badge_text": "🟡 ПОДОЖДАТЬ",
-      "rationale": "Отель сейчас стоит 4,149 zł — это обычная базовая цена за сезон (медиана 3,929 zł).",
-      "risk_assessment": "Цена не снижена, туроператор пока не давал скидок на эти даты.",
-      "action_advice": "Спешить не нужно: добавьте в Избранное (☆) и подождите приближения вылета.",
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 4,149 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
       "booking_window_class": "late",
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-9.",
+      "fair_price_badge": "🔥 −18% к равным комфорт 4★",
+      "fair_price_class": "fair-underpriced",
+      "fair_price_tip": "Цена на 18% ниже медианы равных отелей сегмента комфорт 4★ (5,059 zł) и не превышает обычную цену отеля (4,149 zł).",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": null
+    },
+    "Aquamare Beach & Spa": {
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 5,059 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-14.",
       "fair_price_badge": "",
       "fair_price_class": "",
       "fair_price_tip": "",
@@ -68,43 +81,18 @@
       "flash_drop_tip": "",
       "dupe_suggestion": null
     },
-    "Aquamare Beach & Spa": {
-      "verdict": "OVERPRICED",
-      "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 5,089 zł на 43% выше обычной средней цены этого отеля (3,571 zł).",
-      "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
-      "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
-      "booking_window_badge": "",
-      "booking_window_class": "late",
-      "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-12.",
-      "fair_price_badge": "⚠️ Дороже обычного",
-      "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +0% отличается от сопоставимых отелей сегмента комфорт 4★ (5,089 zł) или превышает историческую норму отеля (3,571 zł).",
-      "gem_badge": "",
-      "gem_tip": "",
-      "flash_drop_badge": "",
-      "flash_drop_tip": "",
-      "dupe_suggestion": {
-        "hotel_name": "Constantinos The Great Beach",
-        "price": 3863.0,
-        "savings": 1226.0,
-        "savings_pln": 1226.0,
-        "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/cypr,ayia-napa,protaras/constantinos-the-great/pR42L40ysKzvy4hTbf07vCAAogKxLStjnBqoJ58kxKH9351eom8FD9iHp4tlmkOyacrKEqBEVDQ1gw9dqz2AZIlx5QAVjUAWABagJBSXIdHBGtPKsEmpwYuQQBGP29LBuCtD8B99mk_gEBEmMFsNxh/?operator=ECCX&adults=1&objectId=5323&durationFrom=7&durationTo=8&departureDate=2026-12-09&returnDate=2026-12-16&departureLocation=Gda%C5%84sk&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
-      }
-    },
     "Avlida": {
-      "verdict": "WAIT",
-      "badge_text": "🟡 ПОДОЖДАТЬ",
-      "rationale": "Отель сейчас стоит 3,151 zł — это обычная базовая цена за сезон (медиана 3,043 zł).",
-      "risk_assessment": "Цена не снижена, туроператор пока не давал скидок на эти даты.",
-      "action_advice": "Спешить не нужно: добавьте в Избранное (☆) и подождите приближения вылета.",
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 3,151 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
       "booking_window_class": "late",
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-12.",
-      "fair_price_badge": "",
-      "fair_price_class": "",
-      "fair_price_tip": "",
+      "fair_price_badge": "🔥 −11% к равным эконом 4★",
+      "fair_price_class": "fair-underpriced",
+      "fair_price_tip": "Цена на 11% ниже медианы равных отелей сегмента эконом 4★ (3,533 zł) и не превышает обычную цену отеля (3,151 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -140,7 +128,7 @@
       "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
       "fair_price_badge": "🔥 −14% к равным комфорт 4★",
       "fair_price_class": "fair-underpriced",
-      "fair_price_tip": "Цена на 14% ниже медианы равных отелей сегмента комфорт 4★ (5,089 zł) и не превышает обычную цену отеля (4,353 zł).",
+      "fair_price_tip": "Цена на 14% ниже медианы равных отелей сегмента комфорт 4★ (5,059 zł) и не превышает обычную цену отеля (4,353 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -150,7 +138,7 @@
     "Concorde Aria": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 9,399 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 9,419 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -168,7 +156,7 @@
     "Concorde Luxury Resort (Vokolida)": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 10,469 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 10,419 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -212,7 +200,7 @@
       "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
       "fair_price_badge": "🔥 −12% к равным комфорт 4★",
       "fair_price_class": "fair-underpriced",
-      "fair_price_tip": "Цена на 12% ниже медианы равных отелей сегмента комфорт 4★ (5,089 zł) и не превышает обычную цену отеля (4,477 zł).",
+      "fair_price_tip": "Цена на 12% ниже медианы равных отелей сегмента комфорт 4★ (5,059 zł) и не превышает обычную цену отеля (4,477 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -220,11 +208,11 @@
       "dupe_suggestion": null
     },
     "Constantinou Bros Athena Royal Beach": {
-      "verdict": "BUY_NOW",
-      "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 5,818 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
-      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
-      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "verdict": "OVERPRICED",
+      "badge_text": "🔴 ДОРОГО",
+      "rationale": "Цена 5,818 zł на 1% выше обычной средней цены этого отеля (5,818 zł).",
+      "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
+      "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
       "booking_window_badge": "",
       "booking_window_class": "early",
       "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
@@ -277,13 +265,13 @@
         "savings": 2155.0,
         "savings_pln": 2155.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/cypr,pafos,paphos/olympic-lagoon-resort-paphos/psyAOkik4FjS3JWqCb1DN-AAogwGHKEdTgx3pU8XjWtL9CMG_Xro5Rg_UlBCSgywx7JbsqBEVDQ1gw9dqz2AZIgjFQAVicAmABagJVQXIdHBH9PLkEvpIYqwQBGOrDLBv4uz8B5aXk_QEBEmPfxT2g/?operator=ECCX&adults=1&objectId=168884&durationFrom=7&durationTo=8&departureDate=2026-12-12&returnDate=2026-12-19&departureLocation=Katowice&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/cypr,pafos,paphos/olympic-lagoon-resort-paphos/psyAOkik4FjS3JWqCb1DN-AAogwGHKEdTgx3pU8XjWtL9CMG_Xro5Rg_UlBCSgywx7JbsqBEVDQ1gwnaq22AZIgjFQAViQAmABagJVQXIdHBH9PLkEvpIYqwQBGOrDLBv4uz8B5aXk_QEBEmMxvKZZ/?operator=ECCX&adults=1&objectId=168884&durationFrom=7&durationTo=8&departureDate=2026-12-12&returnDate=2026-12-19&departureLocation=Katowice&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Grand Sapphire Resort (Famagusta)": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 4,929 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 4,949 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -301,7 +289,7 @@
     "Kaya Artemis": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 6,898 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 6,848 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -355,7 +343,7 @@
     "Leonardo Cypria Maris (ex. RIU)": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 6,400 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 6,429 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -391,7 +379,7 @@
     "Limak Cyprus Deluxe": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 7,280 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 7,230 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -415,14 +403,21 @@
       "booking_window_badge": "",
       "booking_window_class": "early",
       "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
-      "fair_price_badge": "",
-      "fair_price_class": "",
-      "fair_price_tip": "",
+      "fair_price_badge": "⚠️ +21% к комфорт 4★",
+      "fair_price_class": "fair-overpriced",
+      "fair_price_tip": "Цена на +21% отличается от сопоставимых отелей сегмента комфорт 4★ (5,059 zł) или превышает историческую норму отеля (6,099 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": null
+      "dupe_suggestion": {
+        "hotel_name": "Constantinos The Great Beach",
+        "price": 3863.0,
+        "savings": 2236.0,
+        "savings_pln": 2236.0,
+        "rating": 4.4,
+        "offer_url": "https://fly.pl/wycieczka/cypr,ayia-napa,protaras/constantinos-the-great/pR42L40ysKzvy4hTbf07vCAAogKxLStjnBqoJ58kxKH9351eom8FD9iHp4tlmkOyacrKEqBEVDQ1gwnaq22AZIlx5QAVjIAWABagJBSXIdHBGtPKsEmpwYuQQBGP29LBuCtD8B99mk_gEBEmNG28KE/?operator=ECCX&adults=1&objectId=5323&durationFrom=7&durationTo=8&departureDate=2026-12-09&returnDate=2026-12-16&departureLocation=Gda%C5%84sk&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
     },
     "Louis Ivi Mare": {
       "verdict": "BUY_NOW",
@@ -463,7 +458,7 @@
     "Mayfair": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 3,244 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 3,239 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
@@ -480,20 +475,20 @@
     },
     "Mayfair Gardens": {
       "verdict": "BUY_NOW",
-      "badge_text": "⚡ СБРОС ЦЕНЫ",
-      "rationale": "Резкий обвал цены до 3,429 zł (на 0% ниже минимума сезона).",
-      "risk_assessment": "Билеты по этой цене туроператор может распродать за считанные часы.",
-      "action_advice": "Если отель вам подходит — бронируйте прямо сейчас.",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 3,444 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
       "booking_window_class": "late",
-      "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-12.",
+      "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-14.",
       "fair_price_badge": "",
       "fair_price_class": "",
       "fair_price_tip": "",
       "gem_badge": "",
       "gem_tip": "",
-      "flash_drop_badge": "⚡ FLASH DROP (−17%)",
-      "flash_drop_tip": "Аномалия: цена пробила исторический минимум на 17% (4,111 zł → 3,429 zł)!",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
       "dupe_suggestion": null
     },
     "Merit Royal Gardens Hotel and Casino": {
@@ -518,7 +513,7 @@
         "savings": 6085.0,
         "savings_pln": 6085.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/cypr,pafos,paphos/olympic-lagoon-resort-paphos/psyAOkik4FjS3JWqCb1DN-AAogwGHKEdTgx3pU8XjWtL9CMG_Xro5Rg_UlBCSgywx7JbsqBEVDQ1gw9dqz2AZIgjFQAVicAmABagJVQXIdHBH9PLkEvpIYqwQBGOrDLBv4uz8B5aXk_QEBEmPfxT2g/?operator=ECCX&adults=1&objectId=168884&durationFrom=7&durationTo=8&departureDate=2026-12-12&returnDate=2026-12-19&departureLocation=Katowice&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/cypr,pafos,paphos/olympic-lagoon-resort-paphos/psyAOkik4FjS3JWqCb1DN-AAogwGHKEdTgx3pU8XjWtL9CMG_Xro5Rg_UlBCSgywx7JbsqBEVDQ1gwnaq22AZIgjFQAViQAmABagJVQXIdHBH9PLkEvpIYqwQBGOrDLBv4uz8B5aXk_QEBEmMxvKZZ/?operator=ECCX&adults=1&objectId=168884&durationFrom=7&durationTo=8&departureDate=2026-12-12&returnDate=2026-12-19&departureLocation=Katowice&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Olympic Lagoon Resort Paphos": {
@@ -540,17 +535,17 @@
       "dupe_suggestion": null
     },
     "Paphos Gardens Holiday Resort (ex Leptos )": {
-      "verdict": "OVERPRICED",
-      "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 3,711 zł на 51% выше обычной средней цены этого отеля (2,462 zł).",
-      "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
-      "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 3,711 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
       "booking_window_class": "late",
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-12.",
-      "fair_price_badge": "⚠️ Дороже обычного",
-      "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +5% отличается от сопоставимых отелей сегмента эконом 4★ (3,533 zł) или превышает историческую норму отеля (2,462 zł).",
+      "fair_price_badge": "",
+      "fair_price_class": "",
+      "fair_price_tip": "",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -560,7 +555,7 @@
     "Salamis Bay Conti": {
       "verdict": "BUY_NOW",
       "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 5,310 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "rationale": "Цена 5,260 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
       "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
       "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",

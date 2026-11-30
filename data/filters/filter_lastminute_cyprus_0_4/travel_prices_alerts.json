@@ -1,5 +1,123 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Concorde Aria",
+      "duration_bucket": "",
+      "old_price": 11607.0,
+      "new_price": 12907.0,
+      "price_change": 1300.0,
+      "price_change_pct": 11.200137847850435,
+      "timestamp": "2026-11-30 15:28:08.415087+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-11-30T15:28:24.655801+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde Aria_2026-11-30_15-28_+11.2"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-11-30T15:28:08.415087+00:00",
+    "premium_state": {
+      "Acapulco Resort": {
+        "history_max": 6747.0,
+        "premium_peak": null
+      },
+      "St. Raphael Resort": {
+        "history_max": 11523.0,
+        "premium_peak": null
+      },
+      "Salamis Bay Conti": {
+        "history_max": 7307.0,
+        "premium_peak": null
+      },
+      "Park Beach": {
+        "history_max": 7454.0,
+        "premium_peak": null
+      },
+      "Paphos Gardens Holiday Resort (ex Leptos )": {
+        "history_max": 7123.0,
+        "premium_peak": null
+      },
+      "Olympic Lagoon Resort Paphos": {
+        "history_max": 8966.0,
+        "premium_peak": null
+      },
+      "Navarria": {
+        "history_max": 6725.0,
+        "premium_peak": null
+      },
+      "Melpo Antia": {
+        "history_max": 7557.0,
+        "premium_peak": null
+      },
+      "Mayfair Gardens": {
+        "history_max": 4845.0,
+        "premium_peak": null
+      },
+      "Mayfair": {
+        "history_max": 4867.0,
+        "premium_peak": null
+      },
+      "Louis Phaethon Beach": {
+        "history_max": 5854.0,
+        "premium_peak": null
+      },
+      "Limak Cyprus Deluxe": {
+        "history_max": 8987.0,
+        "premium_peak": null
+      },
+      "Theo Sunset Bay Holiday Village (Pafos)": {
+        "history_max": 6628.0,
+        "premium_peak": null
+      },
+      "King Evelthon Beach Hotel and Resort": {
+        "history_max": 5743.0,
+        "premium_peak": null
+      },
+      "Kaya Artemis": {
+        "history_max": 9890.0,
+        "premium_peak": null
+      },
+      "Grand Resort (Limassol)": {
+        "history_max": 12277.0,
+        "premium_peak": null
+      },
+      "Leonardo Cypria Bay (ex Sentido)": {
+        "history_max": 5807.0,
+        "premium_peak": null
+      },
+      "Chrysomare": {
+        "history_max": 7366.0,
+        "premium_peak": null
+      },
+      "Concorde Aria": {
+        "history_max": 12907.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Beach (Paphos)": {
+        "history_max": 8286.0,
+        "premium_peak": null
+      },
+      "Aquamare Beach & Spa": {
+        "history_max": 9161.0,
+        "premium_peak": null
+      },
+      "Constantinos The Great Beach": {
+        "history_max": 6610.0,
+        "premium_peak": null
+      },
+      "Eleni Resort (ex. Eleni Holiday Village)": {
+        "history_max": 6551.0,
+        "premium_peak": null
+      },
+      "Concorde Luxury Resort (Vokolida)": {
+        "history_max": 9047.0,
+        "premium_peak": null
+      },
+      "Avlida": {
+        "history_max": 6260.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

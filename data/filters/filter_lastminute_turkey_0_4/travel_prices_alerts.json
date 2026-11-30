@@ -1,5 +1,255 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Aska Lara Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 7946.0,
+      "new_price": 10515.0,
+      "price_change": 2569.0,
+      "price_change_pct": 32.33073244399698,
+      "timestamp": "2026-11-30 15:28:52.881578+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-11-30T15:29:14.766267+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Lara Resort & Spa_2026-11-30_15-28_+32.3"
+    },
+    {
+      "hotel_name": "Royal Wings",
+      "duration_bucket": "",
+      "old_price": 9218.0,
+      "new_price": 10591.0,
+      "price_change": 1373.0,
+      "price_change_pct": 14.894771100021698,
+      "timestamp": "2026-11-30 15:28:52.881578+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-11-30T15:29:14.766311+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Wings_2026-11-30_15-28_+14.9"
+    },
+    {
+      "hotel_name": "The Sense Deluxe",
+      "duration_bucket": "",
+      "old_price": 7496.0,
+      "new_price": 9406.0,
+      "price_change": 1910.0,
+      "price_change_pct": 25.48025613660619,
+      "timestamp": "2026-11-30 15:28:52.881578+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-11-30T15:29:14.766327+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Sense Deluxe_2026-11-30_15-28_+25.5"
+    },
+    {
+      "hotel_name": "Crystal De Luxe Comfort Collection",
+      "duration_bucket": "",
+      "old_price": 13807.0,
+      "new_price": 17227.0,
+      "price_change": 3420.0,
+      "price_change_pct": 24.770044180488156,
+      "timestamp": "2026-11-30 15:28:52.881578+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-11-30T15:29:14.766352+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Crystal De Luxe Comfort Collection_2026-11-30_15-28_zone_out_+24.8"
+    },
+    {
+      "hotel_name": "Mardan Palace",
+      "duration_bucket": "",
+      "old_price": 11008.0,
+      "new_price": 11008.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-11-30 15:28:52.881578+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-11-30T15:29:14.766364+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mardan Palace_2026-11-30_15-28_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-11-30T15:28:52.881578+00:00",
+    "premium_state": {
+      "Adalya Elite Lara": {
+        "history_max": 9447.0,
+        "premium_peak": null
+      },
+      "Innvista Belek (ex. Vera Verde)": {
+        "history_max": 7770.0,
+        "premium_peak": null
+      },
+      "Royal Seginus": {
+        "history_max": 9121.0,
+        "premium_peak": null
+      },
+      "Kahya": {
+        "history_max": 7344.0,
+        "premium_peak": null
+      },
+      "Side Royal Palace": {
+        "history_max": 7468.0,
+        "premium_peak": null
+      },
+      "Liberty Lara (Ex Lara Beach)": {
+        "history_max": 8621.0,
+        "premium_peak": null
+      },
+      "Limak Arcadia Sport Resort": {
+        "history_max": 6885.0,
+        "premium_peak": null
+      },
+      "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
+        "history_max": 8813.0,
+        "premium_peak": null
+      },
+      "Limak Atlantis": {
+        "history_max": 7492.0,
+        "premium_peak": null
+      },
+      "Limak Lara De Luxe": {
+        "history_max": 8342.0,
+        "premium_peak": null
+      },
+      "Seashell Resort & Spa": {
+        "history_max": 7850.0,
+        "premium_peak": null
+      },
+      "Limak Limra": {
+        "history_max": 6566.0,
+        "premium_peak": null
+      },
+      "Mardan Palace": {
+        "history_max": 11008.0,
+        "premium_peak": null
+      },
+      "Melas Lara": {
+        "history_max": 11443.0,
+        "premium_peak": null
+      },
+      "Villa Side Residence": {
+        "history_max": 7312.0,
+        "premium_peak": null
+      },
+      "Miracle Resort": {
+        "history_max": 10515.0,
+        "premium_peak": null
+      },
+      "Sealife Family Resort": {
+        "history_max": 8210.0,
+        "premium_peak": null
+      },
+      "Nerton": {
+        "history_max": 15357.0,
+        "premium_peak": 15357.0
+      },
+      "Orange Palace": {
+        "history_max": 8317.0,
+        "premium_peak": null
+      },
+      "Seaden Quality Resort & Spa": {
+        "history_max": 10060.0,
+        "premium_peak": null
+      },
+      "Port Side Resort": {
+        "history_max": 7618.0,
+        "premium_peak": null
+      },
+      "Ramada Resort Lara": {
+        "history_max": 6703.0,
+        "premium_peak": null
+      },
+      "Royal Wings": {
+        "history_max": 10591.0,
+        "premium_peak": null
+      },
+      "Royal Dragon": {
+        "history_max": 8982.0,
+        "premium_peak": null
+      },
+      "Side Royal Style (ex. Side Royal Luxury)": {
+        "history_max": 7412.0,
+        "premium_peak": null
+      },
+      "Grand Seker": {
+        "history_max": 7078.0,
+        "premium_peak": null
+      },
+      "Royal Taj Mahal": {
+        "history_max": 8932.0,
+        "premium_peak": null
+      },
+      "Grand Park Lara": {
+        "history_max": 7581.0,
+        "premium_peak": null
+      },
+      "Alaiye Kleopatra": {
+        "history_max": 7163.0,
+        "premium_peak": null
+      },
+      "Trendy Lara": {
+        "history_max": 8324.0,
+        "premium_peak": null
+      },
+      "Aska Lara Resort & Spa": {
+        "history_max": 10515.0,
+        "premium_peak": null
+      },
+      "Aydinbey Kings Palace": {
+        "history_max": 7366.0,
+        "premium_peak": null
+      },
+      "Trendy Aspendos Beach": {
+        "history_max": 7832.0,
+        "premium_peak": null
+      },
+      "Aydinbey Queens Palace & Spa": {
+        "history_max": 7398.0,
+        "premium_peak": null
+      },
+      "Club Sera": {
+        "history_max": 8342.0,
+        "premium_peak": null
+      },
+      "The Sense Deluxe": {
+        "history_max": 9406.0,
+        "premium_peak": null
+      },
+      "Crystal De Luxe Comfort Collection": {
+        "history_max": 17227.0,
+        "premium_peak": 17227.0
+      },
+      "Susesi Luxury Resort": {
+        "history_max": 10792.0,
+        "premium_peak": null
+      },
+      "Concorde Deluxe Resort": {
+        "history_max": 15809.0,
+        "premium_peak": 15809.0
+      },
+      "Delphin Imperial Lara": {
+        "history_max": 11294.0,
+        "premium_peak": null
+      },
+      "Side Star Elegance": {
+        "history_max": 9330.0,
+        "premium_peak": null
+      },
+      "Gardenia (Alanya)": {
+        "history_max": 7799.0,
+        "premium_peak": null
+      },
+      "Diamond De Luxe ( Colakli)": {
+        "history_max": 14727.0,
+        "premium_peak": 14727.0
+      },
+      "Side Star Resort": {
+        "history_max": 8655.0,
+        "premium_peak": null
+      },
+      "Eftalia Ocean (Alanya)": {
+        "history_max": 6431.0,
+        "premium_peak": null
+      }
+    }
+  }
 }
