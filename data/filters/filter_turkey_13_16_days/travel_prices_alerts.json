@@ -26,10 +26,75 @@
       "created_at": "2026-11-30T15:27:24.509400+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Trendy Aspendos Beach_2026-11-30_15-26_zone_out_+9.3"
+    },
+    {
+      "hotel_name": "Aydinbey Kings Palace",
+      "duration_bucket": "",
+      "old_price": 7718.0,
+      "new_price": 8422.0,
+      "price_change": 704.0,
+      "price_change_pct": 9.12153407618554,
+      "timestamp": "2026-12-01 06:59:30.276504+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-01T07:00:09.686894+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aydinbey Kings Palace_2026-12-01_06-59_+9.1"
+    },
+    {
+      "hotel_name": "Grand Seker",
+      "duration_bucket": "",
+      "old_price": 7822.0,
+      "new_price": 6930.0,
+      "price_change": -892.0,
+      "price_change_pct": -11.403733060598313,
+      "timestamp": "2026-12-01 06:59:30.276504+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-01T07:00:09.686929+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Seker_2026-12-01_06-59_-11.4"
+    },
+    {
+      "hotel_name": "Ramada Plaza Antalya",
+      "duration_bucket": "",
+      "old_price": 8647.0,
+      "new_price": 9549.0,
+      "price_change": 902.0,
+      "price_change_pct": 10.43136347866312,
+      "timestamp": "2026-12-01 06:59:30.276504+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-01T07:00:09.686948+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Plaza Antalya_2026-12-01_06-59_+10.4"
+    },
+    {
+      "hotel_name": "Kamelya Selin",
+      "duration_bucket": "",
+      "old_price": 8625.0,
+      "new_price": 10675.0,
+      "price_change": 2050.0,
+      "price_change_pct": 23.768115942028984,
+      "timestamp": "2026-12-01 06:59:30.276504+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-01T07:00:09.686974+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kamelya Selin_2026-12-01_06-59_zone_out_+23.8"
+    },
+    {
+      "hotel_name": "Ramada Resort Lara",
+      "duration_bucket": "",
+      "old_price": 9455.0,
+      "new_price": 9455.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-01 06:59:30.276504+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-01T07:00:09.686988+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Resort Lara_2026-12-01_06-59_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-11-30T15:26:48.542754+00:00",
+    "last_processed_run": "2026-12-01T06:59:30.276504+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 13657.0,
@@ -52,7 +117,7 @@
         "premium_peak": 14427.0
       },
       "Side Royal Palace": {
-        "history_max": 9684.0,
+        "history_max": 9686.0,
         "premium_peak": null
       },
       "Linda Resort (Side)": {
@@ -64,7 +129,7 @@
         "premium_peak": null
       },
       "Side Royal Style (ex. Side Royal Luxury)": {
-        "history_max": 9570.0,
+        "history_max": 9576.0,
         "premium_peak": null
       },
       "Limak Lara De Luxe": {
@@ -104,7 +169,7 @@
         "premium_peak": 10077.0
       },
       "Innvista Belek (ex. Vera Verde)": {
-        "history_max": 8197.0,
+        "history_max": 8535.0,
         "premium_peak": null
       },
       "Spice": {
@@ -112,12 +177,12 @@
         "premium_peak": null
       },
       "IC Santai Family Resort (Belek)": {
-        "history_max": 9197.0,
+        "history_max": 9654.0,
         "premium_peak": null
       },
       "Hotel Su": {
-        "history_max": 11013.0,
-        "premium_peak": 11013.0
+        "history_max": 12041.0,
+        "premium_peak": 12041.0
       },
       "Melas Lara": {
         "history_max": 10765.0,
@@ -144,8 +209,8 @@
         "premium_peak": 11030.0
       },
       "Rixos Downtown (Antalya)": {
-        "history_max": 16974.0,
-        "premium_peak": 16974.0
+        "history_max": 18500.0,
+        "premium_peak": 18500.0
       },
       "Ramada Resort Lara": {
         "history_max": 9455.0,
@@ -156,7 +221,7 @@
         "premium_peak": 11530.0
       },
       "Ramada Plaza Antalya": {
-        "history_max": 8647.0,
+        "history_max": 9549.0,
         "premium_peak": null
       },
       "Porto Bello": {
@@ -196,7 +261,7 @@
         "premium_peak": null
       },
       "Orange Palace": {
-        "history_max": 9073.0,
+        "history_max": 9443.0,
         "premium_peak": null
       },
       "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
@@ -224,32 +289,32 @@
         "premium_peak": null
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
-        "history_max": 11521.0,
-        "premium_peak": 11521.0
+        "history_max": 11852.0,
+        "premium_peak": 11852.0
       },
       "Grand Seker": {
         "history_max": 7822.0,
         "premium_peak": null
       },
       "Kamelya Selin": {
-        "history_max": 8625.0,
-        "premium_peak": null
+        "history_max": 10675.0,
+        "premium_peak": 10675.0
       },
       "Grand Okan": {
-        "history_max": 10729.0,
-        "premium_peak": 10729.0
+        "history_max": 11359.0,
+        "premium_peak": 11359.0
       },
       "Bellis Deluxe": {
-        "history_max": 11587.0,
-        "premium_peak": 11587.0
+        "history_max": 14202.0,
+        "premium_peak": 14202.0
       },
       "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
         "history_max": 12294.0,
         "premium_peak": 12294.0
       },
       "Bayou Lara": {
-        "history_max": 17931.0,
-        "premium_peak": 17931.0
+        "history_max": 18860.0,
+        "premium_peak": 18860.0
       },
       "Barut Hemera": {
         "history_max": 12635.0,
@@ -264,7 +329,7 @@
         "premium_peak": 10393.0
       },
       "Aydinbey Queens Palace & Spa": {
-        "history_max": 9566.0,
+        "history_max": 9724.0,
         "premium_peak": null
       },
       "Trendy Lara": {
@@ -272,11 +337,11 @@
         "premium_peak": null
       },
       "Aydinbey Kings Palace": {
-        "history_max": 7718.0,
+        "history_max": 8422.0,
         "premium_peak": null
       },
       "Aska Lara Resort & Spa": {
-        "history_max": 9001.0,
+        "history_max": 9167.0,
         "premium_peak": null
       },
       "Trendy Perge Resort & Suites": {
@@ -284,7 +349,7 @@
         "premium_peak": 11328.0
       },
       "Aska Just in Beach": {
-        "history_max": 6824.0,
+        "history_max": 6937.0,
         "premium_peak": null
       },
       "Alba Queen": {
@@ -364,8 +429,8 @@
         "premium_peak": 12706.0
       },
       "Susesi Luxury Resort": {
-        "history_max": 14195.0,
-        "premium_peak": 14195.0
+        "history_max": 14829.0,
+        "premium_peak": 14829.0
       },
       "Crystal De Luxe Comfort Collection": {
         "history_max": 8397.0,
