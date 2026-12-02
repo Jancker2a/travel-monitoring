@@ -161,6 +161,26 @@
       "hot_score": 0
     },
     {
+      "event_time": "2026-12-02T04:29:41+0000",
+      "departure_key": "turcja|side|2026-12-05|2026-12-12|7|Katowice|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "turcja",
+      "region": "side",
+      "departure_date": "2026-12-05",
+      "return_date": "2026-12-12",
+      "nights": 7,
+      "days_to_departure": 3,
+      "old_min_price": "",
+      "new_min_price": 2191.0,
+      "min_drop_pct": 0.0,
+      "p10_drop_pct": 0.39,
+      "median_drop_pct": -6.53,
+      "hotel_count": 9,
+      "hotel_delta": -11,
+      "hot_score": 51
+    },
+    {
       "event_time": "2026-11-21T23:15:38+0000",
       "departure_key": "turcja|side|2026-12-12|2026-12-19|7|Katowice|",
       "event_type": "mass_price_drop",
