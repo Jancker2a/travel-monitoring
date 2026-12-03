@@ -679,6 +679,46 @@
       "hotel_count": 37,
       "hotel_delta": 10,
       "hot_score": 77
+    },
+    {
+      "event_time": "2026-12-03T05:05:36+0000",
+      "departure_key": "egipt|sharm-el-sheikh|2026-12-05|2026-12-12|7|Katowice|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "egipt",
+      "region": "sharm-el-sheikh",
+      "departure_date": "2026-12-05",
+      "return_date": "2026-12-12",
+      "nights": 7.0,
+      "days_to_departure": 2,
+      "old_min_price": "",
+      "new_min_price": 3361.0,
+      "min_drop_pct": -15.17,
+      "p10_drop_pct": -11.44,
+      "median_drop_pct": -9.9,
+      "hotel_count": 46,
+      "hotel_delta": 37,
+      "hot_score": 77
+    },
+    {
+      "event_time": "2026-12-03T05:05:36+0000",
+      "departure_key": "egipt|sharm-el-sheikh|2026-12-06|2026-12-12|6|Katowice|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "egipt",
+      "region": "sharm-el-sheikh",
+      "departure_date": "2026-12-06",
+      "return_date": "2026-12-12",
+      "nights": 6.0,
+      "days_to_departure": 3,
+      "old_min_price": "",
+      "new_min_price": 3448.0,
+      "min_drop_pct": 0.0,
+      "p10_drop_pct": -14.79,
+      "median_drop_pct": 1.38,
+      "hotel_count": 19,
+      "hotel_delta": -10,
+      "hot_score": 60
     }
   ]
 }

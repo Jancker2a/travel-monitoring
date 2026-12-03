@@ -65,10 +65,62 @@
       "created_at": "2026-12-02T04:34:58.125443+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Life Gallery Athens Hotel_2026-12-02_04-34_zone_out_+0.9"
+    },
+    {
+      "hotel_name": "Royal Olympic",
+      "duration_bucket": "",
+      "old_price": 9837.0,
+      "new_price": 8403.0,
+      "price_change": -1434.0,
+      "price_change_pct": -14.577615126562977,
+      "timestamp": "2026-12-03 05:04:48.922050+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-03T05:05:07.748488+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Olympic_2026-12-03_05-04_-14.6"
+    },
+    {
+      "hotel_name": "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE",
+      "duration_bucket": "",
+      "old_price": 8907.0,
+      "new_price": 8907.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-03 05:04:48.922050+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-03T05:05:07.748519+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE_2026-12-03_05-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "ZEUS WYNDHAM GRAND ATHENS",
+      "duration_bucket": "",
+      "old_price": 8347.0,
+      "new_price": 8347.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-03 05:04:48.922050+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-03T05:05:07.748543+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ZEUS WYNDHAM GRAND ATHENS_2026-12-03_05-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "Life Gallery Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 10217.0,
+      "new_price": 5413.0,
+      "price_change": -4804.0,
+      "price_change_pct": -47.01967309386317,
+      "timestamp": "2026-12-03 05:04:48.922050+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-03T05:05:07.748562+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Life Gallery Athens Hotel_2026-12-03_05-04_comeback_47.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-02T04:34:20.887095+00:00",
+    "last_processed_run": "2026-12-03T05:04:48.922050+00:00",
     "premium_state": {
       "Ambrosia Suites": {
         "history_max": 4054.0,
@@ -107,7 +159,15 @@
         "premium_peak": 13147.0
       },
       "NLH Fix": {
-        "history_max": 7547.0,
+        "history_max": 7597.0,
+        "premium_peak": null
+      },
+      "Zeus Essence Wyndham Athens Residence": {
+        "history_max": 7848.0,
+        "premium_peak": null
+      },
+      "Zeus Wyndham Athens Grand": {
+        "history_max": 7258.0,
         "premium_peak": null
       }
     }

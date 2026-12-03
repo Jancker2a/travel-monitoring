@@ -26,10 +26,62 @@
       "created_at": "2026-12-02T04:36:37.005123+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Stalis Hotel Athens_2026-12-02_04-36_+11.0"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 6027.0,
+      "new_price": 4990.0,
+      "price_change": -1037.0,
+      "price_change_pct": -17.20590675294508,
+      "timestamp": "2026-12-03 05:06:42.209753+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-03T05:06:52.646129+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2026-12-03_05-06_-17.2"
+    },
+    {
+      "hotel_name": "The Alassia Hotel",
+      "duration_bucket": "",
+      "old_price": 6147.0,
+      "new_price": 5163.0,
+      "price_change": -984.0,
+      "price_change_pct": -16.00780868716447,
+      "timestamp": "2026-12-03 05:06:42.209753+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-03T05:06:52.646165+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Alassia Hotel_2026-12-03_05-06_-16.0"
+    },
+    {
+      "hotel_name": "Marina Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 5267.0,
+      "new_price": 5267.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-03 05:06:42.209753+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-03T05:06:52.646178+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marina Athens Hotel_2026-12-03_05-06_zone_out_gone"
+    },
+    {
+      "hotel_name": "Stalis Hotel Athens",
+      "duration_bucket": "",
+      "old_price": 5546.0,
+      "new_price": 5546.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-03 05:06:42.209753+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-03T05:06:52.646184+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stalis Hotel Athens_2026-12-03_05-06_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-02T04:36:19.740215+00:00",
+    "last_processed_run": "2026-12-03T05:06:42.209753+00:00",
     "premium_state": {
       "Evita Asty Hotel": {
         "history_max": 6027.0,
@@ -49,6 +101,14 @@
       },
       "The Alassia Hotel": {
         "history_max": 6147.0,
+        "premium_peak": null
+      },
+      "Arion Athens Hotel": {
+        "history_max": 5188.0,
+        "premium_peak": null
+      },
+      "Connect Studios and Apartments": {
+        "history_max": 4613.0,
         "premium_peak": null
       }
     }
