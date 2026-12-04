@@ -507,10 +507,101 @@
       "created_at": "2026-12-03T05:01:55.720419+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Titanic Luxury Collection Belek_2026-12-03_05-01_zone_out_+51.9"
+    },
+    {
+      "hotel_name": "The Sense Deluxe",
+      "duration_bucket": "",
+      "old_price": 3252.0,
+      "new_price": 3659.0,
+      "price_change": 407.0,
+      "price_change_pct": 12.515375153751537,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:00:51.974535+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Sense Deluxe_2026-12-04_06-00_+12.5"
+    },
+    {
+      "hotel_name": "Arsi Blue Beach",
+      "duration_bucket": "",
+      "old_price": 2479.0,
+      "new_price": 2103.0,
+      "price_change": -376.0,
+      "price_change_pct": -15.167406212182332,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:00:51.974572+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Arsi Blue Beach_2026-12-04_06-00_-15.2"
+    },
+    {
+      "hotel_name": "Sueno Deluxe Belek",
+      "duration_bucket": "",
+      "old_price": 5631.0,
+      "new_price": 6730.0,
+      "price_change": 1099.0,
+      "price_change_pct": 19.516959687444505,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:00:51.974589+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sueno Deluxe Belek_2026-12-04_06-00_+19.5"
+    },
+    {
+      "hotel_name": "Sealife Family Resort",
+      "duration_bucket": "",
+      "old_price": 3651.0,
+      "new_price": 2679.0,
+      "price_change": -972.0,
+      "price_change_pct": -26.622843056696794,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:00:51.974607+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sealife Family Resort_2026-12-04_06-00_-26.6"
+    },
+    {
+      "hotel_name": "Arsi Enfi City Beach",
+      "duration_bucket": "",
+      "old_price": 3385.0,
+      "new_price": 2074.0,
+      "price_change": -1311.0,
+      "price_change_pct": -38.729689807976364,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:00:51.974621+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Arsi Enfi City Beach_2026-12-04_06-00_-38.7"
+    },
+    {
+      "hotel_name": "Swandor Topkapi Palace (ex WOW)",
+      "duration_bucket": "",
+      "old_price": 5834.0,
+      "new_price": 5235.0,
+      "price_change": -599.0,
+      "price_change_pct": -10.26739801165581,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:00:51.974644+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swandor Topkapi Palace (ex WOW)_2026-12-04_06-00_-10.3"
+    },
+    {
+      "hotel_name": "Royal Seginus",
+      "duration_bucket": "",
+      "old_price": 4697.0,
+      "new_price": 4697.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 06:00:15.270797+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T06:00:51.974674+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Seginus_2026-12-04_06-00_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-03T05:01:29.298211+00:00",
+    "last_processed_run": "2026-12-04T06:00:15.270797+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 4835.0,
@@ -673,8 +764,8 @@
         "premium_peak": null
       },
       "Rixos Premium (Belek)": {
-        "history_max": 14344.0,
-        "premium_peak": 14344.0
+        "history_max": 14674.0,
+        "premium_peak": 14674.0
       },
       "Sunprime C-Lounge": {
         "history_max": 2813.0,
@@ -697,7 +788,7 @@
         "premium_peak": null
       },
       "The Sense Deluxe": {
-        "history_max": 3252.0,
+        "history_max": 3659.0,
         "premium_peak": null
       },
       "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
@@ -745,7 +836,7 @@
         "premium_peak": null
       },
       "Sueno Deluxe Belek": {
-        "history_max": 5631.0,
+        "history_max": 6730.0,
         "premium_peak": null
       },
       "Spice": {
@@ -853,7 +944,7 @@
         "premium_peak": null
       },
       "Eftalia Ocean (Alanya)": {
-        "history_max": 3267.0,
+        "history_max": 3424.0,
         "premium_peak": null
       },
       "Alaiye Kleopatra": {
@@ -977,7 +1068,7 @@
         "premium_peak": null
       },
       "Granada Luxury Belek": {
-        "history_max": 5670.0,
+        "history_max": 5990.0,
         "premium_peak": null
       },
       "Akka Antedon": {
@@ -1001,7 +1092,7 @@
         "premium_peak": null
       },
       "Korumar Ephesus Beach": {
-        "history_max": 6576.0,
+        "history_max": 6577.0,
         "premium_peak": null
       },
       "Korumar Deluxe": {
@@ -1021,8 +1112,8 @@
         "premium_peak": null
       },
       "Regnum Carya Golf & Spa Resort": {
-        "history_max": 10485.0,
-        "premium_peak": 10485.0
+        "history_max": 10547.0,
+        "premium_peak": 10547.0
       },
       "Arsi Enfi City Beach": {
         "history_max": 3385.0,

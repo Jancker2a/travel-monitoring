@@ -247,10 +247,62 @@
       "created_at": "2026-12-03T05:07:18.114219+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Sapphire City_2026-12-03_05-06_-8.7"
+    },
+    {
+      "hotel_name": "Eleni Resort (ex. Eleni Holiday Village)",
+      "duration_bucket": "",
+      "old_price": 4559.0,
+      "new_price": 4091.0,
+      "price_change": -468.0,
+      "price_change_pct": -10.265409080938802,
+      "timestamp": "2026-12-04 06:07:45.426251+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:08:51.588669+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Eleni Resort (ex. Eleni Holiday Village)_2026-12-04_06-07_-10.3"
+    },
+    {
+      "hotel_name": "Mayfair Gardens",
+      "duration_bucket": "",
+      "old_price": 4319.0,
+      "new_price": 5738.0,
+      "price_change": 1419.0,
+      "price_change_pct": 32.854827506367215,
+      "timestamp": "2026-12-04 06:07:45.426251+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:08:51.588696+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair Gardens_2026-12-04_06-07_+32.9"
+    },
+    {
+      "hotel_name": "Riverside Garden Resort",
+      "duration_bucket": "",
+      "old_price": 2209.0,
+      "new_price": 1839.0,
+      "price_change": -370.0,
+      "price_change_pct": -16.749660479855137,
+      "timestamp": "2026-12-04 06:07:45.426251+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:08:51.588711+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Riverside Garden Resort_2026-12-04_06-07_-16.7"
+    },
+    {
+      "hotel_name": "Mayfair",
+      "duration_bucket": "",
+      "old_price": 4429.0,
+      "new_price": 4429.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 06:07:45.426251+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T06:08:51.588729+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair_2026-12-04_06-07_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-03T05:06:55.932408+00:00",
+    "last_processed_run": "2026-12-04T06:07:45.426251+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 4049.0,
@@ -277,7 +329,7 @@
         "premium_peak": null
       },
       "Les Palmiers (Larnaka)": {
-        "history_max": 5284.0,
+        "history_max": 5329.0,
         "premium_peak": null
       },
       "M Boutique Hotel (ex. Daphne)": {
@@ -325,7 +377,7 @@
         "premium_peak": null
       },
       "Mayfair Gardens": {
-        "history_max": 4319.0,
+        "history_max": 5738.0,
         "premium_peak": null
       },
       "Veronica (Paphos)": {
@@ -397,7 +449,7 @@
         "premium_peak": null
       },
       "Leonardo Boutique Larnaca": {
-        "history_max": 5566.0,
+        "history_max": 5586.0,
         "premium_peak": null
       },
       "Arkin Palm Beach": {
@@ -477,7 +529,7 @@
         "premium_peak": null
       },
       "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)": {
-        "history_max": 5325.0,
+        "history_max": 5385.0,
         "premium_peak": null
       },
       "Crystallo": {

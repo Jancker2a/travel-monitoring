@@ -143,13 +143,52 @@
       "created_at": "2026-12-03T05:04:27.006947+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sirena Beach Resort & Spa_2026-12-03_05-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)",
+      "duration_bucket": "",
+      "old_price": 9809.0,
+      "new_price": 10738.0,
+      "price_change": 929.0,
+      "price_change_pct": 9.470894076868182,
+      "timestamp": "2026-12-04 06:04:11.924849+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:04:27.961813+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)_2026-12-04_06-04_+9.5"
+    },
+    {
+      "hotel_name": "Amarina Queen Resort",
+      "duration_bucket": "",
+      "old_price": 10124.0,
+      "new_price": 10124.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 06:04:11.924849+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T06:04:27.961850+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Queen Resort_2026-12-04_06-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "Fantazia Resort",
+      "duration_bucket": "",
+      "old_price": 10355.0,
+      "new_price": 10355.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 06:04:11.924849+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T06:04:27.961865+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Fantazia Resort_2026-12-04_06-04_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-03T05:04:16.058735+00:00",
+    "last_processed_run": "2026-12-04T06:04:11.924849+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
-        "history_max": 10033.0,
+        "history_max": 10267.0,
         "premium_peak": null
       },
       "Concorde Moreen Beach Resort & Spa": {
@@ -173,11 +212,11 @@
         "premium_peak": null
       },
       "Rewaya Majestic Resort": {
-        "history_max": 10745.0,
+        "history_max": 10799.0,
         "premium_peak": null
       },
       "V Grand Beach Resort Sahl Hasheesh": {
-        "history_max": 10002.0,
+        "history_max": 10906.0,
         "premium_peak": null
       },
       "Fantazia Resort": {
@@ -193,11 +232,15 @@
         "premium_peak": null
       },
       "Novotel Marsa Alam": {
-        "history_max": 10180.0,
+        "history_max": 10486.0,
         "premium_peak": null
       },
       "Amarina Jannah Resort Aquapark": {
         "history_max": 10986.0,
+        "premium_peak": null
+      },
+      "Sunrise Alora Aqua Park Resort": {
+        "history_max": 10719.0,
         "premium_peak": null
       }
     }

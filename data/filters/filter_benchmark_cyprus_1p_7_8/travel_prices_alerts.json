@@ -182,10 +182,36 @@
       "created_at": "2026-12-03T05:00:44.710824+00:00",
       "threshold_percent": 8.0,
       "unique_key": "St. George Beach Hotel & Spa Resort_2026-12-03_05-00_zone_out_gone"
+    },
+    {
+      "hotel_name": "Louis Phaethon Beach",
+      "duration_bucket": "",
+      "old_price": 3851.0,
+      "new_price": 3851.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 05:58:56.592063+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T05:59:11.104402+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Louis Phaethon Beach_2026-12-04_05-58_zone_out_gone"
+    },
+    {
+      "hotel_name": "Grand Resort (Limassol)",
+      "duration_bucket": "",
+      "old_price": 8429.0,
+      "new_price": 7258.0,
+      "price_change": -1171.0,
+      "price_change_pct": -13.892513939969152,
+      "timestamp": "2026-12-04 05:58:56.592063+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-04T05:59:11.104471+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Resort (Limassol)_2026-12-04_05-58_comeback_13.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-03T05:00:26.207162+00:00",
+    "last_processed_run": "2026-12-04T05:58:56.592063+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 4539.0,
@@ -316,7 +342,7 @@
         "premium_peak": null
       },
       "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)": {
-        "history_max": 3753.0,
+        "history_max": 3764.0,
         "premium_peak": null
       }
     }

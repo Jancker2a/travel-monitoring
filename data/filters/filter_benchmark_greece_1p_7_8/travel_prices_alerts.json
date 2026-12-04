@@ -52,10 +52,49 @@
       "created_at": "2026-12-03T05:01:00.280097+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Evita Asty_2026-12-03_05-00_zone_out_gone"
+    },
+    {
+      "hotel_name": "Breeze Boutique Athens",
+      "duration_bucket": "",
+      "old_price": 2635.0,
+      "new_price": 2635.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 05:59:15.100113+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T05:59:32.065040+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Breeze Boutique Athens_2026-12-04_05-59_zone_out_gone"
+    },
+    {
+      "hotel_name": "NLH Fix",
+      "duration_bucket": "",
+      "old_price": 5899.0,
+      "new_price": 5899.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 05:59:15.100113+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T05:59:32.065108+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NLH Fix_2026-12-04_05-59_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Omnia Collection Pagrati",
+      "duration_bucket": "",
+      "old_price": 3074.0,
+      "new_price": 3074.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 05:59:15.100113+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T05:59:32.065134+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Omnia Collection Pagrati_2026-12-04_05-59_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-03T05:00:48.064834+00:00",
+    "last_processed_run": "2026-12-04T05:59:15.100113+00:00",
     "premium_state": {
       "Achillion": {
         "history_max": 2333.0,
@@ -79,6 +118,10 @@
       },
       "The Omnia Collection Pagrati": {
         "history_max": 3074.0,
+        "premium_peak": null
+      },
+      "Candia Hotel": {
+        "history_max": 2549.0,
         "premium_peak": null
       }
     }

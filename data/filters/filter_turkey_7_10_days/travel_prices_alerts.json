@@ -468,10 +468,101 @@
       "created_at": "2026-12-03T05:06:38.058480+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sealife Family Resort_2026-12-03_05-05_+22.6"
+    },
+    {
+      "hotel_name": "Granada Luxury Belek",
+      "duration_bucket": "",
+      "old_price": 6591.0,
+      "new_price": 9314.0,
+      "price_change": 2723.0,
+      "price_change_pct": 41.31391291154605,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:06:28.412497+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Granada Luxury Belek_2026-12-04_06-05_+41.3"
+    },
+    {
+      "hotel_name": "Liberty Lara (Ex Lara Beach)",
+      "duration_bucket": "",
+      "old_price": 6839.0,
+      "new_price": 7598.0,
+      "price_change": 759.0,
+      "price_change_pct": 11.098113759321539,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:06:28.412542+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Liberty Lara (Ex Lara Beach)_2026-12-04_06-05_+11.1"
+    },
+    {
+      "hotel_name": "The Sense Deluxe",
+      "duration_bucket": "",
+      "old_price": 6547.0,
+      "new_price": 7144.0,
+      "price_change": 597.0,
+      "price_change_pct": 9.118680311593096,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:06:28.412569+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Sense Deluxe_2026-12-04_06-05_+9.1"
+    },
+    {
+      "hotel_name": "Sealife Family Resort",
+      "duration_bucket": "",
+      "old_price": 6409.0,
+      "new_price": 5356.0,
+      "price_change": -1053.0,
+      "price_change_pct": -16.43002028397566,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T06:06:28.412594+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sealife Family Resort_2026-12-04_06-05_-16.4"
+    },
+    {
+      "hotel_name": "Seashell Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 6911.0,
+      "new_price": 7771.0,
+      "price_change": 860.0,
+      "price_change_pct": 12.443929966719722,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T06:06:28.412616+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seashell Resort & Spa_2026-12-04_06-05_+12.4"
+    },
+    {
+      "hotel_name": "Sueno Deluxe Belek",
+      "duration_bucket": "",
+      "old_price": 9527.0,
+      "new_price": 12685.0,
+      "price_change": 3158.0,
+      "price_change_pct": 33.14789545502257,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T06:06:28.412660+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sueno Deluxe Belek_2026-12-04_06-05_zone_out_+33.1"
+    },
+    {
+      "hotel_name": "Ducale Lara",
+      "duration_bucket": "",
+      "old_price": 10165.0,
+      "new_price": 8978.0,
+      "price_change": -1187.0,
+      "price_change_pct": -11.677324151500246,
+      "timestamp": "2026-12-04 06:05:19.148592+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-04T06:06:28.412707+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ducale Lara_2026-12-04_06-05_comeback_11.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-03T05:05:04.738510+00:00",
+    "last_processed_run": "2026-12-04T06:05:19.148592+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 7815.0,
@@ -506,7 +597,7 @@
         "premium_peak": null
       },
       "Liberty Lara (Ex Lara Beach)": {
-        "history_max": 7409.0,
+        "history_max": 7598.0,
         "premium_peak": null
       },
       "Side Crown Palace (Side)": {
@@ -578,7 +669,7 @@
         "premium_peak": null
       },
       "Granada Luxury Belek": {
-        "history_max": 7003.0,
+        "history_max": 9314.0,
         "premium_peak": null
       },
       "Side Star Park": {
@@ -594,7 +685,7 @@
         "premium_peak": 13425.0
       },
       "Seashell Resort & Spa": {
-        "history_max": 6968.0,
+        "history_max": 7771.0,
         "premium_peak": null
       },
       "Mardan Palace": {
@@ -618,15 +709,15 @@
         "premium_peak": null
       },
       "Regnum Carya Golf & Spa Resort": {
-        "history_max": 16927.0,
-        "premium_peak": 16927.0
+        "history_max": 19696.0,
+        "premium_peak": 19696.0
       },
       "Porto Bello": {
         "history_max": 5278.0,
         "premium_peak": null
       },
       "Port Side Resort": {
-        "history_max": 8065.0,
+        "history_max": 8305.0,
         "premium_peak": null
       },
       "Rixos Downtown (Antalya)": {
@@ -650,8 +741,8 @@
         "premium_peak": null
       },
       "Rixos Tersane Istanbul": {
-        "history_max": 15647.0,
-        "premium_peak": 15647.0
+        "history_max": 16777.0,
+        "premium_peak": 16777.0
       },
       "Paloma Oceana Resort (ex Paloma Beach)": {
         "history_max": 5670.0,
@@ -798,7 +889,7 @@
         "premium_peak": null
       },
       "The Sense Deluxe": {
-        "history_max": 6547.0,
+        "history_max": 7144.0,
         "premium_peak": null
       },
       "Aydinbey Queens Palace & Spa": {
@@ -890,7 +981,7 @@
         "premium_peak": null
       },
       "Eftalia Ocean (Alanya)": {
-        "history_max": 6454.0,
+        "history_max": 6854.0,
         "premium_peak": null
       },
       "Susesi Luxury Resort": {
@@ -906,8 +997,8 @@
         "premium_peak": 10165.0
       },
       "Sueno Deluxe Belek": {
-        "history_max": 9527.0,
-        "premium_peak": null
+        "history_max": 12685.0,
+        "premium_peak": 12685.0
       },
       "Ela Excellence Resort (ex. Ela Quality Resort)": {
         "history_max": 12591.0,
@@ -922,8 +1013,8 @@
         "premium_peak": null
       },
       "Dosso Dossi Down Town": {
-        "history_max": 11454.0,
-        "premium_peak": 11454.0
+        "history_max": 11551.0,
+        "premium_peak": 11551.0
       },
       "The Land Of Legends Nickelodeon": {
         "history_max": 9323.0,
@@ -1004,6 +1095,10 @@
       "Yenisehir Palas": {
         "history_max": 8857.0,
         "premium_peak": null
+      },
+      "Mirada Del Lago": {
+        "history_max": 13987.0,
+        "premium_peak": 13987.0
       }
     }
   }
