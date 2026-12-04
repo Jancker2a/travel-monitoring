@@ -208,10 +208,114 @@
       "created_at": "2026-12-04T05:59:11.104471+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Resort (Limassol)_2026-12-04_05-58_comeback_13.9"
+    },
+    {
+      "hotel_name": "Mayfair Gardens",
+      "duration_bucket": "",
+      "old_price": 3474.0,
+      "new_price": 3189.0,
+      "price_change": -285.0,
+      "price_change_pct": -8.203799654576857,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T14:49:43.663773+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair Gardens_2026-12-04_14-49_-8.2"
+    },
+    {
+      "hotel_name": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)",
+      "duration_bucket": "",
+      "old_price": 3764.0,
+      "new_price": 4358.0,
+      "price_change": 594.0,
+      "price_change_pct": 15.781083953241232,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T14:49:43.663808+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)_2026-12-04_14-49_+15.8"
+    },
+    {
+      "hotel_name": "Chrysomare",
+      "duration_bucket": "",
+      "old_price": 4353.0,
+      "new_price": 4353.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:49:43.663828+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Chrysomare_2026-12-04_14-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Constantinos The Great Beach",
+      "duration_bucket": "",
+      "old_price": 3863.0,
+      "new_price": 3863.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:49:43.663838+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Constantinos The Great Beach_2026-12-04_14-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Leonardo Cypria Maris (ex. RIU)",
+      "duration_bucket": "",
+      "old_price": 6559.0,
+      "new_price": 8989.0,
+      "price_change": 2430.0,
+      "price_change_pct": 37.0483305381918,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:49:43.663847+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Leonardo Cypria Maris (ex. RIU)_2026-12-04_14-49_zone_out_+37.0"
+    },
+    {
+      "hotel_name": "Limak Cyprus Deluxe",
+      "duration_bucket": "",
+      "old_price": 7222.0,
+      "new_price": 7222.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:49:43.663855+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Cyprus Deluxe_2026-12-04_14-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Lord's Palace",
+      "duration_bucket": "",
+      "old_price": 6069.0,
+      "new_price": 6069.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:49:43.663863+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lord's Palace_2026-12-04_14-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Salamis Bay Conti",
+      "duration_bucket": "",
+      "old_price": 5268.0,
+      "new_price": 5268.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:49:28.921427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:49:43.663873+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Salamis Bay Conti_2026-12-04_14-49_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T05:58:56.592063+00:00",
+    "last_processed_run": "2026-12-04T14:49:28.921427+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 4539.0,
@@ -242,7 +346,7 @@
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 3851.0,
+        "history_max": 3909.0,
         "premium_peak": null
       },
       "Mayfair Gardens": {
@@ -254,8 +358,8 @@
         "premium_peak": null
       },
       "Leonardo Cypria Maris (ex. RIU)": {
-        "history_max": 6559.0,
-        "premium_peak": null
+        "history_max": 8989.0,
+        "premium_peak": 8989.0
       },
       "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)": {
         "history_max": 3619.0,
@@ -274,11 +378,11 @@
         "premium_peak": null
       },
       "King Jason Paphos": {
-        "history_max": 5219.0,
+        "history_max": 5249.0,
         "premium_peak": null
       },
       "Constantinou Bros Athena Royal Beach": {
-        "history_max": 5818.0,
+        "history_max": 5868.0,
         "premium_peak": null
       },
       "Eleni Resort (ex. Eleni Holiday Village)": {
@@ -290,7 +394,7 @@
         "premium_peak": null
       },
       "Aquamare Beach & Spa": {
-        "history_max": 5299.0,
+        "history_max": 5319.0,
         "premium_peak": null
       },
       "Thalassa Boutique & SPA (ex. SENTIDO Thalassa Coral Bay)": {
@@ -342,7 +446,7 @@
         "premium_peak": null
       },
       "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)": {
-        "history_max": 3764.0,
+        "history_max": 4358.0,
         "premium_peak": null
       }
     }

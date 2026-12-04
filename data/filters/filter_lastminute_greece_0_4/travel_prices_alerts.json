@@ -78,10 +78,75 @@
       "created_at": "2026-12-03T05:06:52.646184+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Stalis Hotel Athens_2026-12-03_05-06_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Alassia Hotel",
+      "duration_bucket": "",
+      "old_price": 5040.0,
+      "new_price": 6097.0,
+      "price_change": 1057.0,
+      "price_change_pct": 20.97222222222222,
+      "timestamp": "2026-12-04 14:53:33.726731+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T14:53:47.364490+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Alassia Hotel_2026-12-04_14-53_+21.0"
+    },
+    {
+      "hotel_name": "Arion Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 5065.0,
+      "new_price": 5065.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:53:33.726731+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:53:47.364522+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Arion Athens Hotel_2026-12-04_14-53_zone_out_gone"
+    },
+    {
+      "hotel_name": "Connect Studios and Apartments",
+      "duration_bucket": "",
+      "old_price": 4489.0,
+      "new_price": 4489.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:53:33.726731+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:53:47.364532+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Connect Studios and Apartments_2026-12-04_14-53_zone_out_gone"
+    },
+    {
+      "hotel_name": "Dorian Inn",
+      "duration_bucket": "",
+      "old_price": 5093.0,
+      "new_price": 5093.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:53:33.726731+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:53:47.364540+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dorian Inn_2026-12-04_14-53_zone_out_gone"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 4867.0,
+      "new_price": 4867.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:53:33.726731+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:53:47.364548+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2026-12-04_14-53_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T06:06:35.914989+00:00",
+    "last_processed_run": "2026-12-04T14:53:33.726731+00:00",
     "premium_state": {
       "Evita Asty Hotel": {
         "history_max": 6027.0,
@@ -113,6 +178,10 @@
       },
       "Dorian Inn": {
         "history_max": 5093.0,
+        "premium_peak": null
+      },
+      "ATHENS TIARE": {
+        "history_max": 6767.0,
         "premium_peak": null
       }
     }

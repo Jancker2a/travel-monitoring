@@ -520,10 +520,62 @@
       "created_at": "2026-12-04T06:05:50.853732+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sealife Family Resort_2026-12-04_06-04_comeback_14.6"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 8248.0,
+      "new_price": 9004.0,
+      "price_change": 756.0,
+      "price_change_pct": 9.165858389912707,
+      "timestamp": "2026-12-04 14:52:17.352277+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-04T14:53:06.104875+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-04_14-52_+9.2"
+    },
+    {
+      "hotel_name": "Orange County Belek",
+      "duration_bucket": "",
+      "old_price": 8087.0,
+      "new_price": 6927.0,
+      "price_change": -1160.0,
+      "price_change_pct": -14.34400890317794,
+      "timestamp": "2026-12-04 14:52:17.352277+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T14:53:06.104911+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange County Belek_2026-12-04_14-52_-14.3"
+    },
+    {
+      "hotel_name": "Side Crown Palace (Side)",
+      "duration_bucket": "",
+      "old_price": 9329.0,
+      "new_price": 9329.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 14:52:17.352277+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T14:53:06.104934+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Crown Palace (Side)_2026-12-04_14-52_zone_out_gone"
+    },
+    {
+      "hotel_name": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)",
+      "duration_bucket": "",
+      "old_price": 10710.0,
+      "new_price": 9592.0,
+      "price_change": -1118.0,
+      "price_change_pct": -10.438842203548086,
+      "timestamp": "2026-12-04 14:52:17.352277+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-04T14:53:06.104975+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)_2026-12-04_14-52_comeback_10.4"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T06:04:57.890390+00:00",
+    "last_processed_run": "2026-12-04T14:52:17.352277+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 13657.0,
@@ -822,8 +874,8 @@
         "premium_peak": null
       },
       "The Sense Deluxe": {
-        "history_max": 10814.0,
-        "premium_peak": 10814.0
+        "history_max": 13241.0,
+        "premium_peak": 13241.0
       },
       "Royal Taj Mahal": {
         "history_max": 10973.0,
@@ -878,28 +930,28 @@
         "premium_peak": 15574.0
       },
       "Tusan Beach Resort": {
-        "history_max": 11647.0,
-        "premium_peak": 11647.0
+        "history_max": 12338.0,
+        "premium_peak": 12338.0
       },
       "Charisma Deluxe (Kusadasi)": {
-        "history_max": 12399.0,
-        "premium_peak": 12399.0
+        "history_max": 13090.0,
+        "premium_peak": 13090.0
       },
       "Elite World Kusadasi (ex Marina)": {
-        "history_max": 13690.0,
-        "premium_peak": 13690.0
+        "history_max": 14383.0,
+        "premium_peak": 14383.0
       },
       "Royal Seginus": {
-        "history_max": 19011.0,
-        "premium_peak": 19011.0
+        "history_max": 19067.0,
+        "premium_peak": 19067.0
       },
       "Korumar Deluxe": {
-        "history_max": 11537.0,
-        "premium_peak": 11537.0
+        "history_max": 12341.0,
+        "premium_peak": 12341.0
       },
       "Korumar Ephesus Beach": {
-        "history_max": 17322.0,
-        "premium_peak": 17322.0
+        "history_max": 18133.0,
+        "premium_peak": 18133.0
       }
     }
   }
