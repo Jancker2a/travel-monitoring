@@ -312,10 +312,62 @@
       "created_at": "2026-12-04T14:54:47.289664+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)_2026-12-04_14-54_+11.3"
+    },
+    {
+      "hotel_name": "Capital Coast Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 3287.0,
+      "new_price": 2053.0,
+      "price_change": -1234.0,
+      "price_change_pct": -37.54183145725586,
+      "timestamp": "2026-12-04 22:47:20.062706+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T22:48:13.156122+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Capital Coast Resort & Spa_2026-12-04_22-47_-37.5"
+    },
+    {
+      "hotel_name": "Cavo Zoe Seaside (ex. Iris Splash Beach)",
+      "duration_bucket": "",
+      "old_price": 4118.0,
+      "new_price": 2591.0,
+      "price_change": -1527.0,
+      "price_change_pct": -37.081107333657116,
+      "timestamp": "2026-12-04 22:47:20.062706+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-04T22:48:13.156158+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cavo Zoe Seaside (ex. Iris Splash Beach)_2026-12-04_22-47_-37.1"
+    },
+    {
+      "hotel_name": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)",
+      "duration_bucket": "",
+      "old_price": 5991.0,
+      "new_price": 5991.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 22:47:20.062706+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T22:48:13.156183+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)_2026-12-04_22-47_zone_out_gone"
+    },
+    {
+      "hotel_name": "NYX Limassol by Leonardo",
+      "duration_bucket": "",
+      "old_price": 5797.0,
+      "new_price": 5797.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-04 22:47:20.062706+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-04T22:48:13.156193+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NYX Limassol by Leonardo_2026-12-04_22-47_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T14:54:23.485056+00:00",
+    "last_processed_run": "2026-12-04T22:47:20.062706+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 4049.0,
@@ -390,7 +442,7 @@
         "premium_peak": null
       },
       "Mayfair Gardens": {
-        "history_max": 5738.0,
+        "history_max": 5902.0,
         "premium_peak": null
       },
       "Veronica (Paphos)": {

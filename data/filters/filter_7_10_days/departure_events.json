@@ -21769,7 +21769,7 @@
       "region": "hurghada",
       "departure_date": "2026-12-13",
       "return_date": "2026-12-20",
-      "nights": 7,
+      "nights": 7.0,
       "days_to_departure": 9.0,
       "old_min_price": "",
       "new_min_price": 4078.0,
@@ -49829,7 +49829,7 @@
       "region": "sharm-el-sheikh",
       "departure_date": "2026-12-05",
       "return_date": "2026-12-12",
-      "nights": 7,
+      "nights": 7.0,
       "days_to_departure": 1.0,
       "old_min_price": "",
       "new_min_price": 4731.0,
@@ -49879,6 +49879,26 @@
       "hotel_count": 12.0,
       "hotel_delta": -4,
       "hot_score": 63.0
+    },
+    {
+      "event_time": "2026-12-04T22:40:52+0000",
+      "departure_key": "egipt|sharm-el-sheikh|2026-12-12|2026-12-19|7|Warszawa - Modlin|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "egipt",
+      "region": "sharm-el-sheikh",
+      "departure_date": "2026-12-12",
+      "return_date": "2026-12-19",
+      "nights": 7,
+      "days_to_departure": 8.0,
+      "old_min_price": "",
+      "new_min_price": 4840.0,
+      "min_drop_pct": 0.96,
+      "p10_drop_pct": -8.13,
+      "median_drop_pct": -0.56,
+      "hotel_count": 14.0,
+      "hotel_delta": 2,
+      "hot_score": 45.0
     }
   ]
 }
