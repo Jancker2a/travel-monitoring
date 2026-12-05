@@ -143,10 +143,62 @@
       "created_at": "2026-12-04T14:53:47.364548+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Evita Asty Hotel_2026-12-04_14-53_zone_out_gone"
+    },
+    {
+      "hotel_name": "ATHENS TIARE",
+      "duration_bucket": "",
+      "old_price": 6767.0,
+      "new_price": 5047.0,
+      "price_change": -1720.0,
+      "price_change_pct": -25.417467119846314,
+      "timestamp": "2026-12-05 14:28:41.234169+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-05T14:28:58.285461+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ATHENS TIARE_2026-12-05_14-28_-25.4"
+    },
+    {
+      "hotel_name": "The Alassia Hotel",
+      "duration_bucket": "",
+      "old_price": 6097.0,
+      "new_price": 5061.0,
+      "price_change": -1036.0,
+      "price_change_pct": -16.991963260619976,
+      "timestamp": "2026-12-05 14:28:41.234169+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-05T14:28:58.285484+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Alassia Hotel_2026-12-05_14-28_-17.0"
+    },
+    {
+      "hotel_name": "Marina Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 5179.0,
+      "new_price": 4157.0,
+      "price_change": -1022.0,
+      "price_change_pct": -19.733539293299867,
+      "timestamp": "2026-12-05 14:28:41.234169+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-05T14:28:58.285493+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marina Athens Hotel_2026-12-05_14-28_-19.7"
+    },
+    {
+      "hotel_name": "Stalis Hotel Athens",
+      "duration_bucket": "",
+      "old_price": 5331.0,
+      "new_price": 4257.0,
+      "price_change": -1074.0,
+      "price_change_pct": -20.14631401238042,
+      "timestamp": "2026-12-05 14:28:41.234169+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-05T14:28:58.285499+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stalis Hotel Athens_2026-12-05_14-28_-20.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T22:45:40.368572+00:00",
+    "last_processed_run": "2026-12-05T14:28:41.234169+00:00",
     "premium_state": {
       "Evita Asty Hotel": {
         "history_max": 6027.0,
@@ -177,11 +229,19 @@
         "premium_peak": null
       },
       "Dorian Inn": {
-        "history_max": 5093.0,
+        "history_max": 5161.0,
         "premium_peak": null
       },
       "ATHENS TIARE": {
         "history_max": 6767.0,
+        "premium_peak": null
+      },
+      "Evita Asty": {
+        "history_max": 7097.0,
+        "premium_peak": null
+      },
+      "Candia Hotel": {
+        "history_max": 4707.0,
         "premium_peak": null
       }
     }

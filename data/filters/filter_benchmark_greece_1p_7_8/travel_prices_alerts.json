@@ -91,10 +91,23 @@
       "created_at": "2026-12-04T05:59:32.065134+00:00",
       "threshold_percent": 8.0,
       "unique_key": "The Omnia Collection Pagrati_2026-12-04_05-59_zone_out_gone"
+    },
+    {
+      "hotel_name": "Candia Hotel",
+      "duration_bucket": "",
+      "old_price": 2559.0,
+      "new_price": 2559.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-05 14:22:04.191260+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-05T14:22:35.923201+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Candia Hotel_2026-12-05_14-22_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T22:33:56.951935+00:00",
+    "last_processed_run": "2026-12-05T14:22:04.191260+00:00",
     "premium_state": {
       "Achillion": {
         "history_max": 2333.0,
@@ -122,6 +135,10 @@
       },
       "Candia Hotel": {
         "history_max": 2559.0,
+        "premium_peak": null
+      },
+      "Casual Kubic Athens": {
+        "history_max": 2818.0,
         "premium_peak": null
       }
     }

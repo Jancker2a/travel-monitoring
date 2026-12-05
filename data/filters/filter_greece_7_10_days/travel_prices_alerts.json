@@ -130,13 +130,26 @@
       "created_at": "2026-12-04T06:05:34.784542+00:00",
       "threshold_percent": 8.0,
       "unique_key": "NLH Fix_2026-12-04_06-04_-18.6"
+    },
+    {
+      "hotel_name": "NLH Fix",
+      "duration_bucket": "",
+      "old_price": 6187.0,
+      "new_price": 6187.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-05 14:26:56.892233+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-05T14:27:19.495093+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NLH Fix_2026-12-05_14-26_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T22:42:19.216073+00:00",
+    "last_processed_run": "2026-12-05T14:26:56.892233+00:00",
     "premium_state": {
       "Ambrosia Suites": {
-        "history_max": 4054.0,
+        "history_max": 4083.0,
         "premium_peak": null
       },
       "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE": {
@@ -181,6 +194,18 @@
       },
       "Zeus Wyndham Athens Grand": {
         "history_max": 7258.0,
+        "premium_peak": null
+      },
+      "Acropolis Select": {
+        "history_max": 4113.0,
+        "premium_peak": null
+      },
+      "Connect Studios and Apartments": {
+        "history_max": 4061.0,
+        "premium_peak": null
+      },
+      "The Alassia Hotel": {
+        "history_max": 4475.0,
         "premium_peak": null
       }
     }

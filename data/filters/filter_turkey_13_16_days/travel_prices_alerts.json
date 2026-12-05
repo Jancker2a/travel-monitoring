@@ -624,10 +624,88 @@
       "created_at": "2026-12-04T22:43:46.510384+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Trendy Lara_2026-12-04_22-42_zone_out_+12.3"
+    },
+    {
+      "hotel_name": "Limak Arcadia Sport Resort",
+      "duration_bucket": "",
+      "old_price": 7278.0,
+      "new_price": 8722.0,
+      "price_change": 1444.0,
+      "price_change_pct": 19.840615553723552,
+      "timestamp": "2026-12-05 14:27:22.516702+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-05T14:28:08.195105+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Arcadia Sport Resort_2026-12-05_14-27_+19.8"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 9004.0,
+      "new_price": 8110.0,
+      "price_change": -894.0,
+      "price_change_pct": -9.928920479786761,
+      "timestamp": "2026-12-05 14:27:22.516702+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-05T14:28:08.195140+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-05_14-27_-9.9"
+    },
+    {
+      "hotel_name": "Side Royal Palace",
+      "duration_bucket": "",
+      "old_price": 9955.0,
+      "new_price": 10180.0,
+      "price_change": 225.0,
+      "price_change_pct": 2.260170768458061,
+      "timestamp": "2026-12-05 14:27:22.516702+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-05T14:28:08.195161+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Palace_2026-12-05_14-27_zone_out_+2.3"
+    },
+    {
+      "hotel_name": "Side Royal Style (ex. Side Royal Luxury)",
+      "duration_bucket": "",
+      "old_price": 9845.0,
+      "new_price": 10070.0,
+      "price_change": 225.0,
+      "price_change_pct": 2.28542407313357,
+      "timestamp": "2026-12-05 14:27:22.516702+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-05T14:28:08.195169+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Style (ex. Side Royal Luxury)_2026-12-05_14-27_zone_out_+2.3"
+    },
+    {
+      "hotel_name": "Orange Palace",
+      "duration_bucket": "",
+      "old_price": 11179.0,
+      "new_price": 9306.0,
+      "price_change": -1873.0,
+      "price_change_pct": -16.754629215493335,
+      "timestamp": "2026-12-05 14:27:22.516702+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-05T14:28:08.195190+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange Palace_2026-12-05_14-27_comeback_16.8"
+    },
+    {
+      "hotel_name": "Spice",
+      "duration_bucket": "",
+      "old_price": 11113.0,
+      "new_price": 9462.0,
+      "price_change": -1651.0,
+      "price_change_pct": -14.85647439935211,
+      "timestamp": "2026-12-05 14:27:22.516702+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-05T14:28:08.195203+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Spice_2026-12-05_14-27_comeback_14.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-04T22:42:39.198573+00:00",
+    "last_processed_run": "2026-12-05T14:27:22.516702+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 13657.0,
@@ -678,7 +756,7 @@
         "premium_peak": 13533.0
       },
       "Limak Arcadia Sport Resort": {
-        "history_max": 7416.0,
+        "history_max": 8722.0,
         "premium_peak": null
       },
       "Liberty Lara (Ex Lara Beach)": {
