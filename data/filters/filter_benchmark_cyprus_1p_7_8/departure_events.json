@@ -1,3 +1,24 @@
 {
-  "events": []
+  "events": [
+    {
+      "event_time": "2026-12-05T22:21:05+0000",
+      "departure_key": "cypr|pafos|2026-12-12|2026-12-19|7|Katowice|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "cypr",
+      "region": "pafos",
+      "departure_date": "2026-12-12",
+      "return_date": "2026-12-19",
+      "nights": 7,
+      "days_to_departure": 7,
+      "old_min_price": "",
+      "new_min_price": 3174.0,
+      "min_drop_pct": -0.47,
+      "p10_drop_pct": -0.56,
+      "median_drop_pct": -5.93,
+      "hotel_count": 11,
+      "hotel_delta": 1,
+      "hot_score": 44
+    }
+  ]
 }

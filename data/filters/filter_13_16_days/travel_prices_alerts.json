@@ -1690,10 +1690,75 @@
       "created_at": "2026-12-05T14:26:07.212534+00:00",
       "threshold_percent": 8.0,
       "unique_key": "True Beach Resort_2026-12-05_14-25_zone_out_+38.9"
+    },
+    {
+      "hotel_name": "Amarina Queen Resort",
+      "duration_bucket": "",
+      "old_price": 7215.0,
+      "new_price": 7950.0,
+      "price_change": 735.0,
+      "price_change_pct": 10.187110187110187,
+      "timestamp": "2026-12-05 22:22:17.304466+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-05T22:23:01.015678+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Queen Resort_2026-12-05_22-22_+10.2"
+    },
+    {
+      "hotel_name": "Gemma Resort (ex. Labranda Gemma Premium Resort)",
+      "duration_bucket": "",
+      "old_price": 8607.0,
+      "new_price": 9340.0,
+      "price_change": 733.0,
+      "price_change_pct": 8.516323922388754,
+      "timestamp": "2026-12-05 22:22:17.304466+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-05T22:23:01.015715+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gemma Resort (ex. Labranda Gemma Premium Resort)_2026-12-05_22-22_+8.5"
+    },
+    {
+      "hotel_name": "Xperience Kiroseiz Parkland",
+      "duration_bucket": "",
+      "old_price": 9852.0,
+      "new_price": 10213.0,
+      "price_change": 361.0,
+      "price_change_pct": 3.6642306130734874,
+      "timestamp": "2026-12-05 22:22:17.304466+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-05T22:23:01.015737+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperience Kiroseiz Parkland_2026-12-05_22-22_zone_out_+3.7"
+    },
+    {
+      "hotel_name": "Xperience Kiroseiz Premier",
+      "duration_bucket": "",
+      "old_price": 9570.0,
+      "new_price": 10150.0,
+      "price_change": 580.0,
+      "price_change_pct": 6.0606060606060606,
+      "timestamp": "2026-12-05 22:22:17.304466+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-05T22:23:01.015748+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperience Kiroseiz Premier_2026-12-05_22-22_zone_out_+6.1"
+    },
+    {
+      "hotel_name": "Amarina Jannah Heights Resort & Aqua Park",
+      "duration_bucket": "",
+      "old_price": 12584.0,
+      "new_price": 8903.0,
+      "price_change": -3681.0,
+      "price_change_pct": -29.251430387794024,
+      "timestamp": "2026-12-05 22:22:17.304466+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-05T22:23:01.015772+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Jannah Heights Resort & Aqua Park_2026-12-05_22-22_comeback_29.3"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-05T14:25:23.157131+00:00",
+    "last_processed_run": "2026-12-05T22:22:17.304466+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9000.0,
@@ -1776,8 +1841,8 @@
         "premium_peak": 12147.0
       },
       "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
-        "history_max": 12767.0,
-        "premium_peak": 12767.0
+        "history_max": 13138.0,
+        "premium_peak": 13138.0
       },
       "Pickalbatros Palace Resort": {
         "history_max": 10840.0,
@@ -1800,8 +1865,8 @@
         "premium_peak": 13551.0
       },
       "Pickalbatros Water Valley Resort Neverland": {
-        "history_max": 15288.0,
-        "premium_peak": 15288.0
+        "history_max": 15367.0,
+        "premium_peak": 15367.0
       },
       "Pickalbatros Dana Beach Resort": {
         "history_max": 11813.0,
@@ -1820,8 +1885,8 @@
         "premium_peak": 10752.0
       },
       "Jaz Elite Amara": {
-        "history_max": 18727.0,
-        "premium_peak": 18727.0
+        "history_max": 19797.0,
+        "premium_peak": 19797.0
       },
       "Jaz Elite Asteria (Hurghada)": {
         "history_max": 16201.0,
@@ -1864,8 +1929,8 @@
         "premium_peak": 12287.0
       },
       "Jaz Makadi Star & Spa": {
-        "history_max": 18259.0,
-        "premium_peak": 18259.0
+        "history_max": 18261.0,
+        "premium_peak": 18261.0
       },
       "Jaz Makadina": {
         "history_max": 14558.0,
@@ -1896,8 +1961,8 @@
         "premium_peak": 11831.0
       },
       "Jolie Ville Resort and Casino": {
-        "history_max": 19776.0,
-        "premium_peak": 19776.0
+        "history_max": 19922.0,
+        "premium_peak": 19922.0
       },
       "Lazuli (Marsa Alam)": {
         "history_max": 10457.0,
@@ -1968,8 +2033,8 @@
         "premium_peak": 11897.0
       },
       "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
-        "history_max": 11940.0,
-        "premium_peak": 11940.0
+        "history_max": 11982.0,
+        "premium_peak": 11982.0
       },
       "Swissotel Resort El Quseir": {
         "history_max": 14444.0,
@@ -1992,12 +2057,12 @@
         "premium_peak": 12272.0
       },
       "Sunrise Alora Aqua Park Resort": {
-        "history_max": 12065.0,
-        "premium_peak": 12065.0
+        "history_max": 12067.0,
+        "premium_peak": 12067.0
       },
       "Three Corners Fayrouz Plaza Beach Resort": {
-        "history_max": 11768.0,
-        "premium_peak": 11768.0
+        "history_max": 11998.0,
+        "premium_peak": 11998.0
       },
       "Titanic Palace Resort": {
         "history_max": 10752.0,
@@ -2112,8 +2177,8 @@
         "premium_peak": 14761.0
       },
       "Sataya Resort (ex. Labranda Sataya Marsa Alam)": {
-        "history_max": 10657.0,
-        "premium_peak": 10657.0
+        "history_max": 10857.0,
+        "premium_peak": 10857.0
       },
       "Sea Star Beau Rivage": {
         "history_max": 19949.0,
@@ -2160,8 +2225,8 @@
         "premium_peak": 18787.0
       },
       "Sierra": {
-        "history_max": 16310.0,
-        "premium_peak": 16310.0
+        "history_max": 16438.0,
+        "premium_peak": 16438.0
       },
       "Sirena Beach Resort & Spa": {
         "history_max": 9627.0,
@@ -2180,8 +2245,8 @@
         "premium_peak": 11497.0
       },
       "Naama Bay Hotel & Resort": {
-        "history_max": 15318.0,
-        "premium_peak": 15318.0
+        "history_max": 15838.0,
+        "premium_peak": 15838.0
       },
       "Amphoras Beach": {
         "history_max": 18097.0,
@@ -2220,7 +2285,7 @@
         "premium_peak": null
       },
       "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
-        "history_max": 9116.0,
+        "history_max": 9340.0,
         "premium_peak": null
       },
       "Calimera Blend Paradise Resort": {
@@ -2248,7 +2313,7 @@
         "premium_peak": 12347.0
       },
       "Amarina Queen Resort": {
-        "history_max": 7760.0,
+        "history_max": 7950.0,
         "premium_peak": null
       },
       "Aurora Oriental Resort": {
@@ -2436,8 +2501,8 @@
         "premium_peak": 19789.0
       },
       "Savoy (Sharm El Sheikh)": {
-        "history_max": 19357.0,
-        "premium_peak": 19357.0
+        "history_max": 19950.0,
+        "premium_peak": 19950.0
       },
       "Pickalbatros Blu Spa Resort Hurghada": {
         "history_max": 19947.0,
