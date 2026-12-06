@@ -121,6 +121,26 @@
       "hot_score": 44
     },
     {
+      "event_time": "2026-12-06T21:54:13+0000",
+      "departure_key": "turcja|alanya|2026-12-12|2026-12-19|7|Warszawa|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "turcja",
+      "region": "alanya",
+      "departure_date": "2026-12-12",
+      "return_date": "2026-12-19",
+      "nights": 7,
+      "days_to_departure": 6,
+      "old_min_price": "",
+      "new_min_price": 1638.0,
+      "min_drop_pct": -18.95,
+      "p10_drop_pct": -17.75,
+      "median_drop_pct": -13.93,
+      "hotel_count": 14,
+      "hotel_delta": -1,
+      "hot_score": 92
+    },
+    {
       "event_time": "2026-11-24T15:56:45+0000",
       "departure_key": "turcja|belek|2026-12-05|2026-12-12|7|Katowice|",
       "event_type": "mass_price_drop",
@@ -299,6 +319,26 @@
       "hotel_count": 15,
       "hotel_delta": 0,
       "hot_score": 56
+    },
+    {
+      "event_time": "2026-12-06T21:54:13+0000",
+      "departure_key": "turcja|side|2026-12-12|2026-12-19|7|Warszawa|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "turcja",
+      "region": "side",
+      "departure_date": "2026-12-12",
+      "return_date": "2026-12-19",
+      "nights": 7,
+      "days_to_departure": 6,
+      "old_min_price": "",
+      "new_min_price": 1521.0,
+      "min_drop_pct": -19.65,
+      "p10_drop_pct": -14.12,
+      "median_drop_pct": -10.26,
+      "hotel_count": 15,
+      "hotel_delta": 0,
+      "hot_score": 72
     }
   ]
 }

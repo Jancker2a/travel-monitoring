@@ -1326,10 +1326,114 @@
       "created_at": "2026-12-06T04:00:31.176481+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Pickalbatros Aqua Park Resort (Sharm El Sheikh)_2026-12-06_03-59_comeback_8.8"
+    },
+    {
+      "hotel_name": "Sierra",
+      "duration_bucket": "",
+      "old_price": 8790.0,
+      "new_price": 9720.0,
+      "price_change": 930.0,
+      "price_change_pct": 10.580204778156997,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-06T21:55:07.333602+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sierra_2026-12-06_21-54_+10.6"
+    },
+    {
+      "hotel_name": "Amarina Jannah Heights Resort & Aqua Park",
+      "duration_bucket": "",
+      "old_price": 8915.0,
+      "new_price": 7843.0,
+      "price_change": -1072.0,
+      "price_change_pct": -12.024677509814918,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-06T21:55:07.333647+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Jannah Heights Resort & Aqua Park_2026-12-06_21-54_-12.0"
+    },
+    {
+      "hotel_name": "Amarina Queen Resort",
+      "duration_bucket": "",
+      "old_price": 8501.0,
+      "new_price": 7445.0,
+      "price_change": -1056.0,
+      "price_change_pct": -12.422067992000942,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-06T21:55:07.333658+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Queen Resort_2026-12-06_21-54_-12.4"
+    },
+    {
+      "hotel_name": "Amwaj Oyoun Resort & Casino",
+      "duration_bucket": "",
+      "old_price": 7167.0,
+      "new_price": 7792.0,
+      "price_change": 625.0,
+      "price_change_pct": 8.720524626761545,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-06T21:55:07.333666+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amwaj Oyoun Resort & Casino_2026-12-06_21-54_+8.7"
+    },
+    {
+      "hotel_name": "Novotel Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 9435.0,
+      "new_price": 8305.0,
+      "price_change": -1130.0,
+      "price_change_pct": -11.976682564917859,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-06T21:55:07.333674+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Novotel Marsa Alam_2026-12-06_21-54_-12.0"
+    },
+    {
+      "hotel_name": "Three Corners Fayrouz Plaza Beach Resort",
+      "duration_bucket": "",
+      "old_price": 9483.0,
+      "new_price": 8609.0,
+      "price_change": -874.0,
+      "price_change_pct": -9.216492671095645,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-06T21:55:07.333681+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Three Corners Fayrouz Plaza Beach Resort_2026-12-06_21-54_-9.2"
+    },
+    {
+      "hotel_name": "Pickalbatros Aqua Park Resort (Sharm El Sheikh)",
+      "duration_bucket": "",
+      "old_price": 11643.0,
+      "new_price": 12573.0,
+      "price_change": 930.0,
+      "price_change_pct": 7.987632053594434,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-06T21:55:07.333705+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Aqua Park Resort (Sharm El Sheikh)_2026-12-06_21-54_zone_out_+8.0"
+    },
+    {
+      "hotel_name": "Pickalbatros Laguna Vista Beach",
+      "duration_bucket": "",
+      "old_price": 11997.0,
+      "new_price": 12387.0,
+      "price_change": 390.0,
+      "price_change_pct": 3.2508127031757943,
+      "timestamp": "2026-12-06 21:54:20.012711+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-06T21:55:07.333714+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Laguna Vista Beach_2026-12-06_21-54_zone_out_+3.3"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-06T03:59:32.968661+00:00",
+    "last_processed_run": "2026-12-06T21:54:20.012711+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9258.0,
@@ -1576,7 +1680,7 @@
         "premium_peak": 17184.0
       },
       "Naama Waves": {
-        "history_max": 9246.0,
+        "history_max": 9605.0,
         "premium_peak": null
       },
       "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
