@@ -1,16 +1,24 @@
 {
   "macro_briefing": {
-    "headline": "Турция: горящие вылеты через 2–3 дня, но цены уже пошли вверх",
+    "headline": "Турция: горящие вылеты на 08.12–10.12, но рынок резко подорожал",
     "market_phase": "Горящие туры за 2 дн.",
-    "charter_dynamics": "Сейчас на рынке 107 туров в Турцию на 7–8 ночей для двоих. Медиана цены — 9 771 zł, а рынок за неделю заметно подорожал: +21.4% или примерно +1 701 zł. Самый дешёвый вариант стартует от 2 945 zł, но это редкие нижние точки; в среднем хорошие предложения уже стоят ощутимо дороже.",
-    "floor_status": "Лишь 0% отелей сейчас на самом дне цены — массовых распродаж нет.",
-    "strategic_directive": "Если готовы лететь уже в ближайшие 2–3 дня, брать можно, но без ожидания чуда: рынок растёт, а лучшие отели быстро разбирают. Если хотите спокойнее и без спешки, ориентируйтесь на вылет 08.12 и не переплачивайте за первые попавшиеся варианты — среди 4★ уже есть хорошие альтернативы дешевле топ-брендов.",
+    "charter_dynamics": "Туры на 8–9 ночей в Турцию для двоих сейчас идут примерно от 2 945 zł до 17 769 zł, медиана — 9 972 zł за двоих. Рынок за неделю сильно вырос: +24.1%, то есть цены уже заметно подняли. Ближайший спокойный вылет — 08.12, до него 2 дня; если не готовы к срочному решению, лучше смотреть даты ближе к 10.12, но без спешки уже не обойтись.",
+    "floor_status": "Лишь 0% отелей сейчас на минимуме сезона — массового дна по рынку нет.",
+    "strategic_directive": "Если вы готовы лететь через 1–2 дня и собирать чемоданы прямо сейчас, можно брать проверенные варианты с хорошим рейтингом. Если хотите спокойно выбрать, лучше подождать до 08.12 и следить за отдельными отелями, но в целом рынок уже идет вверх, так что сильного удешевления может и не быть.",
     "buy_now_recommendation": {
       "has_worthy_deals": true,
-      "headline": "Стоит присмотреться к этому варианту:",
+      "headline": "Стоит выбрать из этих вариантов:",
       "status_badge": "🟢 ЕСТЬ ВЫГОДНЫЕ ВАРИАНТЫ",
       "advice": "Если вы планируете поездку на ближайшее время — это самые удачные предложения по соотношению цена/качество прямо сейчас.",
       "top_picks": [
+        {
+          "hotel_name": "Korumar Ephesus Beach",
+          "price": 14752.0,
+          "score": 100,
+          "badge": "🔥 Горящий тур: вылет через 2 дн.!",
+          "why_buy": "Выгодный момент покупки (d-0…d-3), высокий рейтинг 4.6★ (14,752 zł).",
+          "offer_url": "https://fly.pl/wycieczka/turcja,kusadasi,c/korumar-ephesus-beach/p4NWPlk0CENfUIi749pnMwAAogHzNoLYHb4Yl9zqggW9rq6kilg-O_L2VqPf7eZgnorUYqBFRPUFQwvb_Q2AZIoHNQQVg5YAJyLxUHFwBcBFgEVgJAygZTpGJSAFvLJF7RdUvtQ2EAUd2_pAgg88utAQ0AAg1jAQMLUG_8Ug/?operator=TOPT&adults=2&children=2020-08-12&objectId=189269&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        },
         {
           "hotel_name": "Pine Bay Holiday Resort",
           "price": 13665.0,
@@ -23,19 +31,24 @@
     },
     "key_anomalies": [
       {
+        "type": "drop",
+        "title": "⚡ Сильный сброс цены у Pine Beach Belek",
+        "text": "Цена 5 618 zł ниже исторического минимума 8 073 zł на 30.4%. Это реальный обвал цены, а не обычная скидка."
+      },
+      {
         "type": "arbitrage",
-        "title": "✈️ Вылет из Катовице намного выгоднее",
-        "text": "Средняя цена вылета из Katowice — 6 037 zł, а из Warszawa - Okęcie — 8 719 zł. Разница 2 682 zł на тех же турецких турах — это уже серьёзная экономия."
+        "title": "Вылет из Katowice намного выгоднее",
+        "text": "Вылет из Katowice в среднем дешевле Warszawa - Okęcie на 3 228 zł: медиана 6 037 zł против 9 265 zł. Если аэропорт не принципиален, это очень ощутимая экономия."
       },
       {
         "type": "duration",
-        "title": "⏳ 8 ночей выгоднее 7 ночей",
-        "text": "8 ночей стоят в среднем 7 047 zł, а 7 ночей — 12 866 zł. То есть более длинный тур сейчас даже дешевле на 5 819 zł, что выглядит как очень сильная аномалия."
+        "title": "9 дней почти не дороже 7 дней",
+        "text": "Доплата за отдых 9 ночей вместо 7 — всего 57 zł, то есть 28 zł в день. Если есть подходящий вариант на 9 дней, его брать особенно выгодно."
       },
       {
-        "type": "drop",
-        "title": "⚡ Pine Beach Belek ушёл в заметный скидочный провал",
-        "text": "Отель стоит 5 618 zł при историческом минимуме 8 073 zł. Это один из лучших сигналов на рынке прямо сейчас."
+        "type": "overprice",
+        "title": "Часть премиальных 4–5★ заметно перегрета",
+        "text": "Например, Acanthus & Cennet Barut Collection стоит 16 447 zł, а Barut Hemera — 15 129 zł. При таком рынке это уже явно дорогие варианты, и переплата за бренд здесь большая."
       },
       {
         "type": "drop",
@@ -55,15 +68,15 @@
     "Acanthus & Cennet Barut Collection": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 14,742 zł на 103% выше обычной средней этого отеля (7,266 zł).",
+      "rationale": "Цена 16,447 zł на 118% выше обычной средней этого отеля (7,528 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +16% к премиум 4★",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-4.",
+      "fair_price_badge": "⚠️ +24% к премиум 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +16% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (7,266 zł).",
+      "fair_price_tip": "Цена на +24% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (7,528 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -71,10 +84,10 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 4433.0,
-        "savings_pln": 4433.0,
+        "savings": 6138.0,
+        "savings_pln": 6138.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Adalya Elite Lara": {
@@ -88,7 +101,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +6% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,424 zł).",
+      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (6,424 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -99,21 +112,21 @@
         "savings": 1076.0,
         "savings_pln": 1076.0,
         "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Alaiye Kleopatra": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 7,846 zł на 107% выше обычной средней этого отеля (3,793 zł).",
+      "rationale": "Цена 8,806 zł на 117% выше обычной средней этого отеля (4,054 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +37% к эконом 4★",
+      "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +37% отличается от сопоставимых отелей сегмента эконом 4★ (5,733 zł) или превышает историческую норму отеля (3,793 zł).",
+      "fair_price_tip": "Цена на -12% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (4,054 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -123,15 +136,15 @@
     "Arsi Blue Beach": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,982 zł на 81% выше обычной средней этого отеля (6,631 zł).",
+      "rationale": "Цена 12,994 zł на 82% выше обычной средней этого отеля (7,122 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -6% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (6,631 zł).",
+      "fair_price_tip": "Цена на -2% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (7,122 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -139,24 +152,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1673.0,
-        "savings_pln": 1673.0,
+        "savings": 2685.0,
+        "savings_pln": 2685.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Arsi Enfi City Beach": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,982 zł на 57% выше обычной средней этого отеля (7,613 zł).",
+      "rationale": "Цена 12,994 zł на 38% выше обычной средней этого отеля (9,406 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -6% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (7,613 zł).",
+      "fair_price_tip": "Цена на -2% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (9,406 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -164,16 +177,16 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1673.0,
-        "savings_pln": 1673.0,
+        "savings": 2685.0,
+        "savings_pln": 2685.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Aska Lara Resort & Spa": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,425 zł на 52% выше обычной средней этого отеля (6,189 zł).",
+      "rationale": "Цена 9,425 zł на 33% выше обычной средней этого отеля (7,068 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -181,32 +194,25 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,189 zł).",
+      "fair_price_tip": "Цена на -6% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,068 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": {
-        "hotel_name": "Alaiye Kleopatra",
-        "price": 7846.0,
-        "savings": 1579.0,
-        "savings_pln": 1579.0,
-        "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/alaiye-kleopatra/pgta8qMDuEV6uY-t8afN2iAAogGL0uNjEwT_Kuf0rjVLuQEXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIpj1QAVgrYAJqAkFJciEcEe2iARvgkEAYvbInqwS70hy5BBMBraWQpgUCEmMBAwb8knqG/?operator=BVBE&adults=2&children=2020-08-12&objectId=10684&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
-      }
+      "dupe_suggestion": null
     },
     "Aydinbey Kings Palace": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,156 zł на 138% выше обычной средней этого отеля (5,111 zł).",
+      "rationale": "Цена 13,231 zł на 159% выше обычной средней этого отеля (5,111 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "🎯 Окно покупки: D-4…D-7 (сейчас!)",
+      "booking_window_class": "in_window",
+      "booking_window_tip": "Текущий момент (D-4) совпадает со скидочным окном (D-4…D-7), и цена снижена относительно нормы (13,231 zł при медиане 14,777 zł).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -5% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (5,111 zł).",
+      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (5,111 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -214,24 +220,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1847.0,
-        "savings_pln": 1847.0,
+        "savings": 2922.0,
+        "savings_pln": 2922.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Aydinbey Queens Palace & Spa": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,824 zł на 46% выше обычной средней этого отеля (8,125 zł).",
+      "rationale": "Цена 12,806 zł на 58% выше обычной средней этого отеля (8,125 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое дно цены наступает за D-1…D-3. Сейчас D-4 (рано).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -7% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (8,125 zł).",
+      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (8,125 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -239,24 +245,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1515.0,
-        "savings_pln": 1515.0,
+        "savings": 2497.0,
+        "savings_pln": 2497.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Baia Lara": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,866 zł на 131% выше обычной средней этого отеля (5,574 zł).",
+      "rationale": "Цена 14,200 zł на 143% выше обычной средней этого отеля (5,836 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-8…D-14) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +1% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (5,574 zł).",
+      "fair_price_tip": "Цена на +7% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (5,836 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -264,24 +270,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 2557.0,
-        "savings_pln": 2557.0,
+        "savings": 3891.0,
+        "savings_pln": 3891.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Barut Hemera": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 13,613 zł на 103% выше обычной средней этого отеля (6,695 zł).",
+      "rationale": "Цена 15,129 zł на 117% выше обычной средней этого отеля (6,956 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +7% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (6,695 zł).",
+      "fair_price_tip": "Цена на +14% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (6,956 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -289,49 +295,49 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 3304.0,
-        "savings_pln": 3304.0,
+        "savings": 4820.0,
+        "savings_pln": 4820.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Bayou Lara": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 15,847 zł на 38% выше обычной средней этого отеля (11,453 zł).",
+      "rationale": "Цена 17,747 zł на 42% выше обычной средней этого отеля (12,542 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +24% к премиум 4★",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
+      "fair_price_badge": "⚠️ +33% к премиум 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +24% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (11,453 zł).",
+      "fair_price_tip": "Цена на +33% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (12,542 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
         "hotel_name": "Acanthus & Cennet Barut Collection",
-        "price": 14742.0,
-        "savings": 1105.0,
-        "savings_pln": 1105.0,
+        "price": 16447.0,
+        "savings": 1300.0,
+        "savings_pln": 1300.0,
         "rating": 4.9,
-        "offer_url": "https://fly.pl/wycieczka/turcja,side,c/barut-cennet/pv6nn4sh-OvJrhHFEJWbLUAAogkCNd91UcFIzfJCCX8cgaDAgp4KGNK6invjIwPANDrEEqBFRPUFQwu77T2AZIlnNQQVhDYAJyNB0DDwAVAxcAXAVYBFYCQMoGU6poUgBb2xxeu3dL7UNhACDRi9IJDQBRvMDFsgICDWMBAgz3_BLt/?operator=TOPT&adults=2&children=2020-08-12&objectId=9066&durationFrom=6&durationTo=10&departureDate=2026-12-09&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=6&nights=6"
+        "offer_url": "https://fly.pl/wycieczka/turcja,side,c/barut-cennet/p8G-UulGWUjRZ198X2b4TdAAogkCNd91UcFIzfJCCX8cgaDLQ_oYWcpIcR7snT8Yu54tsqBFRPUFQwqMfV2AZIv4ABUEFYUmACcjQdAw8AFQQXAFwEWARWAkDKBlOqaFIAW9scXrt3S-1DYQAg0ovSCQ0AUbvAxbICAg1jAQIM0oKWxA/?operator=TOPT&adults=2&children=2020-08-12&objectId=9066&durationFrom=6&durationTo=10&departureDate=2026-12-10&returnDate=2026-12-17&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Castival (ex. La Grande Resort & Spa)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,691 zł на 25% выше обычной средней этого отеля (7,745 zł).",
+      "rationale": "Цена 9,967 zł на 20% выше обычной средней этого отеля (8,307 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое дно цены наступает за D-1…D-3. Сейчас D-4 (рано).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,745 zł).",
+      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (8,307 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -339,16 +345,16 @@
       "dupe_suggestion": {
         "hotel_name": "Ramada Resort Lara",
         "price": 8457.0,
-        "savings": 1234.0,
-        "savings_pln": 1234.0,
+        "savings": 1510.0,
+        "savings_pln": 1510.0,
         "rating": 4.5,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIiUJQAVgrYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQMLJOPz5A/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Club Sera": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 10,485 zł на 38% выше обычной средней этого отеля (7,623 zł).",
+      "rationale": "Цена 10,485 zł на 31% выше обычной средней этого отеля (7,982 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -356,7 +362,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +7% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,623 zł).",
+      "fair_price_tip": "Цена на +5% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,982 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -367,7 +373,7 @@
         "savings": 1220.0,
         "savings_pln": 1220.0,
         "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Concorde Deluxe Resort": {
@@ -379,34 +385,34 @@
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +22% к премиум 5★",
+      "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +22% отличается от сопоставимых отелей сегмента премиум 5★ (14,561 zł) или превышает историческую норму отеля (8,842 zł).",
+      "fair_price_tip": "Цена на +7% отличается от сопоставимых отелей сегмента премиум 5★ (16,644 zł) или превышает историческую норму отеля (8,842 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Voyage Belek Golf & Spa",
-        "price": 15547.0,
-        "savings": 2222.0,
-        "savings_pln": 2222.0,
-        "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,belek/voyage-belek-select/pc0zCmrV19ECovwYkxhU45AAog3EYZ_eg4nbvZl4PtfZMV8wgp4KGNK6invjIwPANDrEEqBFRPUFQwu77T2AZIu3lQQVhDYAJyNB0DDwAVAxcAXAVYBFYCQMoGU6poUgBb2B5evnVL7UNhACDRi9IJDQBRtsDFsgICDWMBAgtpovu_/?operator=TOPT&adults=2&children=2020-08-12&objectId=1771&durationFrom=6&durationTo=10&departureDate=2026-12-09&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=6&nights=6"
+        "hotel_name": "Titanic Deluxe Lara (ex. Titanic Beach Lara)",
+        "price": 15761.0,
+        "savings": 2008.0,
+        "savings_pln": 2008.0,
+        "rating": 4.6,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/titanic-resort-antalya/psZ1kkDlwqQb7mOXPdjUHkAAogkQASER86lD_2uPX9km86F7Q_oYWcpIcR7snT8Yu54tsqBFRPUFQwqMfV2AZIkXtQQVhSYAJyNB0DDwAVBBcAXARYBFYCQMoGU6poUgBbzB5eynVL7UNhACDSi9IJDQBRl8DFsgICDWMBAgZS4f9N/?operator=TOPT&adults=2&children=2020-08-12&objectId=1700&durationFrom=6&durationTo=10&departureDate=2026-12-10&returnDate=2026-12-17&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Delphin Imperial Lara": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 13,239 zł на 52% выше обычной средней этого отеля (8,687 zł).",
+      "rationale": "Цена 16,555 zł на 66% выше обычной средней этого отеля (9,990 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-8…D-14) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -9% отличается от сопоставимых отелей сегмента премиум 5★ (14,561 zł) или превышает историческую норму отеля (8,687 zł).",
+      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента премиум 5★ (16,644 zł) или превышает историческую норму отеля (9,990 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -414,16 +420,16 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 2930.0,
-        "savings_pln": 2930.0,
+        "savings": 6246.0,
+        "savings_pln": 6246.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Diamond De Luxe ( Colakli)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 10,105 zł на 73% выше обычной средней этого отеля (5,827 zł).",
+      "rationale": "Цена 10,105 zł на 73% выше обычной средней этого отеля (5,840 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -431,57 +437,32 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (5,827 zł).",
+      "fair_price_tip": "Цена на +1% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (5,840 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Limak Atlantis",
-        "price": 8858.0,
-        "savings": 1247.0,
-        "savings_pln": 1247.0,
-        "rating": 4.6,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,belek/limak-atlantis/pB2uhXV39osY6XpOY_EWMlAAogeCnpvhC6GGTA9qj0rdtVsnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZImkVQAVgrYAJqA1VBSXIhHBGCogEbyc1BGIvXF6sE7_EquQQTAa-dkvUDAhJjAQIOuesLEw/?operator=BVBE&adults=2&children=2020-08-12&objectId=1730&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Ramada Resort Lara",
+        "price": 8457.0,
+        "savings": 1648.0,
+        "savings_pln": 1648.0,
+        "rating": 4.5,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Eftalia Ocean (Alanya)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,034 zł на 40% выше обычной средней этого отеля (6,431 zł).",
+      "rationale": "Цена 11,773 zł на 83% выше обычной средней этого отеля (6,431 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ Дороже обычного",
+      "booking_window_badge": "",
+      "booking_window_class": "in_window",
+      "booking_window_tip": "Период D-4…D-7 исторически благоприятен для покупки, но сейчас отель продаётся по обычной цене (11,773 zł при норме 9,797 zł).",
+      "fair_price_badge": "⚠️ +17% к комфорт 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -8% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,431 zł).",
-      "gem_badge": "",
-      "gem_tip": "",
-      "flash_drop_badge": "",
-      "flash_drop_tip": "",
-      "dupe_suggestion": {
-        "hotel_name": "Alaiye Kleopatra",
-        "price": 7846.0,
-        "savings": 1188.0,
-        "savings_pln": 1188.0,
-        "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/alaiye-kleopatra/pgta8qMDuEV6uY-t8afN2iAAogGL0uNjEwT_Kuf0rjVLuQEXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIpj1QAVgrYAJqAkFJciEcEe2iARvgkEAYvbInqwS70hy5BBMBraWQpgUCEmMBAwb8knqG/?operator=BVBE&adults=2&children=2020-08-12&objectId=10684&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
-      }
-    },
-    "Fame Residence Lara (Antalya)": {
-      "verdict": "OVERPRICED",
-      "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,998 zł на 29% выше обычной средней этого отеля (10,057 zł).",
-      "risk_assessment": "Следите за доступностью номеров перед вылетом.",
-      "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ Дороже обычного",
-      "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +2% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (10,057 zł).",
+      "fair_price_tip": "Цена на +17% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (6,431 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -489,10 +470,35 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 2689.0,
-        "savings_pln": 2689.0,
+        "savings": 1464.0,
+        "savings_pln": 1464.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
+    },
+    "Fame Residence Lara (Antalya)": {
+      "verdict": "OVERPRICED",
+      "badge_text": "🔴 ДОРОГО",
+      "rationale": "Цена 14,376 zł на 36% выше обычной средней этого отеля (10,556 zł).",
+      "risk_assessment": "Следите за доступностью номеров перед вылетом.",
+      "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-8…D-14) уже прошло. Текущий день: D-4.",
+      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_class": "fair-overpriced",
+      "fair_price_tip": "Цена на +8% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (10,556 zł).",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": {
+        "hotel_name": "Royal Wings",
+        "price": 10309.0,
+        "savings": 4067.0,
+        "savings_pln": 4067.0,
+        "rating": 4.8,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Gardenia (Alanya)": {
@@ -506,7 +512,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,799 zł).",
+      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,799 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -517,13 +523,13 @@
         "savings": 1222.0,
         "savings_pln": 1222.0,
         "rating": 4.5,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIiUJQAVgrYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQMLJOPz5A/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Granada Luxury Belek": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,995 zł на 45% выше обычной средней этого отеля (8,292 zł).",
+      "rationale": "Цена 11,995 zł на 38% выше обычной средней этого отеля (8,712 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -531,7 +537,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -6% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (8,292 zł).",
+      "fair_price_tip": "Цена на -10% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (8,712 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -542,7 +548,7 @@
         "savings": 1686.0,
         "savings_pln": 1686.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Grand Park Lara": {
@@ -556,32 +562,25 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -8% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,581 zł).",
+      "fair_price_tip": "Цена на -10% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,581 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": {
-        "hotel_name": "Alaiye Kleopatra",
-        "price": 7846.0,
-        "savings": 1159.0,
-        "savings_pln": 1159.0,
-        "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/alaiye-kleopatra/pgta8qMDuEV6uY-t8afN2iAAogGL0uNjEwT_Kuf0rjVLuQEXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIpj1QAVgrYAJqAkFJciEcEe2iARvgkEAYvbInqwS70hy5BBMBraWQpgUCEmMBAwb8knqG/?operator=BVBE&adults=2&children=2020-08-12&objectId=10684&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
-      }
+      "dupe_suggestion": null
     },
     "Grand Seker": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 7,919 zł на 76% выше обычной средней этого отеля (4,499 zł).",
+      "rationale": "Цена 8,879 zł на 96% выше обычной средней этого отеля (4,537 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +38% к эконом 4★",
+      "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +38% отличается от сопоставимых отелей сегмента эконом 4★ (5,733 zł) или превышает историческую норму отеля (4,499 zł).",
+      "fair_price_tip": "Цена на -11% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (4,537 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -591,7 +590,7 @@
     "Innvista Belek (ex. Vera Verde)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,569 zł на 40% выше обычной средней этого отеля (6,830 zł).",
+      "rationale": "Цена 9,569 zł на 33% выше обычной средней этого отеля (7,202 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -599,7 +598,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -2% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,830 zł).",
+      "fair_price_tip": "Цена на -5% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,202 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -610,21 +609,21 @@
         "savings": 1112.0,
         "savings_pln": 1112.0,
         "rating": 4.5,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIiUJQAVgrYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQMLJOPz5A/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Kamelya Selin": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,850 zł на 22% выше обычной средней этого отеля (9,702 zł).",
+      "rationale": "Цена 12,823 zł на 32% выше обычной средней этого отеля (9,702 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое дно цены наступает за D-1…D-3. Сейчас D-4 (рано).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -7% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (9,702 zł).",
+      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (9,702 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -632,24 +631,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1541.0,
-        "savings_pln": 1541.0,
+        "savings": 2514.0,
+        "savings_pln": 2514.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Kleopatra Arsi (ex. Kleopatra Inn)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,955 zł на 43% выше обычной средней этого отеля (8,384 zł).",
+      "rationale": "Цена 12,923 zł на 32% выше обычной средней этого отеля (9,766 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -6% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (8,384 zł).",
+      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (9,766 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -657,10 +656,10 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1646.0,
-        "savings_pln": 1646.0,
+        "savings": 2614.0,
+        "savings_pln": 2614.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Korumar Deluxe": {
@@ -682,27 +681,9 @@
       "dupe_suggestion": null
     },
     "Korumar Ephesus Beach": {
-      "verdict": "OVERPRICED",
-      "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 14,752 zł на 1% выше обычной средней этого отеля (14,752 zł).",
-      "risk_assessment": "Следите за доступностью номеров перед вылетом.",
-      "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "",
-      "fair_price_class": "",
-      "fair_price_tip": "",
-      "gem_badge": "",
-      "gem_tip": "",
-      "flash_drop_badge": "",
-      "flash_drop_tip": "",
-      "dupe_suggestion": null
-    },
-    "Liberty Lara (Ex Lara Beach)": {
       "verdict": "WAIT",
       "badge_text": "🟡 ПОДОЖДАТЬ",
-      "rationale": "Отель сейчас стоит 9,399 zł — это обычная базовая цена за сезон (медиана 8,621 zł).",
+      "rationale": "Отель сейчас стоит 14,752 zł — это обычная базовая цена за сезон (медиана 14,752 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Спешить не нужно, добавьте в «Избранное» (☆) и подождите.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -717,10 +698,10 @@
       "flash_drop_tip": "",
       "dupe_suggestion": null
     },
-    "Limak Arcadia Sport Resort": {
+    "Liberty Lara (Ex Lara Beach)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 8,582 zł на 92% выше обычной средней этого отеля (4,470 zł).",
+      "rationale": "Цена 10,359 zł на 20% выше обычной средней этого отеля (8,621 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -728,7 +709,32 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -12% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (4,470 zł).",
+      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (8,621 zł).",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": {
+        "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+        "price": 9265.0,
+        "savings": 1094.0,
+        "savings_pln": 1094.0,
+        "rating": 4.7,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
+    },
+    "Limak Arcadia Sport Resort": {
+      "verdict": "OVERPRICED",
+      "badge_text": "🔴 ДОРОГО",
+      "rationale": "Цена 8,582 zł на 89% выше обычной средней этого отеля (4,539 zł).",
+      "risk_assessment": "Следите за доступностью номеров перед вылетом.",
+      "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
+      "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
+      "booking_window_class": "panic",
+      "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_class": "fair-overpriced",
+      "fair_price_tip": "Цена на -14% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (4,539 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -738,7 +744,7 @@
     "Limak Atlantis": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 8,858 zł на 88% выше обычной средней этого отеля (4,702 zł).",
+      "rationale": "Цена 9,664 zł на 106% выше обычной средней этого отеля (4,702 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -746,24 +752,24 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -9% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (4,702 zł).",
+      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (4,702 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Alaiye Kleopatra",
-        "price": 7846.0,
-        "savings": 1012.0,
-        "savings_pln": 1012.0,
-        "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/alaiye-kleopatra/pgta8qMDuEV6uY-t8afN2iAAogGL0uNjEwT_Kuf0rjVLuQEXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIpj1QAVgrYAJqAkFJciEcEe2iARvgkEAYvbInqwS70hy5BBMBraWQpgUCEmMBAwb8knqG/?operator=BVBE&adults=2&children=2020-08-12&objectId=10684&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Ramada Resort Lara",
+        "price": 8457.0,
+        "savings": 1207.0,
+        "savings_pln": 1207.0,
+        "rating": 4.5,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Limak Lara De Luxe": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,453 zł на 91% выше обычной средней этого отеля (4,947 zł).",
+      "rationale": "Цена 9,563 zł на 89% выше обычной средней этого отеля (5,071 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -771,24 +777,24 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (4,947 zł).",
+      "fair_price_tip": "Цена на -5% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (5,071 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Alaiye Kleopatra",
-        "price": 7846.0,
-        "savings": 1607.0,
-        "savings_pln": 1607.0,
-        "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/alaiye-kleopatra/pgta8qMDuEV6uY-t8afN2iAAogGL0uNjEwT_Kuf0rjVLuQEXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIpj1QAVgrYAJqAkFJciEcEe2iARvgkEAYvbInqwS70hy5BBMBraWQpgUCEmMBAwb8knqG/?operator=BVBE&adults=2&children=2020-08-12&objectId=10684&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Ramada Resort Lara",
+        "price": 8457.0,
+        "savings": 1106.0,
+        "savings_pln": 1106.0,
+        "rating": 4.5,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Limak Limra": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 8,399 zł на 114% выше обычной средней этого отеля (3,916 zł).",
+      "rationale": "Цена 8,399 zł на 108% выше обычной средней этого отеля (4,040 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -796,7 +802,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ +47% к эконом 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +47% отличается от сопоставимых отелей сегмента эконом 4★ (5,733 zł) или превышает историческую норму отеля (3,916 zł).",
+      "fair_price_tip": "Цена на +47% отличается от сопоставимых отелей сегмента эконом 4★ (5,733 zł) или превышает историческую норму отеля (4,040 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -806,15 +812,15 @@
     "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,251 zł на 95% выше обычной средней этого отеля (6,282 zł).",
+      "rationale": "Цена 13,381 zł на 84% выше обычной средней этого отеля (7,258 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (6,282 zł).",
+      "fair_price_tip": "Цена на +1% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (7,258 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -822,16 +828,16 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1942.0,
-        "savings_pln": 1942.0,
+        "savings": 3072.0,
+        "savings_pln": 3072.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Melas Lara": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,385 zł на 30% выше обычной средней этого отеля (9,525 zł).",
+      "rationale": "Цена 12,385 zł на 24% выше обычной средней этого отеля (10,013 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -839,7 +845,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (9,525 zł).",
+      "fair_price_tip": "Цена на -7% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (10,013 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -850,7 +856,7 @@
         "savings": 2076.0,
         "savings_pln": 2076.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Melas Resort": {
@@ -864,7 +870,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +6% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,887 zł).",
+      "fair_price_tip": "Цена на +4% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,887 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -875,7 +881,7 @@
         "savings": 1132.0,
         "savings_pln": 1132.0,
         "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Miracle Resort": {
@@ -889,7 +895,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +9% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (5,762 zł).",
+      "fair_price_tip": "Цена на +6% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (5,762 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -900,7 +906,7 @@
         "savings": 1408.0,
         "savings_pln": 1408.0,
         "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Nerton": {
@@ -912,26 +918,26 @@
       "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +28% к премиум 4★",
+      "fair_price_badge": "⚠️ +23% к премиум 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +28% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (12,582 zł).",
+      "fair_price_tip": "Цена на +23% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (12,582 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Acanthus & Cennet Barut Collection",
-        "price": 14742.0,
-        "savings": 1605.0,
-        "savings_pln": 1605.0,
-        "rating": 4.9,
-        "offer_url": "https://fly.pl/wycieczka/turcja,side,c/barut-cennet/pv6nn4sh-OvJrhHFEJWbLUAAogkCNd91UcFIzfJCCX8cgaDAgp4KGNK6invjIwPANDrEEqBFRPUFQwu77T2AZIlnNQQVhDYAJyNB0DDwAVAxcAXAVYBFYCQMoGU6poUgBb2xxeu3dL7UNhACDRi9IJDQBRvMDFsgICDWMBAgz3_BLt/?operator=TOPT&adults=2&children=2020-08-12&objectId=9066&durationFrom=6&durationTo=10&departureDate=2026-12-09&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=6&nights=6"
+        "hotel_name": "Royal Wings",
+        "price": 10309.0,
+        "savings": 6038.0,
+        "savings_pln": 6038.0,
+        "rating": 4.8,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Orange Palace": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 10,171 zł на 55% выше обычной средней этого отеля (6,554 zł).",
+      "rationale": "Цена 10,171 zł на 37% выше обычной средней этого отеля (7,436 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -939,18 +945,18 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +4% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,554 zł).",
+      "fair_price_tip": "Цена на +1% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,436 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Limak Atlantis",
-        "price": 8858.0,
-        "savings": 1313.0,
-        "savings_pln": 1313.0,
-        "rating": 4.6,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,belek/limak-atlantis/pB2uhXV39osY6XpOY_EWMlAAogeCnpvhC6GGTA9qj0rdtVsnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZImkVQAVgrYAJqA1VBSXIhHBGCogEbyc1BGIvXF6sE7_EquQQTAa-dkvUDAhJjAQIOuesLEw/?operator=BVBE&adults=2&children=2020-08-12&objectId=1730&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Ramada Resort Lara",
+        "price": 8457.0,
+        "savings": 1714.0,
+        "savings_pln": 1714.0,
+        "rating": 4.5,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Pine Bay Holiday Resort": {
@@ -982,32 +988,32 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,618 zł).",
+      "fair_price_tip": "Цена на +0% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,618 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Limak Atlantis",
-        "price": 8858.0,
-        "savings": 1167.0,
-        "savings_pln": 1167.0,
-        "rating": 4.6,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,belek/limak-atlantis/pB2uhXV39osY6XpOY_EWMlAAogeCnpvhC6GGTA9qj0rdtVsnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZImkVQAVgrYAJqA1VBSXIhHBGCogEbyc1BGIvXF6sE7_EquQQTAa-dkvUDAhJjAQIOuesLEw/?operator=BVBE&adults=2&children=2020-08-12&objectId=1730&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Ramada Resort Lara",
+        "price": 8457.0,
+        "savings": 1568.0,
+        "savings_pln": 1568.0,
+        "rating": 4.5,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Porto Bello": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,898 zł на 152% выше обычной средней этого отеля (4,729 zł).",
+      "rationale": "Цена 13,149 zł на 170% выше обычной средней этого отеля (4,866 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -7% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (4,729 zł).",
+      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (4,866 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1015,24 +1021,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1589.0,
-        "savings_pln": 1589.0,
+        "savings": 2840.0,
+        "savings_pln": 2840.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Ramada Plaza Antalya": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 13,440 zł на 118% выше обычной средней этого отеля (6,177 zł).",
+      "rationale": "Цена 14,976 zł на 129% выше обычной средней этого отеля (6,541 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +5% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (6,177 zł).",
+      "fair_price_tip": "Цена на +13% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (6,541 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1040,24 +1046,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 3131.0,
-        "savings_pln": 3131.0,
+        "savings": 4667.0,
+        "savings_pln": 4667.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Ramada Resort Lara": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 8,457 zł на 39% выше обычной средней этого отеля (6,103 zł).",
+      "rationale": "Цена 8,457 zł на 37% выше обычной средней этого отеля (6,160 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_badge": "⚠️ +48% к эконом 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -13% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,103 zł).",
+      "fair_price_tip": "Цена на +48% отличается от сопоставимых отелей сегмента эконом 4★ (5,733 zł) или превышает историческую норму отеля (6,160 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1067,7 +1073,7 @@
     "Royal Dragon": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,867 zł на 75% выше обычной средней этого отеля (5,627 zł).",
+      "rationale": "Цена 9,867 zł на 72% выше обычной средней этого отеля (5,751 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -1075,24 +1081,24 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +1% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (5,627 zł).",
+      "fair_price_tip": "Цена на -2% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (5,751 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Limak Atlantis",
-        "price": 8858.0,
-        "savings": 1009.0,
-        "savings_pln": 1009.0,
-        "rating": 4.6,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,belek/limak-atlantis/pB2uhXV39osY6XpOY_EWMlAAogeCnpvhC6GGTA9qj0rdtVsnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZImkVQAVgrYAJqA1VBSXIhHBGCogEbyc1BGIvXF6sE7_EquQQTAa-dkvUDAhJjAQIOuesLEw/?operator=BVBE&adults=2&children=2020-08-12&objectId=1730&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Ramada Resort Lara",
+        "price": 8457.0,
+        "savings": 1410.0,
+        "savings_pln": 1410.0,
+        "rating": 4.5,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Royal Taj Mahal": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,771 zł на 41% выше обычной средней этого отеля (6,911 zł).",
+      "rationale": "Цена 9,771 zł на 24% выше обычной средней этого отеля (7,850 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -1100,7 +1106,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +0% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,911 zł).",
+      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,850 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1111,13 +1117,13 @@
         "savings": 1314.0,
         "savings_pln": 1314.0,
         "rating": 4.5,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIiUJQAVgrYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQMLJOPz5A/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Royal Wings": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 10,309 zł на 34% выше обычной средней этого отеля (7,690 zł).",
+      "rationale": "Цена 10,309 zł на 22% выше обычной средней этого отеля (8,454 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -1125,7 +1131,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +6% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,690 zł).",
+      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (8,454 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1136,13 +1142,13 @@
         "savings": 1044.0,
         "savings_pln": 1044.0,
         "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Seaden Quality Resort & Spa": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,043 zł на 62% выше обычной средней этого отеля (6,797 zł).",
+      "rationale": "Цена 11,043 zł на 60% выше обычной средней этого отеля (6,921 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
@@ -1150,7 +1156,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +13% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (6,797 zł).",
+      "fair_price_tip": "Цена на +10% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (6,921 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1161,21 +1167,21 @@
         "savings": 1778.0,
         "savings_pln": 1778.0,
         "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Sealife Family Resort": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,763 zł на 43% выше обычной средней этого отеля (8,210 zł).",
+      "rationale": "Цена 12,802 zł на 45% выше обычной средней этого отеля (8,816 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое дно цены наступает за D-1…D-3. Сейчас D-4 (рано).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -8% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (8,210 zł).",
+      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (8,816 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1183,10 +1189,10 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1454.0,
-        "savings_pln": 1454.0,
+        "savings": 2493.0,
+        "savings_pln": 2493.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Seashell Resort & Spa": {
@@ -1200,7 +1206,7 @@
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,850 zł).",
+      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (7,850 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1211,7 +1217,7 @@
         "savings": 1172.0,
         "savings_pln": 1172.0,
         "rating": 4.5,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIiUJQAVgrYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQMLJOPz5A/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/ramada-resort-lara/pU3wmch1KLDSDJYlQe9DNQAAogy9kvCNncX_LWurbBXJ7fSXUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIiUJQAVgiYAJqA0FJK3IhHBGErwEbhJBAGJCjJ6sErdYcuQQTAen3taUFAhJjAQML1Z7JNQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=119313&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
@@ -1235,40 +1241,40 @@
     "Side Moon Palace": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 10,762 zł на 194% выше обычной средней этого отеля (3,663 zł).",
+      "rationale": "Цена 11,353 zł на 199% выше обычной средней этого отеля (3,800 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое дно цены наступает за D-1…D-3. Сейчас D-4 (рано).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +10% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (3,663 zł).",
+      "fair_price_tip": "Цена на +13% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (3,800 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
-        "price": 9265.0,
-        "savings": 1497.0,
-        "savings_pln": 1497.0,
-        "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIsUhQAVgrYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILZFx5yg/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Royal Wings",
+        "price": 10309.0,
+        "savings": 1044.0,
+        "savings_pln": 1044.0,
+        "rating": 4.8,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Side Prenses": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,850 zł на 22% выше обычной средней этого отеля (9,702 zł).",
+      "rationale": "Цена 12,823 zł на 32% выше обычной средней этого отеля (9,702 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "early",
+      "booking_window_tip": "Историческое дно цены наступает за D-1…D-3. Сейчас D-4 (рано).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -7% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (9,702 zł).",
+      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (9,702 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1276,24 +1282,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1541.0,
-        "savings_pln": 1541.0,
+        "savings": 2514.0,
+        "savings_pln": 2514.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Side Royal Palace": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,694 zł на 56% выше обычной средней этого отеля (7,484 zł).",
+      "rationale": "Цена 12,615 zł на 62% выше обычной средней этого отеля (7,796 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "",
       "booking_window_class": "late",
-      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-3.",
+      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -8% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (7,484 zł).",
+      "fair_price_tip": "Цена на -5% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (7,796 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1301,24 +1307,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1385.0,
-        "savings_pln": 1385.0,
+        "savings": 2306.0,
+        "savings_pln": 2306.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Side Royal Style (ex. Side Royal Luxury)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,642 zł на 57% выше обычной средней этого отеля (7,428 zł).",
+      "rationale": "Цена 12,546 zł на 62% выше обычной средней этого отеля (7,740 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "",
       "booking_window_class": "late",
-      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-3.",
+      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -9% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (7,428 zł).",
+      "fair_price_tip": "Цена на -6% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (7,740 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1326,10 +1332,10 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 1333.0,
-        "savings_pln": 1333.0,
+        "savings": 2237.0,
+        "savings_pln": 2237.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Side Star Elegance": {
@@ -1353,33 +1359,40 @@
     "Side Star Resort": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,793 zł на 13% выше обычной средней этого отеля (8,655 zł).",
+      "rationale": "Цена 10,753 zł на 24% выше обычной средней этого отеля (8,655 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "",
-      "fair_price_class": "",
-      "fair_price_tip": "",
+      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_class": "fair-overpriced",
+      "fair_price_tip": "Цена на +7% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (8,655 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": null
+      "dupe_suggestion": {
+        "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+        "price": 9265.0,
+        "savings": 1488.0,
+        "savings_pln": 1488.0,
+        "rating": 4.7,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/sherwood-breezes/ptuzSAlq7_MYpErBjjzV74AAogGhL0iB0slaAKIdrG8DI7_3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIsUhQAVgiYAJqA0FJK3IhHBGhogEb6P1BGKrCJasEktYcuQQTAdnt9KUFAhJjAQILwU-U2Q/?operator=BVBE&adults=2&children=2020-08-12&objectId=1691&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
     },
     "Susesi Luxury Resort": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 15,130 zł на 80% выше обычной средней этого отеля (8,383 zł).",
+      "rationale": "Цена 16,909 zł на 99% выше обычной средней этого отеля (8,507 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +19% к премиум 4★",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-8…D-14) уже прошло. Текущий день: D-4.",
+      "fair_price_badge": "⚠️ +27% к премиум 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +19% отличается от сопоставимых отелей сегмента премиум 4★ (12,752 zł) или превышает историческую норму отеля (8,383 zł).",
+      "fair_price_tip": "Цена на +27% отличается от сопоставимых отелей сегмента премиум 4★ (13,306 zł) или превышает историческую норму отеля (8,507 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1387,24 +1400,24 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 4821.0,
-        "savings_pln": 4821.0,
+        "savings": 6600.0,
+        "savings_pln": 6600.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "The Sense Deluxe": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 11,323 zł на 44% выше обычной средней этого отеля (7,863 zł).",
+      "rationale": "Цена 11,323 zł на 31% выше обычной средней этого отеля (8,634 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (2 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "⚠️ +16% к комфорт 4★",
+      "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +16% отличается от сопоставимых отелей сегмента комфорт 4★ (9,771 zł) или превышает историческую норму отеля (7,863 zł).",
+      "fair_price_tip": "Цена на +13% отличается от сопоставимых отелей сегмента комфорт 4★ (10,025 zł) или превышает историческую норму отеля (8,634 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1415,21 +1428,21 @@
         "savings": 1014.0,
         "savings_pln": 1014.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 14,144 zł на 108% выше обычной средней этого отеля (6,788 zł).",
+      "rationale": "Цена 15,761 zł на 128% выше обычной средней этого отеля (6,918 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-8…D-14) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента премиум 5★ (14,561 zł) или превышает историческую норму отеля (6,788 zł).",
+      "fair_price_tip": "Цена на -5% отличается от сопоставимых отелей сегмента премиум 5★ (16,644 zł) или превышает историческую норму отеля (6,918 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -1437,10 +1450,10 @@
       "dupe_suggestion": {
         "hotel_name": "Royal Wings",
         "price": 10309.0,
-        "savings": 3835.0,
-        "savings_pln": 3835.0,
+        "savings": 5452.0,
+        "savings_pln": 5452.0,
         "rating": 4.8,
-        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwtr7T2AZIxVBQAVgrYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJdE4NoQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Tusan Beach Resort": {
@@ -1464,57 +1477,57 @@
     "Voyage Belek Golf & Spa": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 15,547 zł на 101% выше обычной средней этого отеля (7,753 zł).",
+      "rationale": "Цена 17,395 zł на 117% выше обычной средней этого отеля (8,020 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-15…D-30) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +7% отличается от сопоставимых отелей сегмента премиум 5★ (14,561 zł) или превышает историческую норму отеля (7,753 zł).",
+      "fair_price_tip": "Цена на +5% отличается от сопоставимых отелей сегмента премиум 5★ (16,644 zł) или превышает историческую норму отеля (8,020 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Delphin Imperial Lara",
-        "price": 13239.0,
-        "savings": 2308.0,
-        "savings_pln": 2308.0,
+        "hotel_name": "Titanic Deluxe Lara (ex. Titanic Beach Lara)",
+        "price": 15761.0,
+        "savings": 1634.0,
+        "savings_pln": 1634.0,
         "rating": 4.6,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,c/delphin-imperial/pXf07nYPaDmMF191-VT9XuAAog26UUU_BVWYydibdVG6LzT3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwu77T2AZIt2dQAVgrYAJqA1VBSXIhHBH8ogEbyJRBGPeiJqsEit4cuQQTAbym6KMFAhJjAQIGPFkpCg/?operator=BVBE&adults=2&children=2020-08-12&objectId=37431&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/titanic-resort-antalya/psZ1kkDlwqQb7mOXPdjUHkAAogkQASER86lD_2uPX9km86F7Q_oYWcpIcR7snT8Yu54tsqBFRPUFQwqMfV2AZIkXtQQVhSYAJyNB0DDwAVBBcAXARYBFYCQMoGU6poUgBbzB5eynVL7UNhACDSi9IJDQBRl8DFsgICDWMBAgZS4f9N/?operator=TOPT&adults=2&children=2020-08-12&objectId=1700&durationFrom=6&durationTo=10&departureDate=2026-12-10&returnDate=2026-12-17&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Voyage Kundu": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 14,978 zł на 100% выше обычной средней этого отеля (7,484 zł).",
+      "rationale": "Цена 16,733 zł на 116% выше обычной средней этого отеля (7,746 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Покупать сейчас невыгодно: цена завышена, лучше подождать снижения.",
-      "booking_window_badge": "🔥 Горящий тур: вылет через 3 дн.!",
-      "booking_window_class": "panic",
-      "booking_window_tip": "Срочный вылет (3 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-8…D-14) уже прошло. Текущий день: D-4.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента премиум 5★ (14,561 zł) или превышает историческую норму отеля (7,484 zł).",
+      "fair_price_tip": "Цена на +1% отличается от сопоставимых отелей сегмента премиум 5★ (16,644 zł) или превышает историческую норму отеля (7,746 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Delphin Imperial Lara",
-        "price": 13239.0,
-        "savings": 1739.0,
-        "savings_pln": 1739.0,
-        "rating": 4.6,
-        "offer_url": "https://fly.pl/wycieczka/turcja,antalya,c/delphin-imperial/pXf07nYPaDmMF191-VT9XuAAog26UUU_BVWYydibdVG6LzT3UBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwu77T2AZIt2dQAVgrYAJqA1VBSXIhHBH8ogEbyJRBGPeiJqsEit4cuQQTAbym6KMFAhJjAQIGPFkpCg/?operator=BVBE&adults=2&children=2020-08-12&objectId=37431&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "hotel_name": "Royal Wings",
+        "price": 10309.0,
+        "savings": 6424.0,
+        "savings_pln": 6424.0,
+        "rating": 4.8,
+        "offer_url": "https://fly.pl/wycieczka/turcja,alanya,c/royal-wings/pE9t5Hfz-X3Obz6BBv4Um8AAogBTm20FsPDdv_uRLWntA_QnUBKt6vGZ5gC-Q2K9AO9KoqBEJWQkUwpMfV2AZIxVBQAVgiYAJqA1VBSXIhHBGfogEbtfFBGNPOJasEntYcuQQTAdzoy6UFAhJjAQIJvsLCWQ/?operator=BVBE&adults=2&children=2020-08-12&objectId=1780&durationFrom=6&durationTo=10&departureDate=2026-12-08&returnDate=2026-12-15&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Xanadu Resort": {
       "verdict": "WAIT",
       "badge_text": "🟡 ПОДОЖДАТЬ",
-      "rationale": "Отель сейчас стоит 12,639 zł — это обычная базовая цена за сезон (медиана 12,108 zł).",
+      "rationale": "Отель сейчас стоит 12,639 zł — это обычная базовая цена за сезон (медиана 12,374 zł).",
       "risk_assessment": "Следите за доступностью номеров перед вылетом.",
       "action_advice": "Спешить не нужно, добавьте в «Избранное» (☆) и подождите.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 2 дн.!",

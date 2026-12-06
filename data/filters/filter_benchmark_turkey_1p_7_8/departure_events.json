@@ -279,6 +279,26 @@
       "hotel_count": 16,
       "hotel_delta": 2,
       "hot_score": 71
+    },
+    {
+      "event_time": "2026-12-06T13:28:29+0000",
+      "departure_key": "turcja|side|2026-12-12|2026-12-19|7|Warszawa|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "turcja",
+      "region": "side",
+      "departure_date": "2026-12-12",
+      "return_date": "2026-12-19",
+      "nights": 7,
+      "days_to_departure": 6,
+      "old_min_price": "",
+      "new_min_price": 1643.0,
+      "min_drop_pct": -13.21,
+      "p10_drop_pct": -8.96,
+      "median_drop_pct": -8.03,
+      "hotel_count": 15,
+      "hotel_delta": 0,
+      "hot_score": 56
     }
   ]
 }
