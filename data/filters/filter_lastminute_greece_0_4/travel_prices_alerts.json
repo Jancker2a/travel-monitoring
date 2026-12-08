@@ -13,17 +13,69 @@
       "created_at": "2026-12-08T04:32:06.029732+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Marina Athens Hotel_2026-12-08_04-31_zone_out_gone"
+    },
+    {
+      "hotel_name": "Connect Studios and Apartments",
+      "duration_bucket": "",
+      "old_price": 4591.0,
+      "new_price": 5055.0,
+      "price_change": 464.0,
+      "price_change_pct": 10.106730559790895,
+      "timestamp": "2026-12-08 16:49:39.378261+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T16:49:54.585928+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Connect Studios and Apartments_2026-12-08_16-49_+10.1"
+    },
+    {
+      "hotel_name": "Dorian Inn",
+      "duration_bucket": "",
+      "old_price": 5193.0,
+      "new_price": 5738.0,
+      "price_change": 545.0,
+      "price_change_pct": 10.494896976699403,
+      "timestamp": "2026-12-08 16:49:39.378261+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T16:49:54.585956+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dorian Inn_2026-12-08_16-49_+10.5"
+    },
+    {
+      "hotel_name": "The Alassia Hotel",
+      "duration_bucket": "",
+      "old_price": 5094.0,
+      "new_price": 5094.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 16:49:39.378261+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T16:49:54.585973+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Alassia Hotel_2026-12-08_16-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Omnia Collection Pagrati",
+      "duration_bucket": "",
+      "old_price": 5226.0,
+      "new_price": 5226.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 16:49:39.378261+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T16:49:54.585985+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Omnia Collection Pagrati_2026-12-08_16-49_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-08T04:31:50.610795+00:00",
+    "last_processed_run": "2026-12-08T16:49:39.378261+00:00",
     "premium_state": {
       "Connect Studios and Apartments": {
-        "history_max": 4609.0,
+        "history_max": 5055.0,
         "premium_peak": null
       },
       "Dorian Inn": {
-        "history_max": 5214.0,
+        "history_max": 5738.0,
         "premium_peak": null
       },
       "Marina Athens Hotel": {
@@ -36,6 +88,14 @@
       },
       "The Omnia Collection Pagrati": {
         "history_max": 5246.0,
+        "premium_peak": null
+      },
+      "Arion Athens Hotel": {
+        "history_max": 5902.0,
+        "premium_peak": null
+      },
+      "The Athens Mirabello Hotel": {
+        "history_max": 5299.0,
         "premium_peak": null
       }
     }

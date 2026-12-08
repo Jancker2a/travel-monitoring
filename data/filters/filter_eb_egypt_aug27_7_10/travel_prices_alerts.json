@@ -182,10 +182,49 @@
       "created_at": "2026-12-08T04:26:37.360218+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Shams Lodge Resort_2026-12-08_04-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Jaz Aquaviva",
+      "duration_bucket": "",
+      "old_price": 10356.0,
+      "new_price": 9337.0,
+      "price_change": -1019.0,
+      "price_change_pct": -9.839706450366938,
+      "timestamp": "2026-12-08 16:43:48.881596+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T16:44:41.473674+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Aquaviva_2026-12-08_16-43_-9.8"
+    },
+    {
+      "hotel_name": "Jaz Mirabel Beach Resort",
+      "duration_bucket": "",
+      "old_price": 9227.0,
+      "new_price": 9227.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 16:43:48.881596+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T16:44:41.473766+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Mirabel Beach Resort_2026-12-08_16-43_zone_out_gone"
+    },
+    {
+      "hotel_name": "Iberotel Makadi Beach",
+      "duration_bucket": "",
+      "old_price": 13104.0,
+      "new_price": 11974.0,
+      "price_change": -1130.0,
+      "price_change_pct": -8.623321123321123,
+      "timestamp": "2026-12-08 16:43:48.881596+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-08T16:44:41.473815+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Iberotel Makadi Beach_2026-12-08_16-43_comeback_8.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-08T04:25:37.496377+00:00",
+    "last_processed_run": "2026-12-08T16:43:48.881596+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 8447.0,
@@ -528,8 +567,8 @@
         "premium_peak": 12623.0
       },
       "Rixos Premium Magawish Suites & Villas": {
-        "history_max": 18747.0,
-        "premium_peak": 18747.0
+        "history_max": 18749.0,
+        "premium_peak": 18749.0
       },
       "Retac Qunay Dahab Resort & Spa": {
         "history_max": 6467.0,
@@ -628,7 +667,7 @@
         "premium_peak": null
       },
       "Pharaoh Azur Resort (ex Sonesta Pharaoh Beach Resort)": {
-        "history_max": 9536.0,
+        "history_max": 9537.0,
         "premium_peak": null
       },
       "Sentido Mamlouk Palace Resort & Spa (ex Sunrise)": {
@@ -656,7 +695,7 @@
         "premium_peak": null
       },
       "Sea Star Beau Rivage": {
-        "history_max": 9890.0,
+        "history_max": 9891.0,
         "premium_peak": null
       },
       "Pickalbatros Golf Beach Resort": {
@@ -952,7 +991,7 @@
         "premium_peak": null
       },
       "Xperience Kiroseiz Premier": {
-        "history_max": 8684.0,
+        "history_max": 8920.0,
         "premium_peak": null
       },
       "Akassia Swiss Resort (ex. Calimera Club Akassia Swiss Resort)": {
@@ -1053,6 +1092,10 @@
       },
       "El Malikia Resort Abu Dabbab (ex.Sol Y Mar)": {
         "history_max": 10803.0,
+        "premium_peak": null
+      },
+      "Jaz Mirabel Beach": {
+        "history_max": 9227.0,
         "premium_peak": null
       }
     }

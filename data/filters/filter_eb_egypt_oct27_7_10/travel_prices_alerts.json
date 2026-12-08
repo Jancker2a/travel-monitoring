@@ -130,10 +130,23 @@
       "created_at": "2026-12-08T04:26:55.190245+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Shams Lodge Resort_2026-12-08_04-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Jaz Mirabel Beach Resort",
+      "duration_bucket": "",
+      "old_price": 9257.0,
+      "new_price": 9257.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 16:44:18.643069+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T16:45:12.324075+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Mirabel Beach Resort_2026-12-08_16-44_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-08T04:25:56.071262+00:00",
+    "last_processed_run": "2026-12-08T16:44:18.643069+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 8249.0,
@@ -969,6 +982,10 @@
       },
       "Invidia Coral Beach Tiran": {
         "history_max": 10644.0,
+        "premium_peak": null
+      },
+      "Jaz Mirabel Beach": {
+        "history_max": 9257.0,
         "premium_peak": null
       }
     }
