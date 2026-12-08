@@ -1,5 +1,43 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Marina Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 5327.0,
+      "new_price": 5327.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:31:50.610795+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:32:06.029732+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marina Athens Hotel_2026-12-08_04-31_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-08T04:31:50.610795+00:00",
+    "premium_state": {
+      "Connect Studios and Apartments": {
+        "history_max": 4609.0,
+        "premium_peak": null
+      },
+      "Dorian Inn": {
+        "history_max": 5214.0,
+        "premium_peak": null
+      },
+      "Marina Athens Hotel": {
+        "history_max": 5327.0,
+        "premium_peak": null
+      },
+      "The Alassia Hotel": {
+        "history_max": 5114.0,
+        "premium_peak": null
+      },
+      "The Omnia Collection Pagrati": {
+        "history_max": 5246.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

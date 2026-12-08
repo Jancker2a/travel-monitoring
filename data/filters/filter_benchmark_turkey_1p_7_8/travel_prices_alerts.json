@@ -1,5 +1,726 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Riviera SPA (Alanya)",
+      "duration_bucket": "",
+      "old_price": 2149.0,
+      "new_price": 1926.0,
+      "price_change": -223.0,
+      "price_change_pct": -10.37691949744067,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.597960+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Riviera SPA (Alanya)_2026-12-08_04-25_-10.4"
+    },
+    {
+      "hotel_name": "Port Side Resort",
+      "duration_bucket": "",
+      "old_price": 4266.0,
+      "new_price": 3535.0,
+      "price_change": -731.0,
+      "price_change_pct": -17.13548992030005,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598020+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Port Side Resort_2026-12-08_04-25_-17.1"
+    },
+    {
+      "hotel_name": "Nerton",
+      "duration_bucket": "",
+      "old_price": 2040.0,
+      "new_price": 1775.0,
+      "price_change": -265.0,
+      "price_change_pct": -12.990196078431374,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598041+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nerton_2026-12-08_04-25_-13.0"
+    },
+    {
+      "hotel_name": "Xperia Saray Beach",
+      "duration_bucket": "",
+      "old_price": 2153.0,
+      "new_price": 1821.0,
+      "price_change": -332.0,
+      "price_change_pct": -15.420343706456109,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598065+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperia Saray Beach_2026-12-08_04-25_-15.4"
+    },
+    {
+      "hotel_name": "Sunprime C-Lounge",
+      "duration_bucket": "",
+      "old_price": 2452.0,
+      "new_price": 2190.0,
+      "price_change": -262.0,
+      "price_change_pct": -10.68515497553018,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598087+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunprime C-Lounge_2026-12-08_04-25_-10.7"
+    },
+    {
+      "hotel_name": "Side Star Elegance",
+      "duration_bucket": "",
+      "old_price": 2970.0,
+      "new_price": 2676.0,
+      "price_change": -294.0,
+      "price_change_pct": -9.8989898989899,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598109+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Star Elegance_2026-12-08_04-25_-9.9"
+    },
+    {
+      "hotel_name": "Limak Limra",
+      "duration_bucket": "",
+      "old_price": 1982.0,
+      "new_price": 1763.0,
+      "price_change": -219.0,
+      "price_change_pct": -11.04944500504541,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598150+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Limra_2026-12-08_04-25_-11.0"
+    },
+    {
+      "hotel_name": "Porto Bello",
+      "duration_bucket": "",
+      "old_price": 2573.0,
+      "new_price": 2258.0,
+      "price_change": -315.0,
+      "price_change_pct": -12.242518460940536,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598173+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Porto Bello_2026-12-08_04-25_-12.2"
+    },
+    {
+      "hotel_name": "Limak Lara De Luxe",
+      "duration_bucket": "",
+      "old_price": 2548.0,
+      "new_price": 2241.0,
+      "price_change": -307.0,
+      "price_change_pct": -12.04866562009419,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598193+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Lara De Luxe_2026-12-08_04-25_-12.0"
+    },
+    {
+      "hotel_name": "Gardenia (Alanya)",
+      "duration_bucket": "",
+      "old_price": 2095.0,
+      "new_price": 1870.0,
+      "price_change": -225.0,
+      "price_change_pct": -10.739856801909307,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598214+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gardenia (Alanya)_2026-12-08_04-25_-10.7"
+    },
+    {
+      "hotel_name": "Grand Seker",
+      "duration_bucket": "",
+      "old_price": 1990.0,
+      "new_price": 1684.0,
+      "price_change": -306.0,
+      "price_change_pct": -15.376884422110553,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598230+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Seker_2026-12-08_04-25_-15.4"
+    },
+    {
+      "hotel_name": "Sealife Family Resort",
+      "duration_bucket": "",
+      "old_price": 2430.0,
+      "new_price": 2114.0,
+      "price_change": -316.0,
+      "price_change_pct": -13.004115226337449,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598248+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sealife Family Resort_2026-12-08_04-25_-13.0"
+    },
+    {
+      "hotel_name": "Villa Side Residence",
+      "duration_bucket": "",
+      "old_price": 2303.0,
+      "new_price": 2004.0,
+      "price_change": -299.0,
+      "price_change_pct": -12.983065566652193,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598264+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Villa Side Residence_2026-12-08_04-25_-13.0"
+    },
+    {
+      "hotel_name": "Side Star Resort",
+      "duration_bucket": "",
+      "old_price": 2957.0,
+      "new_price": 2664.0,
+      "price_change": -293.0,
+      "price_change_pct": -9.90869124112276,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598277+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Star Resort_2026-12-08_04-25_-9.9"
+    },
+    {
+      "hotel_name": "Adalya Elite Lara",
+      "duration_bucket": "",
+      "old_price": 2885.0,
+      "new_price": 2613.0,
+      "price_change": -272.0,
+      "price_change_pct": -9.428076256499134,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598292+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Adalya Elite Lara_2026-12-08_04-25_-9.4"
+    },
+    {
+      "hotel_name": "Baia Lara",
+      "duration_bucket": "",
+      "old_price": 3088.0,
+      "new_price": 2769.0,
+      "price_change": -319.0,
+      "price_change_pct": -10.330310880829016,
+      "timestamp": "2026-12-08 04:25:16.288540+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:52.598305+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Baia Lara_2026-12-08_04-25_-10.3"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-08T04:25:16.288540+00:00",
+    "premium_state": {
+      "Acanthus & Cennet Barut Collection": {
+        "history_max": 4652.0,
+        "premium_peak": null
+      },
+      "Kaya Palazzo Golf": {
+        "history_max": 8111.0,
+        "premium_peak": 8111.0
+      },
+      "Side Royal Palace": {
+        "history_max": 3271.0,
+        "premium_peak": null
+      },
+      "Kempinski The Dome Belek": {
+        "history_max": 6681.0,
+        "premium_peak": null
+      },
+      "Kleopatra Arsi (ex. Kleopatra Inn)": {
+        "history_max": 3436.0,
+        "premium_peak": null
+      },
+      "Side Prenses": {
+        "history_max": 2110.0,
+        "premium_peak": null
+      },
+      "Kleopatra Atlas": {
+        "history_max": 2914.0,
+        "premium_peak": null
+      },
+      "Kaya (Belek)": {
+        "history_max": 4574.0,
+        "premium_peak": null
+      },
+      "Korumar Deluxe": {
+        "history_max": 5527.0,
+        "premium_peak": null
+      },
+      "Korumar Ephesus Beach": {
+        "history_max": 6440.0,
+        "premium_peak": null
+      },
+      "Liberty Lara (Ex Lara Beach)": {
+        "history_max": 3870.0,
+        "premium_peak": null
+      },
+      "Side Crown Palace (Side)": {
+        "history_max": 3529.0,
+        "premium_peak": null
+      },
+      "Limak Arcadia Sport Resort": {
+        "history_max": 2413.0,
+        "premium_peak": null
+      },
+      "Limak Atlantis": {
+        "history_max": 2394.0,
+        "premium_peak": null
+      },
+      "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
+        "history_max": 2808.0,
+        "premium_peak": null
+      },
+      "Side Moon Palace": {
+        "history_max": 1955.0,
+        "premium_peak": null
+      },
+      "Limak Lara De Luxe": {
+        "history_max": 2548.0,
+        "premium_peak": null
+      },
+      "Side Royal Style (ex. Side Royal Luxury)": {
+        "history_max": 3233.0,
+        "premium_peak": null
+      },
+      "Kaila City (ex. K House)": {
+        "history_max": 1715.0,
+        "premium_peak": null
+      },
+      "Gloria Serenity Resort": {
+        "history_max": 8859.0,
+        "premium_peak": 8859.0
+      },
+      "Sueno Deluxe Belek": {
+        "history_max": 6547.0,
+        "premium_peak": null
+      },
+      "Gloria Verde Resort": {
+        "history_max": 7504.0,
+        "premium_peak": null
+      },
+      "Granada Luxury Belek": {
+        "history_max": 11173.0,
+        "premium_peak": 11173.0
+      },
+      "Spice": {
+        "history_max": 3136.0,
+        "premium_peak": null
+      },
+      "Grand Park Lara": {
+        "history_max": 2854.0,
+        "premium_peak": null
+      },
+      "Kamelya Selin": {
+        "history_max": 3135.0,
+        "premium_peak": null
+      },
+      "Grand Seker": {
+        "history_max": 1990.0,
+        "premium_peak": null
+      },
+      "IC Santai Family Resort (Belek)": {
+        "history_max": 3156.0,
+        "premium_peak": null
+      },
+      "Innvista Belek (ex. Vera Verde)": {
+        "history_max": 2559.0,
+        "premium_peak": null
+      },
+      "Side Star Park": {
+        "history_max": 5179.0,
+        "premium_peak": null
+      },
+      "Justiniano Deluxe Resort": {
+        "history_max": 4557.0,
+        "premium_peak": null
+      },
+      "Kahya": {
+        "history_max": 2184.0,
+        "premium_peak": null
+      },
+      "Side Star Elegance": {
+        "history_max": 2970.0,
+        "premium_peak": null
+      },
+      "Riviera SPA (Alanya)": {
+        "history_max": 2149.0,
+        "premium_peak": null
+      },
+      "Gardenia (Alanya)": {
+        "history_max": 2095.0,
+        "premium_peak": null
+      },
+      "Limak Limra": {
+        "history_max": 1982.0,
+        "premium_peak": null
+      },
+      "Sette Serenity": {
+        "history_max": 1779.0,
+        "premium_peak": null
+      },
+      "Paloma Oceana Resort (ex Paloma Beach)": {
+        "history_max": 2838.0,
+        "premium_peak": null
+      },
+      "Papillon Zeugma Reluxury": {
+        "history_max": 6780.0,
+        "premium_peak": null
+      },
+      "Royal Taj Mahal": {
+        "history_max": 3266.0,
+        "premium_peak": null
+      },
+      "Pine Bay Holiday Resort": {
+        "history_max": 7486.0,
+        "premium_peak": null
+      },
+      "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
+        "history_max": 4456.0,
+        "premium_peak": null
+      },
+      "Royal Seginus": {
+        "history_max": 4630.0,
+        "premium_peak": null
+      },
+      "Royal Wings": {
+        "history_max": 3672.0,
+        "premium_peak": null
+      },
+      "Port River & Spa": {
+        "history_max": 1865.0,
+        "premium_peak": null
+      },
+      "Royal Dragon": {
+        "history_max": 3013.0,
+        "premium_peak": null
+      },
+      "Porto Bello": {
+        "history_max": 2573.0,
+        "premium_peak": null
+      },
+      "Ramada Plaza Antalya": {
+        "history_max": 3598.0,
+        "premium_peak": null
+      },
+      "Rixos Downtown (Antalya)": {
+        "history_max": 7500.0,
+        "premium_peak": null
+      },
+      "Ramada Resort Lara": {
+        "history_max": 3062.0,
+        "premium_peak": null
+      },
+      "Regnum Carya Golf & Spa Resort": {
+        "history_max": 12951.0,
+        "premium_peak": 12951.0
+      },
+      "Port Side Resort": {
+        "history_max": 4266.0,
+        "premium_peak": null
+      },
+      "Linda Resort (Side)": {
+        "history_max": 2008.0,
+        "premium_peak": null
+      },
+      "Orange Palace": {
+        "history_max": 2864.0,
+        "premium_peak": null
+      },
+      "Seaden Quality Resort & Spa": {
+        "history_max": 3670.0,
+        "premium_peak": null
+      },
+      "Mardan Palace": {
+        "history_max": 4645.0,
+        "premium_peak": null
+      },
+      "Maxx Royal (Belek)": {
+        "history_max": 9644.0,
+        "premium_peak": 9644.0
+      },
+      "ananea Kleopatra Beach (ex. Cooks Club Alanya)": {
+        "history_max": 4146.0,
+        "premium_peak": null
+      },
+      "MegaSaray Club Belek": {
+        "history_max": 3655.0,
+        "premium_peak": null
+      },
+      "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
+        "history_max": 3156.0,
+        "premium_peak": null
+      },
+      "Seher Sun Palace Resort & Spa": {
+        "history_max": 3169.0,
+        "premium_peak": null
+      },
+      "Orange County Belek": {
+        "history_max": 2225.0,
+        "premium_peak": null
+      },
+      "Melas Lara": {
+        "history_max": 4197.0,
+        "premium_peak": null
+      },
+      "Seashell Resort & Spa": {
+        "history_max": 3899.0,
+        "premium_peak": null
+      },
+      "Miracle Resort": {
+        "history_max": 3288.0,
+        "premium_peak": null
+      },
+      "Mirage Park Resort": {
+        "history_max": 3209.0,
+        "premium_peak": null
+      },
+      "Sealife Family Resort": {
+        "history_max": 2430.0,
+        "premium_peak": null
+      },
+      "Nerton": {
+        "history_max": 2040.0,
+        "premium_peak": null
+      },
+      "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
+        "history_max": 4867.0,
+        "premium_peak": null
+      },
+      "Melas Resort": {
+        "history_max": 3325.0,
+        "premium_peak": null
+      },
+      "Sueno Golf Belek": {
+        "history_max": 5287.0,
+        "premium_peak": null
+      },
+      "Side Star Resort": {
+        "history_max": 2957.0,
+        "premium_peak": null
+      },
+      "Relax Beach (Alanya)": {
+        "history_max": 1462.0,
+        "premium_peak": null
+      },
+      "Arsi Enfi City Beach": {
+        "history_max": 3394.0,
+        "premium_peak": null
+      },
+      "Voyage Kundu": {
+        "history_max": 4689.0,
+        "premium_peak": null
+      },
+      "Club Sera": {
+        "history_max": 3539.0,
+        "premium_peak": null
+      },
+      "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
+        "history_max": 4146.0,
+        "premium_peak": null
+      },
+      "Castival (ex. La Grande Resort & Spa)": {
+        "history_max": 2679.0,
+        "premium_peak": null
+      },
+      "Alaiye Kleopatra": {
+        "history_max": 2090.0,
+        "premium_peak": null
+      },
+      "Bellis Deluxe": {
+        "history_max": 3835.0,
+        "premium_peak": null
+      },
+      "Titanic Luxury Collection Belek": {
+        "history_max": 10348.0,
+        "premium_peak": 10348.0
+      },
+      "Bayou Lara": {
+        "history_max": 6322.0,
+        "premium_peak": null
+      },
+      "Alba Queen": {
+        "history_max": 2044.0,
+        "premium_peak": null
+      },
+      "Barut Hemera": {
+        "history_max": 4274.0,
+        "premium_peak": null
+      },
+      "Voyage Belek Golf & Spa": {
+        "history_max": 4578.0,
+        "premium_peak": null
+      },
+      "Commodore Elite Suites & Spa": {
+        "history_max": 5165.0,
+        "premium_peak": null
+      },
+      "Trendy Aspendos Beach": {
+        "history_max": 3559.0,
+        "premium_peak": null
+      },
+      "Baia Salima Kemer (ex Club Salima)": {
+        "history_max": 8764.0,
+        "premium_peak": 8764.0
+      },
+      "Alba Royal": {
+        "history_max": 3881.0,
+        "premium_peak": null
+      },
+      "Baia Lara": {
+        "history_max": 3088.0,
+        "premium_peak": null
+      },
+      "Trendy Lara": {
+        "history_max": 3103.0,
+        "premium_peak": null
+      },
+      "Aydinbey Queens Palace & Spa": {
+        "history_max": 3504.0,
+        "premium_peak": null
+      },
+      "Arsi Blue Beach": {
+        "history_max": 2651.0,
+        "premium_peak": null
+      },
+      "Aydinbey Kings Palace": {
+        "history_max": 2694.0,
+        "premium_peak": null
+      },
+      "Trendy Perge Resort & Suites": {
+        "history_max": 3500.0,
+        "premium_peak": null
+      },
+      "Avena Resort & Spa": {
+        "history_max": 3571.0,
+        "premium_peak": null
+      },
+      "Villa Side Residence": {
+        "history_max": 2303.0,
+        "premium_peak": null
+      },
+      "Aska Lara Resort & Spa": {
+        "history_max": 3169.0,
+        "premium_peak": null
+      },
+      "Tusan Beach Resort": {
+        "history_max": 5193.0,
+        "premium_peak": null
+      },
+      "Fame Residence Lara (Antalya)": {
+        "history_max": 4772.0,
+        "premium_peak": null
+      },
+      "The Sense Deluxe": {
+        "history_max": 3312.0,
+        "premium_peak": null
+      },
+      "Aska Just in Beach": {
+        "history_max": 3029.0,
+        "premium_peak": null
+      },
+      "Concorde Deluxe Resort": {
+        "history_max": 6311.0,
+        "premium_peak": null
+      },
+      "Sural Resort": {
+        "history_max": 2877.0,
+        "premium_peak": null
+      },
+      "Xperia Saray Beach": {
+        "history_max": 2153.0,
+        "premium_peak": null
+      },
+      "Ducale Lara": {
+        "history_max": 5549.0,
+        "premium_peak": null
+      },
+      "Adalya Elite Lara": {
+        "history_max": 2885.0,
+        "premium_peak": null
+      },
+      "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)": {
+        "history_max": 3843.0,
+        "premium_peak": null
+      },
+      "Akra Kemer (ex. Kemer Barut Collection)": {
+        "history_max": 4125.0,
+        "premium_peak": null
+      },
+      "Susesi Luxury Resort": {
+        "history_max": 5334.0,
+        "premium_peak": null
+      },
+      "Diamond De Luxe ( Colakli)": {
+        "history_max": 3678.0,
+        "premium_peak": null
+      },
+      "Ethno Belek": {
+        "history_max": 10462.0,
+        "premium_peak": 10462.0
+      },
+      "Akka Alinda": {
+        "history_max": 2958.0,
+        "premium_peak": null
+      },
+      "Adalya Bliss": {
+        "history_max": 3426.0,
+        "premium_peak": null
+      },
+      "Delphin Imperial Lara": {
+        "history_max": 4977.0,
+        "premium_peak": null
+      },
+      "Swandor Topkapi Palace (ex WOW)": {
+        "history_max": 5185.0,
+        "premium_peak": null
+      },
+      "Cullinan Belek": {
+        "history_max": 9613.0,
+        "premium_peak": 9613.0
+      },
+      "Xanadu Resort": {
+        "history_max": 3459.0,
+        "premium_peak": null
+      },
+      "Falcon": {
+        "history_max": 3257.0,
+        "premium_peak": null
+      },
+      "Crystal De Luxe Comfort Collection": {
+        "history_max": 2685.0,
+        "premium_peak": null
+      },
+      "The Raga Side": {
+        "history_max": 2061.0,
+        "premium_peak": null
+      },
+      "Akka Antedon": {
+        "history_max": 3552.0,
+        "premium_peak": null
+      },
+      "Cornelia Diamond Golf Resort & SPA": {
+        "history_max": 7486.0,
+        "premium_peak": null
+      },
+      "Sunprime C-Lounge": {
+        "history_max": 2452.0,
+        "premium_peak": null
+      },
+      "Ela Excellence Resort (ex. Ela Quality Resort)": {
+        "history_max": 7240.0,
+        "premium_peak": null
+      },
+      "Seven For Life Thermal": {
+        "history_max": 4654.0,
+        "premium_peak": null
+      },
+      "Sentido Trendy Verbena Beach (ex. Trendy Verbena Beach)": {
+        "history_max": 7919.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

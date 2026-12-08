@@ -1,5 +1,1240 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Miarosa Beach (Kemer)",
+      "duration_bucket": "",
+      "old_price": 9335.0,
+      "new_price": 10415.0,
+      "price_change": 1080.0,
+      "price_change_pct": 11.56936261381896,
+      "timestamp": "2026-12-08 04:27:29.231072+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:29:01.707639+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Miarosa Beach (Kemer)_2026-12-08_04-27_+11.6"
+    },
+    {
+      "hotel_name": "Gravel Select",
+      "duration_bucket": "",
+      "old_price": 10197.0,
+      "new_price": 10197.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:27:29.231072+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:29:01.707720+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gravel Select_2026-12-08_04-27_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-08T04:27:29.231072+00:00",
+    "premium_state": {
+      "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)": {
+        "history_max": 11327.0,
+        "premium_peak": null
+      },
+      "Misal (ex. Nox Inn Club)": {
+        "history_max": 8597.0,
+        "premium_peak": null
+      },
+      "Miramare Queen": {
+        "history_max": 11877.0,
+        "premium_peak": null
+      },
+      "Mirage World": {
+        "history_max": 9182.0,
+        "premium_peak": null
+      },
+      "Mira Meridia Beach Resort": {
+        "history_max": 9593.0,
+        "premium_peak": null
+      },
+      "Miarosa Beach (Kemer)": {
+        "history_max": 10415.0,
+        "premium_peak": null
+      },
+      "Megasaray Resort Side (ex. Aska Side Grand Prestige)": {
+        "history_max": 11093.0,
+        "premium_peak": null
+      },
+      "Meder Resort": {
+        "history_max": 10447.0,
+        "premium_peak": null
+      },
+      "Mary Side (ex. Mary Palace)": {
+        "history_max": 11349.0,
+        "premium_peak": null
+      },
+      "Mary Alanya (ex. Sirius Deluxe)": {
+        "history_max": 10029.0,
+        "premium_peak": null
+      },
+      "Marvida Family Eco": {
+        "history_max": 12261.0,
+        "premium_peak": 12261.0
+      },
+      "Marine Family Club Beach (ex. Otium Family Club Marine Beach)": {
+        "history_max": 9425.0,
+        "premium_peak": null
+      },
+      "Maril Resort Beach & Spa": {
+        "history_max": 10957.0,
+        "premium_peak": null
+      },
+      "Mandarin Resort (Bodrum)": {
+        "history_max": 7462.0,
+        "premium_peak": null
+      },
+      "Ma Biche Kemer by Werde Hotels": {
+        "history_max": 11275.0,
+        "premium_peak": null
+      },
+      "M. C. Beach Resort (ex. Otium MC Beach Resort)": {
+        "history_max": 8556.0,
+        "premium_peak": null
+      },
+      "M. C. Arancia Resort": {
+        "history_max": 10367.0,
+        "premium_peak": null
+      },
+      "Lykia World & Links Golf Antalya": {
+        "history_max": 12158.0,
+        "premium_peak": 12158.0
+      },
+      "Luvimaris Managed by Palmeras Beach": {
+        "history_max": 9941.0,
+        "premium_peak": null
+      },
+      "Lucida Beach (ex.Novia Lucida)": {
+        "history_max": 9941.0,
+        "premium_peak": null
+      },
+      "Lonicera West (ex. Gold Island)": {
+        "history_max": 10620.0,
+        "premium_peak": null
+      },
+      "Lonicera Resort & Spa": {
+        "history_max": 12098.0,
+        "premium_peak": 12098.0
+      },
+      "My Home Resort": {
+        "history_max": 10842.0,
+        "premium_peak": null
+      },
+      "Lonicera Premium": {
+        "history_max": 11035.0,
+        "premium_peak": null
+      },
+      "Narcia Resort Side": {
+        "history_max": 9826.0,
+        "premium_peak": null
+      },
+      "Nova Park": {
+        "history_max": 12332.0,
+        "premium_peak": 12332.0
+      },
+      "Pine Bay Holiday Resort": {
+        "history_max": 12217.0,
+        "premium_peak": 12217.0
+      },
+      "Perre La Mer Resort & Spa (ex. La Mer)": {
+        "history_max": 9071.0,
+        "premium_peak": null
+      },
+      "Perre Delta": {
+        "history_max": 7977.0,
+        "premium_peak": null
+      },
+      "Palm Wings Ephesus": {
+        "history_max": 11965.0,
+        "premium_peak": null
+      },
+      "Palm Wings Beach Resort & SPA (Kusadasi)": {
+        "history_max": 10925.0,
+        "premium_peak": null
+      },
+      "Palemon Resort & Spa": {
+        "history_max": 10493.0,
+        "premium_peak": null
+      },
+      "Ozkaymak Select Resort (ex. Otium Ozkaymak Select)": {
+        "history_max": 11508.0,
+        "premium_peak": null
+      },
+      "Ozkaymak Marina (Kemer)": {
+        "history_max": 10897.0,
+        "premium_peak": null
+      },
+      "Ozkaymak Incekum": {
+        "history_max": 11085.0,
+        "premium_peak": null
+      },
+      "Ozkaymak Falez": {
+        "history_max": 10235.0,
+        "premium_peak": null
+      },
+      "Ozcelik": {
+        "history_max": 9106.0,
+        "premium_peak": null
+      },
+      "Oz Sui Resort": {
+        "history_max": 9007.0,
+        "premium_peak": null
+      },
+      "Orka Lotus Beach": {
+        "history_max": 11798.0,
+        "premium_peak": null
+      },
+      "Orange County Belek": {
+        "history_max": 12306.0,
+        "premium_peak": 12306.0
+      },
+      "Orange County Alanya": {
+        "history_max": 10882.0,
+        "premium_peak": null
+      },
+      "Orange County (Kemer)": {
+        "history_max": 12306.0,
+        "premium_peak": 12306.0
+      },
+      "Omer Prime Holiday Resort": {
+        "history_max": 10362.0,
+        "premium_peak": null
+      },
+      "OZ Incekum Beach Resort": {
+        "history_max": 9504.0,
+        "premium_peak": null
+      },
+      "Numa Club (Side)": {
+        "history_max": 11969.0,
+        "premium_peak": null
+      },
+      "Nox Inn Deluxe (ex NOX Inn Beach Resort & Spa)": {
+        "history_max": 10237.0,
+        "premium_peak": null
+      },
+      "Novum Garden Side (ex. Allsun Novum Garden)": {
+        "history_max": 11357.0,
+        "premium_peak": null
+      },
+      "Nova Life": {
+        "history_max": 9586.0,
+        "premium_peak": null
+      },
+      "Port River & Spa": {
+        "history_max": 10497.0,
+        "premium_peak": null
+      },
+      "Zena Resort": {
+        "history_max": 11934.0,
+        "premium_peak": null
+      },
+      "Laur Experience & Elegance": {
+        "history_max": 12339.0,
+        "premium_peak": 12339.0
+      },
+      "Greenwood Suites Resort (ex. Sherwood Suites Resort)": {
+        "history_max": 10893.0,
+        "premium_peak": null
+      },
+      "Greenwood Kemer Resort (ex. Sherwood Greenwood Resort)": {
+        "history_max": 11560.0,
+        "premium_peak": null
+      },
+      "Green Nature Resort & Spa": {
+        "history_max": 10037.0,
+        "premium_peak": null
+      },
+      "Green Max (ex Chervo Club Sirena)": {
+        "history_max": 10886.0,
+        "premium_peak": null
+      },
+      "Green Garden Resort": {
+        "history_max": 11572.0,
+        "premium_peak": null
+      },
+      "Green Bay Resort": {
+        "history_max": 11403.0,
+        "premium_peak": null
+      },
+      "Gravel Select": {
+        "history_max": 10197.0,
+        "premium_peak": null
+      },
+      "Grand Seker": {
+        "history_max": 10710.0,
+        "premium_peak": null
+      },
+      "Grand Ring": {
+        "history_max": 10243.0,
+        "premium_peak": null
+      },
+      "Grand Pasa": {
+        "history_max": 9763.0,
+        "premium_peak": null
+      },
+      "Grand Park Lara": {
+        "history_max": 10345.0,
+        "premium_peak": null
+      },
+      "Grand Kolibri Prestige & Spa": {
+        "history_max": 8255.0,
+        "premium_peak": null
+      },
+      "Grand Kaptan": {
+        "history_max": 9259.0,
+        "premium_peak": null
+      },
+      "Grand Ideal Premium": {
+        "history_max": 11233.0,
+        "premium_peak": null
+      },
+      "Grand Cettia": {
+        "history_max": 9757.0,
+        "premium_peak": null
+      },
+      "Grand Belish": {
+        "history_max": 9973.0,
+        "premium_peak": null
+      },
+      "Golden Rock Beach": {
+        "history_max": 10980.0,
+        "premium_peak": null
+      },
+      "Gold City": {
+        "history_max": 9016.0,
+        "premium_peak": null
+      },
+      "Garden of Sun Spa & Wellness": {
+        "history_max": 9904.0,
+        "premium_peak": null
+      },
+      "Garcia Resort & Spa": {
+        "history_max": 11372.0,
+        "premium_peak": null
+      },
+      "Galeri Resort": {
+        "history_max": 10431.0,
+        "premium_peak": null
+      },
+      "Gypsophila Club Marine (ex. Amara Club Marine Nature)": {
+        "history_max": 11371.0,
+        "premium_peak": null
+      },
+      "Linda Resort (Side)": {
+        "history_max": 9912.0,
+        "premium_peak": null
+      },
+      "Gypsophila Holiday Village": {
+        "history_max": 10737.0,
+        "premium_peak": null
+      },
+      "Holiday Garden Resort (Okurcalar)": {
+        "history_max": 9238.0,
+        "premium_peak": null
+      },
+      "Lalila Blue Suites": {
+        "history_max": 10602.0,
+        "premium_peak": null
+      },
+      "Lake River Side Spa": {
+        "history_max": 10217.0,
+        "premium_peak": null
+      },
+      "Laguna Beach Alya": {
+        "history_max": 10437.0,
+        "premium_peak": null
+      },
+      "Labranda Alantur Resort": {
+        "history_max": 10951.0,
+        "premium_peak": null
+      },
+      "L' Oceanica Beach Resort (Kemer)": {
+        "history_max": 10092.0,
+        "premium_peak": null
+      },
+      "Kustur Club Holiday Village": {
+        "history_max": 10686.0,
+        "premium_peak": null
+      },
+      "Korumar Deluxe": {
+        "history_max": 11237.0,
+        "premium_peak": null
+      },
+      "Klas More Beach": {
+        "history_max": 7682.0,
+        "premium_peak": null
+      },
+      "Kirbiyik Resort (ex. Dinler)": {
+        "history_max": 9248.0,
+        "premium_peak": null
+      },
+      "Kaya Side (ex. Club Calimera Kaya Side)": {
+        "history_max": 11578.0,
+        "premium_peak": null
+      },
+      "Karmir Resort (Kemer)": {
+        "history_max": 11240.0,
+        "premium_peak": null
+      },
+      "Kaila Beach (ex Katya)": {
+        "history_max": 9783.0,
+        "premium_peak": null
+      },
+      "Kahya Resort Aqua & Spa": {
+        "history_max": 11297.0,
+        "premium_peak": null
+      },
+      "Kadikale Resort Spa & Wellness": {
+        "history_max": 11497.0,
+        "premium_peak": null
+      },
+      "Justiniano Deluxe Resort": {
+        "history_max": 11561.0,
+        "premium_peak": null
+      },
+      "Justiniano Club Park Conti": {
+        "history_max": 12247.0,
+        "premium_peak": 12247.0
+      },
+      "Jadore Deluxe": {
+        "history_max": 10617.0,
+        "premium_peak": null
+      },
+      "Innvista Belek (ex. Vera Verde)": {
+        "history_max": 10580.0,
+        "premium_peak": null
+      },
+      "Horus Paradise Luxury Resort": {
+        "history_max": 10987.0,
+        "premium_peak": null
+      },
+      "Holiday Park Resort (Okurcalar)": {
+        "history_max": 9238.0,
+        "premium_peak": null
+      },
+      "Holiday Inn Resort West Beach Bodrum": {
+        "history_max": 10578.0,
+        "premium_peak": null
+      },
+      "Hane Sun Elite (ex Noble Palace Side)": {
+        "history_max": 9472.0,
+        "premium_peak": null
+      },
+      "Fun & Sun Smart Hane Sun": {
+        "history_max": 9421.0,
+        "premium_peak": null
+      },
+      "Porto Bello": {
+        "history_max": 12282.0,
+        "premium_peak": 12282.0
+      },
+      "Prestige Alanya": {
+        "history_max": 8519.0,
+        "premium_peak": null
+      },
+      "The Lumos Deluxe Resort & Spa": {
+        "history_max": 9577.0,
+        "premium_peak": null
+      },
+      "Terrace Elite Resort": {
+        "history_max": 10080.0,
+        "premium_peak": null
+      },
+      "Terrace Beach Resort (Side)": {
+        "history_max": 11515.0,
+        "premium_peak": null
+      },
+      "Sy Belek Boutique Luxury": {
+        "history_max": 11164.0,
+        "premium_peak": null
+      },
+      "Sural Resort": {
+        "history_max": 10474.0,
+        "premium_peak": null
+      },
+      "Sural": {
+        "history_max": 10235.0,
+        "premium_peak": null
+      },
+      "Sunrise Resort & SPA": {
+        "history_max": 11221.0,
+        "premium_peak": null
+      },
+      "Sunmelia Beach Resort & Spa": {
+        "history_max": 9966.0,
+        "premium_peak": null
+      },
+      "Sunland Resort (ex. Imperial Sunland Resort & Spa)": {
+        "history_max": 10452.0,
+        "premium_peak": null
+      },
+      "Sunis Elita Beach Resort (ex Asteria Elita)": {
+        "history_max": 11451.0,
+        "premium_peak": null
+      },
+      "Sun Star Resort": {
+        "history_max": 8802.0,
+        "premium_peak": null
+      },
+      "Sultan of Side": {
+        "history_max": 9809.0,
+        "premium_peak": null
+      },
+      "Sultan of Dreams": {
+        "history_max": 10563.0,
+        "premium_peak": null
+      },
+      "Sueno Beach Side": {
+        "history_max": 12241.0,
+        "premium_peak": 12241.0
+      },
+      "Starlight Resort & Convention Center (Side)": {
+        "history_max": 11221.0,
+        "premium_peak": null
+      },
+      "Solivia (Ex. Titan Select)": {
+        "history_max": 8256.0,
+        "premium_peak": null
+      },
+      "Signature Blue Resort (ex. Grand Ozcelik)": {
+        "history_max": 7710.0,
+        "premium_peak": null
+      },
+      "Side Star Resort": {
+        "history_max": 12379.0,
+        "premium_peak": 12379.0
+      },
+      "Side Star Park": {
+        "history_max": 11408.0,
+        "premium_peak": null
+      },
+      "Side Star Beach": {
+        "history_max": 12245.0,
+        "premium_peak": 12245.0
+      },
+      "Side Royal Style (ex. Side Royal Luxury)": {
+        "history_max": 12023.0,
+        "premium_peak": 12023.0
+      },
+      "The Marilis Hill Resort and Spa (Alanya)": {
+        "history_max": 9698.0,
+        "premium_peak": null
+      },
+      "Side Royal Palace": {
+        "history_max": 11833.0,
+        "premium_peak": null
+      },
+      "The Nora Hotels Family Club (Kargicak)": {
+        "history_max": 6200.0,
+        "premium_peak": null
+      },
+      "The X Belek": {
+        "history_max": 12247.0,
+        "premium_peak": 12247.0
+      },
+      "Yasmin Resort": {
+        "history_max": 11396.0,
+        "premium_peak": null
+      },
+      "Xoria Deluxe": {
+        "history_max": 8961.0,
+        "premium_peak": null
+      },
+      "Xafira Deluxe Resort & Spa": {
+        "history_max": 11060.0,
+        "premium_peak": null
+      },
+      "World Star Beach Resort & Spa": {
+        "history_max": 8354.0,
+        "premium_peak": null
+      },
+      "White City Resort": {
+        "history_max": 11347.0,
+        "premium_peak": null
+      },
+      "White City Palmare Resort": {
+        "history_max": 9819.0,
+        "premium_peak": null
+      },
+      "Well Palace Side (ex. Side Crown Charm Palace)": {
+        "history_max": 11179.0,
+        "premium_peak": null
+      },
+      "Water Side Resort & Spa": {
+        "history_max": 10417.0,
+        "premium_peak": null
+      },
+      "Washington Resort": {
+        "history_max": 10557.0,
+        "premium_peak": null
+      },
+      "Vita Silva": {
+        "history_max": 8543.0,
+        "premium_peak": null
+      },
+      "Villa Side Residence": {
+        "history_max": 11263.0,
+        "premium_peak": null
+      },
+      "Vikingen Infinity Resort & Spa": {
+        "history_max": 9459.0,
+        "premium_peak": null
+      },
+      "Viking Star": {
+        "history_max": 7829.0,
+        "premium_peak": null
+      },
+      "Victory Resort": {
+        "history_max": 12324.0,
+        "premium_peak": 12324.0
+      },
+      "Utopia Resort & Residence (ex Alara Park)": {
+        "history_max": 10617.0,
+        "premium_peak": null
+      },
+      "Unique Residence Golf Spa": {
+        "history_max": 7241.0,
+        "premium_peak": null
+      },
+      "Tusan Beach Resort": {
+        "history_max": 11656.0,
+        "premium_peak": null
+      },
+      "Turunc Premium": {
+        "history_max": 10487.0,
+        "premium_peak": null
+      },
+      "Turunc": {
+        "history_max": 11214.0,
+        "premium_peak": null
+      },
+      "Transatlantik (Kemer)": {
+        "history_max": 11353.0,
+        "premium_peak": null
+      },
+      "Timo Deluxe Resort": {
+        "history_max": 9016.0,
+        "premium_peak": null
+      },
+      "The Norm Oriental (ex. Asteria Kemer Resort)": {
+        "history_max": 11555.0,
+        "premium_peak": null
+      },
+      "Presa Di Finica (Finike)": {
+        "history_max": 9537.0,
+        "premium_peak": null
+      },
+      "Side Prenses": {
+        "history_max": 11839.0,
+        "premium_peak": null
+      },
+      "Side Moon Palace": {
+        "history_max": 10787.0,
+        "premium_peak": null
+      },
+      "Seaden Sea Planet Resort & Spa": {
+        "history_max": 11730.0,
+        "premium_peak": null
+      },
+      "SeaLife Kemer Resort (ex. PGS Rose Residence Beach)": {
+        "history_max": 11177.0,
+        "premium_peak": null
+      },
+      "Saphir Resort": {
+        "history_max": 11238.0,
+        "premium_peak": null
+      },
+      "Saphir Hotel & Villas": {
+        "history_max": 10541.0,
+        "premium_peak": null
+      },
+      "SUI Resort by Oz": {
+        "history_max": 10127.0,
+        "premium_peak": null
+      },
+      "Royal Garden Beach (ex Royal Garden Select & Suite)": {
+        "history_max": 10492.0,
+        "premium_peak": null
+      },
+      "Royal Atlantis Resort": {
+        "history_max": 11915.0,
+        "premium_peak": null
+      },
+      "Royal Asarlik Beach": {
+        "history_max": 10037.0,
+        "premium_peak": null
+      },
+      "Rox Royal (ex. Grand Haber)": {
+        "history_max": 9839.0,
+        "premium_peak": null
+      },
+      "Riolavitas SPA & Resort": {
+        "history_max": 10861.0,
+        "premium_peak": null
+      },
+      "Ring Beach (Kemer)": {
+        "history_max": 9172.0,
+        "premium_peak": null
+      },
+      "Richmond Ephesus": {
+        "history_max": 11983.0,
+        "premium_peak": null
+      },
+      "Ramada Resort Lara": {
+        "history_max": 11183.0,
+        "premium_peak": null
+      },
+      "Ramada Plaza Antalya": {
+        "history_max": 11600.0,
+        "premium_peak": null
+      },
+      "Rai Foresta Tekirova": {
+        "history_max": 11836.0,
+        "premium_peak": null
+      },
+      "Queens Park Goynuk (Kemer)": {
+        "history_max": 12282.0,
+        "premium_peak": 12282.0
+      },
+      "Quattro Family Club Dem": {
+        "history_max": 11965.0,
+        "premium_peak": null
+      },
+      "Quattro Beach Spa": {
+        "history_max": 12218.0,
+        "premium_peak": 12218.0
+      },
+      "Q Premium Resort": {
+        "history_max": 10497.0,
+        "premium_peak": null
+      },
+      "Primasol Hane Family Resort": {
+        "history_max": 10626.0,
+        "premium_peak": null
+      },
+      "PrimaSol Telatiye Resort": {
+        "history_max": 9677.0,
+        "premium_peak": null
+      },
+      "Seaden Sea World Resort & Spa": {
+        "history_max": 11730.0,
+        "premium_peak": null
+      },
+      "Side Premium by OZ Hotels": {
+        "history_max": 10801.0,
+        "premium_peak": null
+      },
+      "Sealife Buket Resort & Beach": {
+        "history_max": 10517.0,
+        "premium_peak": null
+      },
+      "Sealight Resort (ex Otium Sealight Beach Resort)": {
+        "history_max": 10906.0,
+        "premium_peak": null
+      },
+      "Side Kum": {
+        "history_max": 10223.0,
+        "premium_peak": null
+      },
+      "Side Crown Serenity": {
+        "history_max": 9957.0,
+        "premium_peak": null
+      },
+      "Side Crown Palace (Side)": {
+        "history_max": 10497.0,
+        "premium_peak": null
+      },
+      "Side Breeze": {
+        "history_max": 10723.0,
+        "premium_peak": null
+      },
+      "Side Aluna": {
+        "history_max": 9421.0,
+        "premium_peak": null
+      },
+      "Siam Elegance": {
+        "history_max": 11058.0,
+        "premium_peak": null
+      },
+      "Sherwood Dreams Resort": {
+        "history_max": 11813.0,
+        "premium_peak": null
+      },
+      "Seven Seas Kaila Bay (ex. Seven Seas Palmeras Bay)": {
+        "history_max": 11839.0,
+        "premium_peak": null
+      },
+      "Seven For Life Thermal": {
+        "history_max": 9688.0,
+        "premium_peak": null
+      },
+      "Serenity Queen": {
+        "history_max": 11565.0,
+        "premium_peak": null
+      },
+      "Serenis (ex. Aqua Beach)": {
+        "history_max": 9764.0,
+        "premium_peak": null
+      },
+      "Senza The Inn Resort & Spa": {
+        "history_max": 8717.0,
+        "premium_peak": null
+      },
+      "Senza Grand Santana (Alanya)": {
+        "history_max": 7462.0,
+        "premium_peak": null
+      },
+      "Sentido Palmeras Lumare": {
+        "history_max": 11126.0,
+        "premium_peak": null
+      },
+      "Sentido Lycus Beach (ex. Lti)": {
+        "history_max": 10238.0,
+        "premium_peak": null
+      },
+      "Sentido Luna Vista Belek": {
+        "history_max": 11893.0,
+        "premium_peak": null
+      },
+      "Sensitive Premium Resort & Spa": {
+        "history_max": 9647.0,
+        "premium_peak": null
+      },
+      "Seher Sun Palace Resort & Spa": {
+        "history_max": 10287.0,
+        "premium_peak": null
+      },
+      "Seher Resort & Spa": {
+        "history_max": 9205.0,
+        "premium_peak": null
+      },
+      "Seashell Vega (ex. Side Crown Sunshine)": {
+        "history_max": 11897.0,
+        "premium_peak": null
+      },
+      "Seamelia Beach Resort & Spa": {
+        "history_max": 11045.0,
+        "premium_peak": null
+      },
+      "Sealife Family Resort": {
+        "history_max": 11765.0,
+        "premium_peak": null
+      },
+      "Flora Garden Ephesus": {
+        "history_max": 10981.0,
+        "premium_peak": null
+      },
+      "Linda Sunny Beach": {
+        "history_max": 10137.0,
+        "premium_peak": null
+      },
+      "Casa Fora Beach Resort": {
+        "history_max": 9477.0,
+        "premium_peak": null
+      },
+      "Crystal Admiral Aqua Collection": {
+        "history_max": 12060.0,
+        "premium_peak": 12060.0
+      },
+      "Aska Just in Beach": {
+        "history_max": 9801.0,
+        "premium_peak": null
+      },
+      "Crystal Aura Aqua Collection": {
+        "history_max": 10377.0,
+        "premium_peak": null
+      },
+      "Asia Beach Resort and Spa": {
+        "history_max": 9300.0,
+        "premium_peak": null
+      },
+      "Crystal De Luxe Comfort Collection": {
+        "history_max": 12273.0,
+        "premium_peak": 12273.0
+      },
+      "Arnor De Luxe & SPA": {
+        "history_max": 10843.0,
+        "premium_peak": null
+      },
+      "Crystal Paraiso Aqua Collection": {
+        "history_max": 10557.0,
+        "premium_peak": null
+      },
+      "Crystal Prestige Pearl Collection": {
+        "history_max": 11837.0,
+        "premium_peak": null
+      },
+      "Armonia Holiday Village": {
+        "history_max": 10512.0,
+        "premium_peak": null
+      },
+      "Crystal Sunset Pearl Collection (ex Crystal Sunset Luxury Resort)": {
+        "history_max": 12204.0,
+        "premium_peak": 12204.0
+      },
+      "Armella Hill": {
+        "history_max": 9397.0,
+        "premium_peak": null
+      },
+      "Crystal Waterworld Aqua Collection": {
+        "history_max": 12330.0,
+        "premium_peak": 12330.0
+      },
+      "Armas Pemar Beach Resort": {
+        "history_max": 9701.0,
+        "premium_peak": null
+      },
+      "Daima Biz (Kemer)": {
+        "history_max": 8952.0,
+        "premium_peak": null
+      },
+      "Asteria Collection Side": {
+        "history_max": 10207.0,
+        "premium_peak": null
+      },
+      "Armas Life Belek": {
+        "history_max": 10594.0,
+        "premium_peak": null
+      },
+      "Armas Labada": {
+        "history_max": 10874.0,
+        "premium_peak": null
+      },
+      "Defne Defnem": {
+        "history_max": 9553.0,
+        "premium_peak": null
+      },
+      "Armas Kaplan Paradise": {
+        "history_max": 9435.0,
+        "premium_peak": null
+      },
+      "Delta by Marriott Bodrum": {
+        "history_max": 10977.0,
+        "premium_peak": null
+      },
+      "Diamond Excellence Resort & Spa": {
+        "history_max": 11279.0,
+        "premium_peak": null
+      },
+      "Armas Gul Beach": {
+        "history_max": 9076.0,
+        "premium_peak": null
+      },
+      "Diamond Hill Resort": {
+        "history_max": 9579.0,
+        "premium_peak": null
+      },
+      "Armas Green Fugla": {
+        "history_max": 8896.0,
+        "premium_peak": null
+      },
+      "Diamond Premium": {
+        "history_max": 10364.0,
+        "premium_peak": null
+      },
+      "Armas Bella Sun (ex.Club Bella Sun)": {
+        "history_max": 8984.0,
+        "premium_peak": null
+      },
+      "Dizalya Palm Garden": {
+        "history_max": 8568.0,
+        "premium_peak": null
+      },
+      "Dosinia Luxury Resort": {
+        "history_max": 12179.0,
+        "premium_peak": 12179.0
+      },
+      "Armas Beach": {
+        "history_max": 9701.0,
+        "premium_peak": null
+      },
+      "Dream Qum Family": {
+        "history_max": 11777.0,
+        "premium_peak": null
+      },
+      "Dedeman Kemer Resort": {
+        "history_max": 8451.0,
+        "premium_peak": null
+      },
+      "Concordia Celes Beach": {
+        "history_max": 9842.0,
+        "premium_peak": null
+      },
+      "Club Yali Hotels & Resort": {
+        "history_max": 10855.0,
+        "premium_peak": null
+      },
+      "Asteria Ephesus Kusadasi": {
+        "history_max": 9200.0,
+        "premium_peak": null
+      },
+      "Blue Dreams Resort (ex. Kairaba)": {
+        "history_max": 11969.0,
+        "premium_peak": null
+      },
+      "Bella Resort": {
+        "history_max": 11757.0,
+        "premium_peak": null
+      },
+      "Bodrum Holiday Resort": {
+        "history_max": 11618.0,
+        "premium_peak": null
+      },
+      "Beach Club Doganay": {
+        "history_max": 10892.0,
+        "premium_peak": null
+      },
+      "Calido Maris": {
+        "history_max": 9347.0,
+        "premium_peak": null
+      },
+      "Calido Sol (Alanya)": {
+        "history_max": 9611.0,
+        "premium_peak": null
+      },
+      "Batihan Beach Resort": {
+        "history_max": 9987.0,
+        "premium_peak": null
+      },
+      "Barut Goia (ex. Barut Sunwing Side Beach)": {
+        "history_max": 12399.0,
+        "premium_peak": 12399.0
+      },
+      "Calimera Hane Garden (ex. PrimaSol Hane Garden)": {
+        "history_max": 9927.0,
+        "premium_peak": null
+      },
+      "Can Garden Resort (Side)": {
+        "history_max": 11580.0,
+        "premium_peak": null
+      },
+      "Baia Salima Kemer (ex Club Salima)": {
+        "history_max": 12264.0,
+        "premium_peak": 12264.0
+      },
+      "Azura World (ex. Wyndham Alanya)": {
+        "history_max": 10552.0,
+        "premium_peak": null
+      },
+      "Castival (ex. La Grande Resort & Spa)": {
+        "history_max": 10217.0,
+        "premium_peak": null
+      },
+      "Azura Deluxe Resort & Spa": {
+        "history_max": 10970.0,
+        "premium_peak": null
+      },
+      "Catamaran Quality Times (ex. Catamaran Resort)": {
+        "history_max": 10047.0,
+        "premium_peak": null
+      },
+      "Aydinbey Queens Palace & Spa": {
+        "history_max": 10571.0,
+        "premium_peak": null
+      },
+      "Cenger Beach Resort (Side)": {
+        "history_max": 9174.0,
+        "premium_peak": null
+      },
+      "Club Side Coast": {
+        "history_max": 9064.0,
+        "premium_peak": null
+      },
+      "Asteria Family Belek": {
+        "history_max": 11955.0,
+        "premium_peak": null
+      },
+      "Club Paradiso": {
+        "history_max": 9642.0,
+        "premium_peak": null
+      },
+      "Asteria Family Resort Side": {
+        "history_max": 11486.0,
+        "premium_peak": null
+      },
+      "Club Nena (Side)": {
+        "history_max": 11044.0,
+        "premium_peak": null
+      },
+      "Club Kastalia": {
+        "history_max": 10837.0,
+        "premium_peak": null
+      },
+      "Aria Resort & SPA": {
+        "history_max": 12112.0,
+        "premium_peak": 12112.0
+      },
+      "Aventura Park": {
+        "history_max": 9077.0,
+        "premium_peak": null
+      },
+      "Avia Resort & Spa": {
+        "history_max": 8886.0,
+        "premium_peak": null
+      },
+      "Champion Holiday Village (Kemer)": {
+        "history_max": 10553.0,
+        "premium_peak": null
+      },
+      "Aydinbey Famous": {
+        "history_max": 9901.0,
+        "premium_peak": null
+      },
+      "Cesars Resort (Side)": {
+        "history_max": 11497.0,
+        "premium_peak": null
+      },
+      "Cenger Blue Collection": {
+        "history_max": 10341.0,
+        "premium_peak": null
+      },
+      "Aydinbey Gold Dreams": {
+        "history_max": 8569.0,
+        "premium_peak": null
+      },
+      "Club Atlantis Resort": {
+        "history_max": 10969.0,
+        "premium_peak": null
+      },
+      "Dream Water World": {
+        "history_max": 12177.0,
+        "premium_peak": 12177.0
+      },
+      "Crystal World of Colours Comfort Collection": {
+        "history_max": 9881.0,
+        "premium_peak": null
+      },
+      "Berry Blue": {
+        "history_max": 10805.0,
+        "premium_peak": null
+      },
+      "Fame Residence (Kemer)": {
+        "history_max": 11081.0,
+        "premium_peak": null
+      },
+      "Dream World Palace": {
+        "history_max": 11557.0,
+        "premium_peak": null
+      },
+      "Arcanus Hotels Sorgun (ex. Asteria Sorgun)": {
+        "history_max": 12291.0,
+        "premium_peak": 12291.0
+      },
+      "Adora Hotel & Resort (ex. Adora Golf)": {
+        "history_max": 12015.0,
+        "premium_peak": 12015.0
+      },
+      "Eftalia Blue": {
+        "history_max": 10359.0,
+        "premium_peak": null
+      },
+      "Dream World Resort & Spa (Side)": {
+        "history_max": 9997.0,
+        "premium_peak": null
+      },
+      "Alaiye Resort & Spa": {
+        "history_max": 10591.0,
+        "premium_peak": null
+      },
+      "Eftalia Village": {
+        "history_max": 9761.0,
+        "premium_peak": null
+      },
+      "Ephesia Holiday Beach Club": {
+        "history_max": 10751.0,
+        "premium_peak": null
+      },
+      "Anadolu Hotels Didim Club (ex. Palm Wings Didim)": {
+        "history_max": 11577.0,
+        "premium_peak": null
+      },
+      "Amara Comfort Resort Kemer (ex. Loxia Comfort Resort Kemer)": {
+        "history_max": 11068.0,
+        "premium_peak": null
+      },
+      "Drita Resort & Spa": {
+        "history_max": 7503.0,
+        "premium_peak": null
+      },
+      "Eftalia Aqua": {
+        "history_max": 10520.0,
+        "premium_peak": null
+      },
+      "Agaya Didim Resort (ex. Prive Didim)": {
+        "history_max": 11897.0,
+        "premium_peak": null
+      },
+      "Elegance (Marmaris)": {
+        "history_max": 10677.0,
+        "premium_peak": null
+      },
+      "Eftalia Splash": {
+        "history_max": 10595.0,
+        "premium_peak": null
+      },
+      "Eftalia Marin": {
+        "history_max": 10742.0,
+        "premium_peak": null
+      },
+      "Alba Resort": {
+        "history_max": 11215.0,
+        "premium_peak": null
+      },
+      "Arcanus Trendline Resort": {
+        "history_max": 10428.0,
+        "premium_peak": null
+      },
+      "Eftalia Sol": {
+        "history_max": 11803.0,
+        "premium_peak": null
+      },
+      "Alarcha": {
+        "history_max": 10797.0,
+        "premium_peak": null
+      },
+      "Dream World Hill": {
+        "history_max": 10717.0,
+        "premium_peak": null
+      },
+      "First Class": {
+        "history_max": 7512.0,
+        "premium_peak": null
+      },
+      "Aria Claros Beach and Spa Resort": {
+        "history_max": 11825.0,
+        "premium_peak": null
+      },
+      "Alba Queen": {
+        "history_max": 11265.0,
+        "premium_peak": null
+      },
+      "Eftalia Ocean (Alanya)": {
+        "history_max": 11192.0,
+        "premium_peak": null
+      },
+      "Adalya Art Side (Ex. Grand Art Side)": {
+        "history_max": 11116.0,
+        "premium_peak": null
+      },
+      "Dream World Aqua": {
+        "history_max": 11557.0,
+        "premium_peak": null
+      },
+      "Fantasia De Luxe Kusadasi": {
+        "history_max": 8906.0,
+        "premium_peak": null
+      },
+      "Port Side Resort": {
+        "history_max": 12313.0,
+        "premium_peak": 12313.0
+      },
+      "Miarosa Incekum Beach (ex Alara Kum)": {
+        "history_max": 7649.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

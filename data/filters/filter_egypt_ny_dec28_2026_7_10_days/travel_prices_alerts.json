@@ -1,5 +1,64 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Retac Qunay Dahab Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 9147.0,
+      "new_price": 8277.0,
+      "price_change": -870.0,
+      "price_change_pct": -9.511315185306659,
+      "timestamp": "2026-12-08 04:29:29.408397+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:29:44.902106+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Retac Qunay Dahab Resort & Spa_2026-12-08_04-29_-9.5"
+    },
+    {
+      "hotel_name": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)",
+      "duration_bucket": "",
+      "old_price": 10738.0,
+      "new_price": 10738.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:29:29.408397+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:29:44.902179+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)_2026-12-08_04-29_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-08T04:29:29.408397+00:00",
+    "premium_state": {
+      "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
+        "history_max": 10267.0,
+        "premium_peak": null
+      },
+      "Concorde Moreen Beach Resort & Spa": {
+        "history_max": 10343.0,
+        "premium_peak": null
+      },
+      "Novotel Marsa Alam": {
+        "history_max": 10787.0,
+        "premium_peak": null
+      },
+      "Retac Qunay Dahab Resort & Spa": {
+        "history_max": 9147.0,
+        "premium_peak": null
+      },
+      "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)": {
+        "history_max": 10738.0,
+        "premium_peak": null
+      },
+      "Dreams Beach (Marsa Alam)": {
+        "history_max": 10092.0,
+        "premium_peak": null
+      },
+      "Parrotel Lagoon Resort": {
+        "history_max": 10805.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

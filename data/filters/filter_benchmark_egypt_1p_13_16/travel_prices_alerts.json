@@ -1,5 +1,3711 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Swissotel Resort El Quseir",
+      "duration_bucket": "",
+      "old_price": 4922.0,
+      "new_price": 6185.0,
+      "price_change": 1263.0,
+      "price_change_pct": 25.660300690776104,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993201+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swissotel Resort El Quseir_2026-12-08_04-24_+25.7"
+    },
+    {
+      "hotel_name": "Beach Albatros Resort",
+      "duration_bucket": "",
+      "old_price": 5884.0,
+      "new_price": 6835.0,
+      "price_change": 951.0,
+      "price_change_pct": 16.162474507138004,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993242+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Albatros Resort_2026-12-08_04-24_+16.2"
+    },
+    {
+      "hotel_name": "Titanic Royal",
+      "duration_bucket": "",
+      "old_price": 5259.0,
+      "new_price": 7219.0,
+      "price_change": 1960.0,
+      "price_change_pct": 37.26944285985929,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993255+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Royal_2026-12-08_04-24_+37.3"
+    },
+    {
+      "hotel_name": "Pickalbatros Laguna Club Resort",
+      "duration_bucket": "",
+      "old_price": 6509.0,
+      "new_price": 7566.0,
+      "price_change": 1057.0,
+      "price_change_pct": 16.23905361806729,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993269+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Laguna Club Resort_2026-12-08_04-24_+16.2"
+    },
+    {
+      "hotel_name": "Xanadu Makadi Bay",
+      "duration_bucket": "",
+      "old_price": 9189.0,
+      "new_price": 10242.0,
+      "price_change": 1053.0,
+      "price_change_pct": 11.459353574926542,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993278+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xanadu Makadi Bay_2026-12-08_04-24_+11.5"
+    },
+    {
+      "hotel_name": "King Tut Resort",
+      "duration_bucket": "",
+      "old_price": 3762.0,
+      "new_price": 4913.0,
+      "price_change": 1151.0,
+      "price_change_pct": 30.595427963849016,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993287+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "King Tut Resort_2026-12-08_04-24_+30.6"
+    },
+    {
+      "hotel_name": "Desert Rose Resort",
+      "duration_bucket": "",
+      "old_price": 7419.0,
+      "new_price": 8633.0,
+      "price_change": 1214.0,
+      "price_change_pct": 16.36339129262704,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993295+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Desert Rose Resort_2026-12-08_04-24_+16.4"
+    },
+    {
+      "hotel_name": "Rewaya Majestic Resort",
+      "duration_bucket": "",
+      "old_price": 4909.0,
+      "new_price": 5612.0,
+      "price_change": 703.0,
+      "price_change_pct": 14.32063556732532,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993306+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Majestic Resort_2026-12-08_04-24_+14.3"
+    },
+    {
+      "hotel_name": "Jaz Makadi Oasis Resort",
+      "duration_bucket": "",
+      "old_price": 6169.0,
+      "new_price": 8338.0,
+      "price_change": 2169.0,
+      "price_change_pct": 35.159669314313504,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993315+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Makadi Oasis Resort_2026-12-08_04-24_+35.2"
+    },
+    {
+      "hotel_name": "Seven Seas Jolie Bay",
+      "duration_bucket": "",
+      "old_price": 5644.0,
+      "new_price": 7655.0,
+      "price_change": 2011.0,
+      "price_change_pct": 35.63075832742736,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993323+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Jolie Bay_2026-12-08_04-24_+35.6"
+    },
+    {
+      "hotel_name": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 4849.0,
+      "new_price": 5574.0,
+      "price_change": 725.0,
+      "price_change_pct": 14.951536399257579,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993331+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2026-12-08_04-24_+15.0"
+    },
+    {
+      "hotel_name": "Ivy Cyrene Island Resort",
+      "duration_bucket": "",
+      "old_price": 5969.0,
+      "new_price": 7636.0,
+      "price_change": 1667.0,
+      "price_change_pct": 27.927626068018093,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993338+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ivy Cyrene Island Resort_2026-12-08_04-24_+27.9"
+    },
+    {
+      "hotel_name": "Hilton Marsa Alam Nubian Resort",
+      "duration_bucket": "",
+      "old_price": 7357.0,
+      "new_price": 8319.0,
+      "price_change": 962.0,
+      "price_change_pct": 13.075982057904037,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993346+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Hilton Marsa Alam Nubian Resort_2026-12-08_04-24_+13.1"
+    },
+    {
+      "hotel_name": "Long Beach Resort (ex Hilton Long Beach)",
+      "duration_bucket": "",
+      "old_price": 4876.0,
+      "new_price": 5826.0,
+      "price_change": 950.0,
+      "price_change_pct": 19.483182936833472,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993353+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Long Beach Resort (ex Hilton Long Beach)_2026-12-08_04-24_+19.5"
+    },
+    {
+      "hotel_name": "Movenpick Waterpark Resort & Spa Soma Bay",
+      "duration_bucket": "",
+      "old_price": 5899.0,
+      "new_price": 7658.0,
+      "price_change": 1759.0,
+      "price_change_pct": 29.818613324292254,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993361+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Movenpick Waterpark Resort & Spa Soma Bay_2026-12-08_04-24_+29.8"
+    },
+    {
+      "hotel_name": "Sunny Days Palma De Mirette Resort",
+      "duration_bucket": "",
+      "old_price": 4700.0,
+      "new_price": 5412.0,
+      "price_change": 712.0,
+      "price_change_pct": 15.148936170212766,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993368+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunny Days Palma De Mirette Resort_2026-12-08_04-24_+15.1"
+    },
+    {
+      "hotel_name": "Albatros Sharm Resort (ex. Beach Albatros)",
+      "duration_bucket": "",
+      "old_price": 7642.0,
+      "new_price": 9373.0,
+      "price_change": 1731.0,
+      "price_change_pct": 22.651138445433133,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993377+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Albatros Sharm Resort (ex. Beach Albatros)_2026-12-08_04-24_+22.7"
+    },
+    {
+      "hotel_name": "Palace Beach by White Valley Hotels & Resorts",
+      "duration_bucket": "",
+      "old_price": 4007.0,
+      "new_price": 4430.0,
+      "price_change": 423.0,
+      "price_change_pct": 10.556526079361118,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993385+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Palace Beach by White Valley Hotels & Resorts_2026-12-08_04-24_+10.6"
+    },
+    {
+      "hotel_name": "Ali Baba Palace",
+      "duration_bucket": "",
+      "old_price": 5249.0,
+      "new_price": 5918.0,
+      "price_change": 669.0,
+      "price_change_pct": 12.745284816155458,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993393+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ali Baba Palace_2026-12-08_04-24_+12.7"
+    },
+    {
+      "hotel_name": "Monte Carlo Resort Spa",
+      "duration_bucket": "",
+      "old_price": 8951.0,
+      "new_price": 10585.0,
+      "price_change": 1634.0,
+      "price_change_pct": 18.254943581722713,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993400+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Monte Carlo Resort Spa_2026-12-08_04-24_+18.3"
+    },
+    {
+      "hotel_name": "Cleopatra Luxury Resort (Makadi Bay)",
+      "duration_bucket": "",
+      "old_price": 7285.0,
+      "new_price": 8251.0,
+      "price_change": 966.0,
+      "price_change_pct": 13.26012354152368,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993406+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cleopatra Luxury Resort (Makadi Bay)_2026-12-08_04-24_+13.3"
+    },
+    {
+      "hotel_name": "Palma Di Sharm Hollywood Resort",
+      "duration_bucket": "",
+      "old_price": 3833.0,
+      "new_price": 5456.0,
+      "price_change": 1623.0,
+      "price_change_pct": 42.34281241847117,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993414+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Palma Di Sharm Hollywood Resort_2026-12-08_04-24_+42.3"
+    },
+    {
+      "hotel_name": "Dreams Vacation Sharm Resort",
+      "duration_bucket": "",
+      "old_price": 7513.0,
+      "new_price": 8969.0,
+      "price_change": 1456.0,
+      "price_change_pct": 19.379741780913086,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993421+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dreams Vacation Sharm Resort_2026-12-08_04-24_+19.4"
+    },
+    {
+      "hotel_name": "Serenity Alpha Beach (ex. Serenity Makadi Beach)",
+      "duration_bucket": "",
+      "old_price": 5899.0,
+      "new_price": 7387.0,
+      "price_change": 1488.0,
+      "price_change_pct": 25.224614341413798,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993428+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Alpha Beach (ex. Serenity Makadi Beach)_2026-12-08_04-24_+25.2"
+    },
+    {
+      "hotel_name": "Steigenberger Al Dau Beach",
+      "duration_bucket": "",
+      "old_price": 11350.0,
+      "new_price": 12563.0,
+      "price_change": 1213.0,
+      "price_change_pct": 10.687224669603525,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993434+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Al Dau Beach_2026-12-08_04-24_+10.7"
+    },
+    {
+      "hotel_name": "Sataya Resort (ex. Labranda Sataya Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 6706.0,
+      "new_price": 7768.0,
+      "price_change": 1062.0,
+      "price_change_pct": 15.836564270802267,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993441+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sataya Resort (ex. Labranda Sataya Marsa Alam)_2026-12-08_04-24_+15.8"
+    },
+    {
+      "hotel_name": "Fantazia Resort",
+      "duration_bucket": "",
+      "old_price": 4863.0,
+      "new_price": 5379.0,
+      "price_change": 516.0,
+      "price_change_pct": 10.610734114743984,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993448+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Fantazia Resort_2026-12-08_04-24_+10.6"
+    },
+    {
+      "hotel_name": "V Grand Beach Resort Sahl Hasheesh",
+      "duration_bucket": "",
+      "old_price": 5479.0,
+      "new_price": 6127.0,
+      "price_change": 648.0,
+      "price_change_pct": 11.826975725497354,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993455+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Grand Beach Resort Sahl Hasheesh_2026-12-08_04-24_+11.8"
+    },
+    {
+      "hotel_name": "Jaz Makadi Star & Spa",
+      "duration_bucket": "",
+      "old_price": 9329.0,
+      "new_price": 12708.0,
+      "price_change": 3379.0,
+      "price_change_pct": 36.22038803730304,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993462+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Makadi Star & Spa_2026-12-08_04-24_+36.2"
+    },
+    {
+      "hotel_name": "Sunrise Serano Club Resort",
+      "duration_bucket": "",
+      "old_price": 3922.0,
+      "new_price": 5631.0,
+      "price_change": 1709.0,
+      "price_change_pct": 43.574706782253955,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993469+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Serano Club Resort_2026-12-08_04-24_+43.6"
+    },
+    {
+      "hotel_name": "Sunrise Juman Beach Resort (ex. Coral Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 4819.0,
+      "new_price": 6024.0,
+      "price_change": 1205.0,
+      "price_change_pct": 25.0051877982984,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993475+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Juman Beach Resort (ex. Coral Beach Resort)_2026-12-08_04-24_+25.0"
+    },
+    {
+      "hotel_name": "Jaz Aquamarine Resort",
+      "duration_bucket": "",
+      "old_price": 5917.0,
+      "new_price": 8557.0,
+      "price_change": 2640.0,
+      "price_change_pct": 44.61720466452594,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993482+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Aquamarine Resort_2026-12-08_04-24_+44.6"
+    },
+    {
+      "hotel_name": "Sirena Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 5412.0,
+      "new_price": 5889.0,
+      "price_change": 477.0,
+      "price_change_pct": 8.813747228381374,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993489+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sirena Beach Resort & Spa_2026-12-08_04-24_+8.8"
+    },
+    {
+      "hotel_name": "Sunrise Anjum Resort",
+      "duration_bucket": "",
+      "old_price": 6583.0,
+      "new_price": 7537.0,
+      "price_change": 954.0,
+      "price_change_pct": 14.491873006228165,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993497+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Anjum Resort_2026-12-08_04-24_+14.5"
+    },
+    {
+      "hotel_name": "Charmillion Club Aqua Park",
+      "duration_bucket": "",
+      "old_price": 5444.0,
+      "new_price": 7016.0,
+      "price_change": 1572.0,
+      "price_change_pct": 28.87582659808964,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993505+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Club Aqua Park_2026-12-08_04-24_+28.9"
+    },
+    {
+      "hotel_name": "Moreno Horizon Spa & Resort",
+      "duration_bucket": "",
+      "old_price": 3849.0,
+      "new_price": 9575.0,
+      "price_change": 5726.0,
+      "price_change_pct": 148.76591322421407,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993512+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Moreno Horizon Spa & Resort_2026-12-08_04-24_+148.8"
+    },
+    {
+      "hotel_name": "Sunrise Azalea Aqua Park Resort (ex. Aster)",
+      "duration_bucket": "",
+      "old_price": 5073.0,
+      "new_price": 5582.0,
+      "price_change": 509.0,
+      "price_change_pct": 10.033510743150009,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993518+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Azalea Aqua Park Resort (ex. Aster)_2026-12-08_04-24_+10.0"
+    },
+    {
+      "hotel_name": "Royal Star Beach Resort (ex Three Corners)",
+      "duration_bucket": "",
+      "old_price": 3906.0,
+      "new_price": 6317.0,
+      "price_change": 2411.0,
+      "price_change_pct": 61.72555043522785,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993525+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Star Beach Resort (ex Three Corners)_2026-12-08_04-24_+61.7"
+    },
+    {
+      "hotel_name": "ananea Hurghada",
+      "duration_bucket": "",
+      "old_price": 6569.0,
+      "new_price": 7509.0,
+      "price_change": 940.0,
+      "price_change_pct": 14.309636169888872,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993532+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ananea Hurghada_2026-12-08_04-24_+14.3"
+    },
+    {
+      "hotel_name": "Sunrise Alora Aqua Park Resort",
+      "duration_bucket": "",
+      "old_price": 5158.0,
+      "new_price": 5645.0,
+      "price_change": 487.0,
+      "price_change_pct": 9.44164404808065,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993539+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Alora Aqua Park Resort_2026-12-08_04-24_+9.4"
+    },
+    {
+      "hotel_name": "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 3790.0,
+      "new_price": 5521.0,
+      "price_change": 1731.0,
+      "price_change_pct": 45.67282321899736,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993546+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)_2026-12-08_04-24_+45.7"
+    },
+    {
+      "hotel_name": "El Faraana Reef Resort",
+      "duration_bucket": "",
+      "old_price": 7258.0,
+      "new_price": 9136.0,
+      "price_change": 1878.0,
+      "price_change_pct": 25.874896665748143,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993553+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Faraana Reef Resort_2026-12-08_04-24_+25.9"
+    },
+    {
+      "hotel_name": "Pickalbatros Royal Grand Resort Sharm",
+      "duration_bucket": "",
+      "old_price": 8206.0,
+      "new_price": 10168.0,
+      "price_change": 1962.0,
+      "price_change_pct": 23.909334633195222,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993560+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Royal Grand Resort Sharm_2026-12-08_04-24_+23.9"
+    },
+    {
+      "hotel_name": "Gravity Sahl Hasheesh (Ex. Ocean Breeze)",
+      "duration_bucket": "",
+      "old_price": 6860.0,
+      "new_price": 7438.0,
+      "price_change": 578.0,
+      "price_change_pct": 8.425655976676385,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993566+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gravity Sahl Hasheesh (Ex. Ocean Breeze)_2026-12-08_04-24_+8.4"
+    },
+    {
+      "hotel_name": "Movenpick Resort & Spa El Gouna",
+      "duration_bucket": "",
+      "old_price": 11838.0,
+      "new_price": 13429.0,
+      "price_change": 1591.0,
+      "price_change_pct": 13.439770231458018,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993573+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Movenpick Resort & Spa El Gouna_2026-12-08_04-24_+13.4"
+    },
+    {
+      "hotel_name": "Swiss Inn Resort Dahab",
+      "duration_bucket": "",
+      "old_price": 6818.0,
+      "new_price": 8353.0,
+      "price_change": 1535.0,
+      "price_change_pct": 22.513933704898797,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993581+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swiss Inn Resort Dahab_2026-12-08_04-24_+22.5"
+    },
+    {
+      "hotel_name": "Marriott Hurghada Beach Resort",
+      "duration_bucket": "",
+      "old_price": 8133.0,
+      "new_price": 9454.0,
+      "price_change": 1321.0,
+      "price_change_pct": 16.24246895364564,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993588+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marriott Hurghada Beach Resort_2026-12-08_04-24_+16.2"
+    },
+    {
+      "hotel_name": "Pickalbatros Jungle Aqua Park Resort Neverland",
+      "duration_bucket": "",
+      "old_price": 6520.0,
+      "new_price": 7548.0,
+      "price_change": 1028.0,
+      "price_change_pct": 15.766871165644172,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993594+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Jungle Aqua Park Resort Neverland_2026-12-08_04-24_+15.8"
+    },
+    {
+      "hotel_name": "Ancient Sands Golf Resort",
+      "duration_bucket": "",
+      "old_price": 10156.0,
+      "new_price": 12011.0,
+      "price_change": 1855.0,
+      "price_change_pct": 18.265064986215044,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993601+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ancient Sands Golf Resort_2026-12-08_04-24_+18.3"
+    },
+    {
+      "hotel_name": "Pickalbatros Dana Beach Resort",
+      "duration_bucket": "",
+      "old_price": 6990.0,
+      "new_price": 7631.0,
+      "price_change": 641.0,
+      "price_change_pct": 9.170243204577968,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993608+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Dana Beach Resort_2026-12-08_04-24_+9.2"
+    },
+    {
+      "hotel_name": "Sunrise Select Garden Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 6849.0,
+      "new_price": 7819.0,
+      "price_change": 970.0,
+      "price_change_pct": 14.162651481968169,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993616+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Select Garden Beach Resort & Spa_2026-12-08_04-24_+14.2"
+    },
+    {
+      "hotel_name": "Parrotel Beach Resort (ex. Radisson Blu)",
+      "duration_bucket": "",
+      "old_price": 5832.0,
+      "new_price": 7170.0,
+      "price_change": 1338.0,
+      "price_change_pct": 22.942386831275723,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993623+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parrotel Beach Resort (ex. Radisson Blu)_2026-12-08_04-24_+22.9"
+    },
+    {
+      "hotel_name": "Flow Spectrum",
+      "duration_bucket": "",
+      "old_price": 6302.0,
+      "new_price": 5762.0,
+      "price_change": -540.0,
+      "price_change_pct": -8.56870834655665,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:35.993630+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Flow Spectrum_2026-12-08_04-24_-8.6"
+    },
+    {
+      "hotel_name": "Sunrise Remal Resort (ex. Tiran Island)",
+      "duration_bucket": "",
+      "old_price": 13255.0,
+      "new_price": 14995.0,
+      "price_change": 1740.0,
+      "price_change_pct": 13.127121840814787,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993638+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Remal Resort (ex. Tiran Island)_2026-12-08_04-24_+13.1"
+    },
+    {
+      "hotel_name": "Jaz Soma Beach",
+      "duration_bucket": "",
+      "old_price": 5727.0,
+      "new_price": 7046.0,
+      "price_change": 1319.0,
+      "price_change_pct": 23.031255456609045,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993645+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Soma Beach_2026-12-08_04-24_+23.0"
+    },
+    {
+      "hotel_name": "Steigenberger Alcazar",
+      "duration_bucket": "",
+      "old_price": 16619.0,
+      "new_price": 17972.0,
+      "price_change": 1353.0,
+      "price_change_pct": 8.141284072447199,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993652+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Alcazar_2026-12-08_04-24_+8.1"
+    },
+    {
+      "hotel_name": "Pickalbatros Royal Moderna",
+      "duration_bucket": "",
+      "old_price": 8480.0,
+      "new_price": 9369.0,
+      "price_change": 889.0,
+      "price_change_pct": 10.483490566037736,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993659+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Royal Moderna_2026-12-08_04-24_+10.5"
+    },
+    {
+      "hotel_name": "Red Sea Grand Makadi (Makadi Bay)",
+      "duration_bucket": "",
+      "old_price": 7675.0,
+      "new_price": 8559.0,
+      "price_change": 884.0,
+      "price_change_pct": 11.517915309446254,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993666+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Red Sea Grand Makadi (Makadi Bay)_2026-12-08_04-24_+11.5"
+    },
+    {
+      "hotel_name": "Palm Beach Resort (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 5147.0,
+      "new_price": 5638.0,
+      "price_change": 491.0,
+      "price_change_pct": 9.539537594715368,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993674+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Palm Beach Resort (Hurghada)_2026-12-08_04-24_+9.5"
+    },
+    {
+      "hotel_name": "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)",
+      "duration_bucket": "",
+      "old_price": 4892.0,
+      "new_price": 5438.0,
+      "price_change": 546.0,
+      "price_change_pct": 11.16107931316435,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993681+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)_2026-12-08_04-24_+11.2"
+    },
+    {
+      "hotel_name": "Pharaoh Azur Resort (ex Sonesta Pharaoh Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 5019.0,
+      "new_price": 5730.0,
+      "price_change": 711.0,
+      "price_change_pct": 14.166168559473999,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993688+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pharaoh Azur Resort (ex Sonesta Pharaoh Beach Resort)_2026-12-08_04-24_+14.2"
+    },
+    {
+      "hotel_name": "Serenity Alma Heights (ex. Serenity Fun City)",
+      "duration_bucket": "",
+      "old_price": 5530.0,
+      "new_price": 6181.0,
+      "price_change": 651.0,
+      "price_change_pct": 11.772151898734178,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993694+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Alma Heights (ex. Serenity Fun City)_2026-12-08_04-24_+11.8"
+    },
+    {
+      "hotel_name": "Ivy Cyrene Sharm",
+      "duration_bucket": "",
+      "old_price": 5711.0,
+      "new_price": 7406.0,
+      "price_change": 1695.0,
+      "price_change_pct": 29.679565750306423,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993701+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ivy Cyrene Sharm_2026-12-08_04-24_+29.7"
+    },
+    {
+      "hotel_name": "Gravity Hotel & Aquapark Hurghada (ex. Samra Bay Resort)",
+      "duration_bucket": "",
+      "old_price": 5551.0,
+      "new_price": 8439.0,
+      "price_change": 2888.0,
+      "price_change_pct": 52.026661862727444,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993708+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gravity Hotel & Aquapark Hurghada (ex. Samra Bay Resort)_2026-12-08_04-24_+52.0"
+    },
+    {
+      "hotel_name": "Parrotel Aqua Park Resort (ex. Park Inn)",
+      "duration_bucket": "",
+      "old_price": 3878.0,
+      "new_price": 5485.0,
+      "price_change": 1607.0,
+      "price_change_pct": 41.43888602372357,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993715+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parrotel Aqua Park Resort (ex. Park Inn)_2026-12-08_04-24_+41.4"
+    },
+    {
+      "hotel_name": "Iberotel Makadi Beach",
+      "duration_bucket": "",
+      "old_price": 8951.0,
+      "new_price": 10740.0,
+      "price_change": 1789.0,
+      "price_change_pct": 19.98659367668417,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993722+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Iberotel Makadi Beach_2026-12-08_04-24_+20.0"
+    },
+    {
+      "hotel_name": "Regina Resort",
+      "duration_bucket": "",
+      "old_price": 4454.0,
+      "new_price": 4899.0,
+      "price_change": 445.0,
+      "price_change_pct": 9.991019308486754,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993730+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Regina Resort_2026-12-08_04-24_+10.0"
+    },
+    {
+      "hotel_name": "Steigenberger Aqua Magic",
+      "duration_bucket": "",
+      "old_price": 7311.0,
+      "new_price": 9853.0,
+      "price_change": 2542.0,
+      "price_change_pct": 34.76952537272603,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993737+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Aqua Magic_2026-12-08_04-24_+34.8"
+    },
+    {
+      "hotel_name": "Jaz Aquaviva",
+      "duration_bucket": "",
+      "old_price": 6927.0,
+      "new_price": 9211.0,
+      "price_change": 2284.0,
+      "price_change_pct": 32.97242673596074,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993744+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Aquaviva_2026-12-08_04-24_+33.0"
+    },
+    {
+      "hotel_name": "Jaz Neo Dar El Madina",
+      "duration_bucket": "",
+      "old_price": 8529.0,
+      "new_price": 7809.0,
+      "price_change": -720.0,
+      "price_change_pct": -8.441786844882166,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:35.993751+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Neo Dar El Madina_2026-12-08_04-24_-8.4"
+    },
+    {
+      "hotel_name": "Old Palace Resort",
+      "duration_bucket": "",
+      "old_price": 6389.0,
+      "new_price": 8007.0,
+      "price_change": 1618.0,
+      "price_change_pct": 25.32477696040069,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993758+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Old Palace Resort_2026-12-08_04-24_+25.3"
+    },
+    {
+      "hotel_name": "Premier Le Reve & Spa",
+      "duration_bucket": "",
+      "old_price": 8918.0,
+      "new_price": 10306.0,
+      "price_change": 1388.0,
+      "price_change_pct": 15.564027808925768,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993765+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Premier Le Reve & Spa_2026-12-08_04-24_+15.6"
+    },
+    {
+      "hotel_name": "Sunrise Alma Bay Resort (ex. Grand Seas by Sunrise)",
+      "duration_bucket": "",
+      "old_price": 5418.0,
+      "new_price": 6235.0,
+      "price_change": 817.0,
+      "price_change_pct": 15.079365079365079,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993771+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Alma Bay Resort (ex. Grand Seas by Sunrise)_2026-12-08_04-24_+15.1"
+    },
+    {
+      "hotel_name": "Xperience Kiroseiz Parkland",
+      "duration_bucket": "",
+      "old_price": 5858.0,
+      "new_price": 7918.0,
+      "price_change": 2060.0,
+      "price_change_pct": 35.16558552406965,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993778+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperience Kiroseiz Parkland_2026-12-08_04-24_+35.2"
+    },
+    {
+      "hotel_name": "Serenity Sky Arc",
+      "duration_bucket": "",
+      "old_price": 7169.0,
+      "new_price": 8522.0,
+      "price_change": 1353.0,
+      "price_change_pct": 18.87292509415539,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993785+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Sky Arc_2026-12-08_04-24_+18.9"
+    },
+    {
+      "hotel_name": "Dreams Beach (Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 4208.0,
+      "new_price": 4618.0,
+      "price_change": 410.0,
+      "price_change_pct": 9.743346007604563,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993792+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dreams Beach (Marsa Alam)_2026-12-08_04-24_+9.7"
+    },
+    {
+      "hotel_name": "Charmillion Garden Aqua Park",
+      "duration_bucket": "",
+      "old_price": 5999.0,
+      "new_price": 7557.0,
+      "price_change": 1558.0,
+      "price_change_pct": 25.970995165860977,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993799+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Garden Aqua Park_2026-12-08_04-24_+26.0"
+    },
+    {
+      "hotel_name": "Pickalbatros Luxury Suites",
+      "duration_bucket": "",
+      "old_price": 7589.0,
+      "new_price": 8759.0,
+      "price_change": 1170.0,
+      "price_change_pct": 15.417050994860984,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993806+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Luxury Suites_2026-12-08_04-24_+15.4"
+    },
+    {
+      "hotel_name": "Pickalbatros Aqua Blu Resort",
+      "duration_bucket": "",
+      "old_price": 7263.0,
+      "new_price": 8565.0,
+      "price_change": 1302.0,
+      "price_change_pct": 17.926476662536142,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993813+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Aqua Blu Resort_2026-12-08_04-24_+17.9"
+    },
+    {
+      "hotel_name": "Sea Star Beau Rivage",
+      "duration_bucket": "",
+      "old_price": 5092.0,
+      "new_price": 7643.0,
+      "price_change": 2551.0,
+      "price_change_pct": 50.09819324430479,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993820+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sea Star Beau Rivage_2026-12-08_04-24_+50.1"
+    },
+    {
+      "hotel_name": "Parrotel Lagoon Resort",
+      "duration_bucket": "",
+      "old_price": 4752.0,
+      "new_price": 5980.0,
+      "price_change": 1228.0,
+      "price_change_pct": 25.841750841750844,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993827+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parrotel Lagoon Resort_2026-12-08_04-24_+25.8"
+    },
+    {
+      "hotel_name": "Old Vic Sharm Resort",
+      "duration_bucket": "",
+      "old_price": 3833.0,
+      "new_price": 5483.0,
+      "price_change": 1650.0,
+      "price_change_pct": 43.04722149752153,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993835+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Old Vic Sharm Resort_2026-12-08_04-24_+43.0"
+    },
+    {
+      "hotel_name": "Cleopatra Signature Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 7825.0,
+      "new_price": 9335.0,
+      "price_change": 1510.0,
+      "price_change_pct": 19.297124600638977,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993842+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cleopatra Signature Marsa Alam_2026-12-08_04-24_+19.3"
+    },
+    {
+      "hotel_name": "Magic Beach",
+      "duration_bucket": "",
+      "old_price": 4164.0,
+      "new_price": 4811.0,
+      "price_change": 647.0,
+      "price_change_pct": 15.537944284341979,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993850+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Magic Beach_2026-12-08_04-24_+15.5"
+    },
+    {
+      "hotel_name": "Xanadu Club Makadi Bay",
+      "duration_bucket": "",
+      "old_price": 8842.0,
+      "new_price": 12167.0,
+      "price_change": 3325.0,
+      "price_change_pct": 37.60461434064691,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993858+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xanadu Club Makadi Bay_2026-12-08_04-24_+37.6"
+    },
+    {
+      "hotel_name": "Albatros Makadi Resort (ex Royal Pharaohs Makadi)",
+      "duration_bucket": "",
+      "old_price": 6261.0,
+      "new_price": 7362.0,
+      "price_change": 1101.0,
+      "price_change_pct": 17.585050311451845,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993865+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Albatros Makadi Resort (ex Royal Pharaohs Makadi)_2026-12-08_04-24_+17.6"
+    },
+    {
+      "hotel_name": "Pickalbatros Golf Beach Resort",
+      "duration_bucket": "",
+      "old_price": 6905.0,
+      "new_price": 8729.0,
+      "price_change": 1824.0,
+      "price_change_pct": 26.415640839971033,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993873+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Golf Beach Resort_2026-12-08_04-24_+26.4"
+    },
+    {
+      "hotel_name": "Titanic Pearl",
+      "duration_bucket": "",
+      "old_price": 4139.0,
+      "new_price": 5812.0,
+      "price_change": 1673.0,
+      "price_change_pct": 40.420391398888626,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993880+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Pearl_2026-12-08_04-24_+40.4"
+    },
+    {
+      "hotel_name": "Amwaj Beach Club Resort (ex. Pickalbatros Beach Club)",
+      "duration_bucket": "",
+      "old_price": 4139.0,
+      "new_price": 4497.0,
+      "price_change": 358.0,
+      "price_change_pct": 8.649432230007248,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993887+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amwaj Beach Club Resort (ex. Pickalbatros Beach Club)_2026-12-08_04-24_+8.6"
+    },
+    {
+      "hotel_name": "Stella Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 5797.0,
+      "new_price": 8046.0,
+      "price_change": 2249.0,
+      "price_change_pct": 38.795928928756254,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993895+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Beach Resort & Spa_2026-12-08_04-24_+38.8"
+    },
+    {
+      "hotel_name": "Cardina Resort by Sunrise",
+      "duration_bucket": "",
+      "old_price": 4073.0,
+      "new_price": 4502.0,
+      "price_change": 429.0,
+      "price_change_pct": 10.532776822980603,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993902+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cardina Resort by Sunrise_2026-12-08_04-24_+10.5"
+    },
+    {
+      "hotel_name": "Jaz Neo Saraya Palms",
+      "duration_bucket": "",
+      "old_price": 6589.0,
+      "new_price": 8417.0,
+      "price_change": 1828.0,
+      "price_change_pct": 27.743208377599025,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993909+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Neo Saraya Palms_2026-12-08_04-24_+27.7"
+    },
+    {
+      "hotel_name": "Red Sea Grand Resort (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 5892.0,
+      "new_price": 6774.0,
+      "price_change": 882.0,
+      "price_change_pct": 14.969450101832994,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993916+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Red Sea Grand Resort (Hurghada)_2026-12-08_04-24_+15.0"
+    },
+    {
+      "hotel_name": "Royal Regency Club",
+      "duration_bucket": "",
+      "old_price": 6270.0,
+      "new_price": 8244.0,
+      "price_change": 1974.0,
+      "price_change_pct": 31.483253588516746,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993924+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Regency Club_2026-12-08_04-24_+31.5"
+    },
+    {
+      "hotel_name": "Amarina Sapphire Resort",
+      "duration_bucket": "",
+      "old_price": 7989.0,
+      "new_price": 8839.0,
+      "price_change": 850.0,
+      "price_change_pct": 10.639629490549506,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993931+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Sapphire Resort_2026-12-08_04-24_+10.6"
+    },
+    {
+      "hotel_name": "Protels Crystal Beach Resort",
+      "duration_bucket": "",
+      "old_price": 3300.0,
+      "new_price": 2867.0,
+      "price_change": -433.0,
+      "price_change_pct": -13.121212121212123,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:35.993938+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Protels Crystal Beach Resort_2026-12-08_04-24_-13.1"
+    },
+    {
+      "hotel_name": "Continental (ex Movenpick Resort)",
+      "duration_bucket": "",
+      "old_price": 6794.0,
+      "new_price": 8627.0,
+      "price_change": 1833.0,
+      "price_change_pct": 26.979687959964675,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993946+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Continental (ex Movenpick Resort)_2026-12-08_04-24_+27.0"
+    },
+    {
+      "hotel_name": "Rosetta & Spa",
+      "duration_bucket": "",
+      "old_price": 6150.0,
+      "new_price": 7691.0,
+      "price_change": 1541.0,
+      "price_change_pct": 25.05691056910569,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993953+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rosetta & Spa_2026-12-08_04-24_+25.1"
+    },
+    {
+      "hotel_name": "Pickalbatros Aqua Park (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 7263.0,
+      "new_price": 8437.0,
+      "price_change": 1174.0,
+      "price_change_pct": 16.164119509844415,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993960+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Aqua Park (Hurghada)_2026-12-08_04-24_+16.2"
+    },
+    {
+      "hotel_name": "Pickalbatros Citadel Sahl Hasheesh (ex. Citadel Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 7806.0,
+      "new_price": 8729.0,
+      "price_change": 923.0,
+      "price_change_pct": 11.824237765821163,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993967+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Citadel Sahl Hasheesh (ex. Citadel Azur Resort)_2026-12-08_04-24_+11.8"
+    },
+    {
+      "hotel_name": "Red Sea Makadi Palace",
+      "duration_bucket": "",
+      "old_price": 5943.0,
+      "new_price": 6958.0,
+      "price_change": 1015.0,
+      "price_change_pct": 17.078916372202592,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993975+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Red Sea Makadi Palace_2026-12-08_04-24_+17.1"
+    },
+    {
+      "hotel_name": "Aurora Oriental Resort",
+      "duration_bucket": "",
+      "old_price": 7119.0,
+      "new_price": 8644.0,
+      "price_change": 1525.0,
+      "price_change_pct": 21.421547970220537,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993982+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aurora Oriental Resort_2026-12-08_04-24_+21.4"
+    },
+    {
+      "hotel_name": "Romance Regency Club",
+      "duration_bucket": "",
+      "old_price": 5652.0,
+      "new_price": 7643.0,
+      "price_change": 1991.0,
+      "price_change_pct": 35.226468506723286,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993990+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Romance Regency Club_2026-12-08_04-24_+35.2"
+    },
+    {
+      "hotel_name": "Elysees Hurghada (ex. Elysees Dream Beach)",
+      "duration_bucket": "",
+      "old_price": 3729.0,
+      "new_price": 5369.0,
+      "price_change": 1640.0,
+      "price_change_pct": 43.97961920085814,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.993997+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Elysees Hurghada (ex. Elysees Dream Beach)_2026-12-08_04-24_+44.0"
+    },
+    {
+      "hotel_name": "Gemma Resort (ex. Labranda Gemma Premium Resort)",
+      "duration_bucket": "",
+      "old_price": 5577.0,
+      "new_price": 6351.0,
+      "price_change": 774.0,
+      "price_change_pct": 13.878429263044648,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994004+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gemma Resort (ex. Labranda Gemma Premium Resort)_2026-12-08_04-24_+13.9"
+    },
+    {
+      "hotel_name": "DoubleTree by Hilton Sharm El Sheikh - Sharm Bay",
+      "duration_bucket": "",
+      "old_price": 7779.0,
+      "new_price": 9339.0,
+      "price_change": 1560.0,
+      "price_change_pct": 20.053991515618975,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994011+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "DoubleTree by Hilton Sharm El Sheikh - Sharm Bay_2026-12-08_04-24_+20.1"
+    },
+    {
+      "hotel_name": "Amphoras Blu",
+      "duration_bucket": "",
+      "old_price": 7352.0,
+      "new_price": 8596.0,
+      "price_change": 1244.0,
+      "price_change_pct": 16.92056583242655,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994018+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amphoras Blu_2026-12-08_04-24_+16.9"
+    },
+    {
+      "hotel_name": "Xperience St. George Homestay",
+      "duration_bucket": "",
+      "old_price": 8666.0,
+      "new_price": 11174.0,
+      "price_change": 2508.0,
+      "price_change_pct": 28.940687745211168,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994025+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperience St. George Homestay_2026-12-08_04-24_+28.9"
+    },
+    {
+      "hotel_name": "Continental Plaza Beach Resort",
+      "duration_bucket": "",
+      "old_price": 6393.0,
+      "new_price": 8612.0,
+      "price_change": 2219.0,
+      "price_change_pct": 34.709838886281865,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994032+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Continental Plaza Beach Resort_2026-12-08_04-24_+34.7"
+    },
+    {
+      "hotel_name": "Rewaya Luxury Resort",
+      "duration_bucket": "",
+      "old_price": 4549.0,
+      "new_price": 5830.0,
+      "price_change": 1281.0,
+      "price_change_pct": 28.1600351725654,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994039+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Luxury Resort_2026-12-08_04-24_+28.2"
+    },
+    {
+      "hotel_name": "Pickalbatros Laguna Vista Beach",
+      "duration_bucket": "",
+      "old_price": 8029.0,
+      "new_price": 9599.0,
+      "price_change": 1570.0,
+      "price_change_pct": 19.554116328309874,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994047+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Laguna Vista Beach_2026-12-08_04-24_+19.6"
+    },
+    {
+      "hotel_name": "Pickalbatros Palace Resort",
+      "duration_bucket": "",
+      "old_price": 6245.0,
+      "new_price": 7107.0,
+      "price_change": 862.0,
+      "price_change_pct": 13.803042433947157,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994054+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Palace Resort_2026-12-08_04-24_+13.8"
+    },
+    {
+      "hotel_name": "Double Tree by Hilton Mangroovy El Gouna Resort",
+      "duration_bucket": "",
+      "old_price": 7383.0,
+      "new_price": 10885.0,
+      "price_change": 3502.0,
+      "price_change_pct": 47.43329269944467,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994061+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Double Tree by Hilton Mangroovy El Gouna Resort_2026-12-08_04-24_+47.4"
+    },
+    {
+      "hotel_name": "Three Corners Sunny Beach",
+      "duration_bucket": "",
+      "old_price": 5591.0,
+      "new_price": 7272.0,
+      "price_change": 1681.0,
+      "price_change_pct": 30.06617778572706,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994068+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Three Corners Sunny Beach_2026-12-08_04-24_+30.1"
+    },
+    {
+      "hotel_name": "Safir Dahab Resort",
+      "duration_bucket": "",
+      "old_price": 7243.0,
+      "new_price": 10056.0,
+      "price_change": 2813.0,
+      "price_change_pct": 38.837498274195774,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994076+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Safir Dahab Resort_2026-12-08_04-24_+38.8"
+    },
+    {
+      "hotel_name": "Amwaj Oyoun Resort & Casino",
+      "duration_bucket": "",
+      "old_price": 5577.0,
+      "new_price": 6169.0,
+      "price_change": 592.0,
+      "price_change_pct": 10.615025999641384,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994082+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amwaj Oyoun Resort & Casino_2026-12-08_04-24_+10.6"
+    },
+    {
+      "hotel_name": "Arabia Azur",
+      "duration_bucket": "",
+      "old_price": 6909.0,
+      "new_price": 8117.0,
+      "price_change": 1208.0,
+      "price_change_pct": 17.484440584744537,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994090+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Arabia Azur_2026-12-08_04-24_+17.5"
+    },
+    {
+      "hotel_name": "Pickalbatros Aqua Vista Resort",
+      "duration_bucket": "",
+      "old_price": 5080.0,
+      "new_price": 6091.0,
+      "price_change": 1011.0,
+      "price_change_pct": 19.901574803149607,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994097+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Aqua Vista Resort_2026-12-08_04-24_+19.9"
+    },
+    {
+      "hotel_name": "Akassia Swiss Resort (ex. Calimera Club Akassia Swiss Resort)",
+      "duration_bucket": "",
+      "old_price": 4844.0,
+      "new_price": 5272.0,
+      "price_change": 428.0,
+      "price_change_pct": 8.835672997522709,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994104+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Akassia Swiss Resort (ex. Calimera Club Akassia Swiss Resort)_2026-12-08_04-24_+8.8"
+    },
+    {
+      "hotel_name": "Baron Palace Resort (Sahl Hasheesh)",
+      "duration_bucket": "",
+      "old_price": 10428.0,
+      "new_price": 12466.0,
+      "price_change": 2038.0,
+      "price_change_pct": 19.543536632144225,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994111+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Baron Palace Resort (Sahl Hasheesh)_2026-12-08_04-24_+19.5"
+    },
+    {
+      "hotel_name": "El Faraana Heights",
+      "duration_bucket": "",
+      "old_price": 3932.0,
+      "new_price": 5423.0,
+      "price_change": 1491.0,
+      "price_change_pct": 37.91963377416073,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994135+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Faraana Heights_2026-12-08_04-24_+37.9"
+    },
+    {
+      "hotel_name": "Red Sea Grand Waterworld Makadi (ex. Sunwing Waterworld Makadi)",
+      "duration_bucket": "",
+      "old_price": 6815.0,
+      "new_price": 8048.0,
+      "price_change": 1233.0,
+      "price_change_pct": 18.092443140132062,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994143+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Red Sea Grand Waterworld Makadi (ex. Sunwing Waterworld Makadi)_2026-12-08_04-24_+18.1"
+    },
+    {
+      "hotel_name": "Jaz Elite Casa Del Mar Beach",
+      "duration_bucket": "",
+      "old_price": 9939.0,
+      "new_price": 11024.0,
+      "price_change": 1085.0,
+      "price_change_pct": 10.916591206358788,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994151+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Elite Casa Del Mar Beach_2026-12-08_04-24_+10.9"
+    },
+    {
+      "hotel_name": "Titanic Palace Resort",
+      "duration_bucket": "",
+      "old_price": 5277.0,
+      "new_price": 7460.0,
+      "price_change": 2183.0,
+      "price_change_pct": 41.36820162971385,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994158+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Palace Resort_2026-12-08_04-24_+41.4"
+    },
+    {
+      "hotel_name": "Sunrise Aqua Joy",
+      "duration_bucket": "",
+      "old_price": 5122.0,
+      "new_price": 7197.0,
+      "price_change": 2075.0,
+      "price_change_pct": 40.51151893791488,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994165+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Aqua Joy_2026-12-08_04-24_+40.5"
+    },
+    {
+      "hotel_name": "Amphoras Beach",
+      "duration_bucket": "",
+      "old_price": 8264.0,
+      "new_price": 9662.0,
+      "price_change": 1398.0,
+      "price_change_pct": 16.91674733785092,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994172+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amphoras Beach_2026-12-08_04-24_+16.9"
+    },
+    {
+      "hotel_name": "Meraki Resort Hurghada",
+      "duration_bucket": "",
+      "old_price": 8362.0,
+      "new_price": 9870.0,
+      "price_change": 1508.0,
+      "price_change_pct": 18.033963166706528,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994180+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Meraki Resort Hurghada_2026-12-08_04-24_+18.0"
+    },
+    {
+      "hotel_name": "Nuweiba Club Resort (ex. Helnan Nuweiba Bay Resort)",
+      "duration_bucket": "",
+      "old_price": 5812.0,
+      "new_price": 6634.0,
+      "price_change": 822.0,
+      "price_change_pct": 14.143152099105299,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994187+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nuweiba Club Resort (ex. Helnan Nuweiba Bay Resort)_2026-12-08_04-24_+14.1"
+    },
+    {
+      "hotel_name": "Tropitel Dahab Oasis",
+      "duration_bucket": "",
+      "old_price": 4699.0,
+      "new_price": 6026.0,
+      "price_change": 1327.0,
+      "price_change_pct": 28.240051074696744,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994194+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Tropitel Dahab Oasis_2026-12-08_04-24_+28.2"
+    },
+    {
+      "hotel_name": "Bellagio Beach Resort & Spa (ex. Panorama Bungalows Hurghada)",
+      "duration_bucket": "",
+      "old_price": 6519.0,
+      "new_price": 7869.0,
+      "price_change": 1350.0,
+      "price_change_pct": 20.708697653014266,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994201+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Bellagio Beach Resort & Spa (ex. Panorama Bungalows Hurghada)_2026-12-08_04-24_+20.7"
+    },
+    {
+      "hotel_name": "Sindbad Club",
+      "duration_bucket": "",
+      "old_price": 6674.0,
+      "new_price": 7440.0,
+      "price_change": 766.0,
+      "price_change_pct": 11.477374887623613,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994209+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sindbad Club_2026-12-08_04-24_+11.5"
+    },
+    {
+      "hotel_name": "Titanic Resort & Aquapark (ex. Dessole)",
+      "duration_bucket": "",
+      "old_price": 5684.0,
+      "new_price": 7460.0,
+      "price_change": 1776.0,
+      "price_change_pct": 31.245601688951442,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994216+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Resort & Aquapark (ex. Dessole)_2026-12-08_04-24_+31.2"
+    },
+    {
+      "hotel_name": "IL Mercato Splash Aqua Park",
+      "duration_bucket": "",
+      "old_price": 5296.0,
+      "new_price": 5839.0,
+      "price_change": 543.0,
+      "price_change_pct": 10.253021148036254,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994223+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "IL Mercato Splash Aqua Park_2026-12-08_04-24_+10.3"
+    },
+    {
+      "hotel_name": "Sphinx Resort",
+      "duration_bucket": "",
+      "old_price": 3730.0,
+      "new_price": 4629.0,
+      "price_change": 899.0,
+      "price_change_pct": 24.10187667560322,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994230+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sphinx Resort_2026-12-08_04-24_+24.1"
+    },
+    {
+      "hotel_name": "Creek Hotel and Residences",
+      "duration_bucket": "",
+      "old_price": 6359.0,
+      "new_price": 7437.0,
+      "price_change": 1078.0,
+      "price_change_pct": 16.952350998584684,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994238+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Creek Hotel and Residences_2026-12-08_04-24_+17.0"
+    },
+    {
+      "hotel_name": "Gewan Momento Resort & Aqua Park",
+      "duration_bucket": "",
+      "old_price": 5325.0,
+      "new_price": 6823.0,
+      "price_change": 1498.0,
+      "price_change_pct": 28.131455399061032,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994245+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gewan Momento Resort & Aqua Park_2026-12-08_04-24_+28.1"
+    },
+    {
+      "hotel_name": "Jaz Makadi Saraya (ex Iberotel)",
+      "duration_bucket": "",
+      "old_price": 6949.0,
+      "new_price": 9077.0,
+      "price_change": 2128.0,
+      "price_change_pct": 30.6231112390272,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994252+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Makadi Saraya (ex Iberotel)_2026-12-08_04-24_+30.6"
+    },
+    {
+      "hotel_name": "The Three Corners Rihana Resort",
+      "duration_bucket": "",
+      "old_price": 6252.0,
+      "new_price": 7821.0,
+      "price_change": 1569.0,
+      "price_change_pct": 25.09596928982726,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994259+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Three Corners Rihana Resort_2026-12-08_04-24_+25.1"
+    },
+    {
+      "hotel_name": "Charmillion Club Resort",
+      "duration_bucket": "",
+      "old_price": 7030.0,
+      "new_price": 8483.0,
+      "price_change": 1453.0,
+      "price_change_pct": 20.66856330014225,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994266+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Club Resort_2026-12-08_04-24_+20.7"
+    },
+    {
+      "hotel_name": "Flow Aqua Legends Resort",
+      "duration_bucket": "",
+      "old_price": 8514.0,
+      "new_price": 10041.0,
+      "price_change": 1527.0,
+      "price_change_pct": 17.935165609584214,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994273+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Flow Aqua Legends Resort_2026-12-08_04-24_+17.9"
+    },
+    {
+      "hotel_name": "Sharm Grand Plaza Resort",
+      "duration_bucket": "",
+      "old_price": 5819.0,
+      "new_price": 7369.0,
+      "price_change": 1550.0,
+      "price_change_pct": 26.636879188864064,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994279+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sharm Grand Plaza Resort_2026-12-08_04-24_+26.6"
+    },
+    {
+      "hotel_name": "Concorde El Salam Front Area",
+      "duration_bucket": "",
+      "old_price": 7301.0,
+      "new_price": 9049.0,
+      "price_change": 1748.0,
+      "price_change_pct": 23.94192576359403,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994287+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde El Salam Front Area_2026-12-08_04-24_+23.9"
+    },
+    {
+      "hotel_name": "Jaz Mirabel Beach Resort",
+      "duration_bucket": "",
+      "old_price": 8159.0,
+      "new_price": 9559.0,
+      "price_change": 1400.0,
+      "price_change_pct": 17.15896555950484,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994294+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Mirabel Beach Resort_2026-12-08_04-24_+17.2"
+    },
+    {
+      "hotel_name": "Jaz Grand Marsa (ex Resta Grand Resort)",
+      "duration_bucket": "",
+      "old_price": 7730.0,
+      "new_price": 8386.0,
+      "price_change": 656.0,
+      "price_change_pct": 8.48641655886158,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994301+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Grand Marsa (ex Resta Grand Resort)_2026-12-08_04-24_+8.5"
+    },
+    {
+      "hotel_name": "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)",
+      "duration_bucket": "",
+      "old_price": 9347.0,
+      "new_price": 8269.0,
+      "price_change": -1078.0,
+      "price_change_pct": -11.533112228522521,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-08T04:25:35.994308+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)_2026-12-08_04-24_-11.5"
+    },
+    {
+      "hotel_name": "V Hotel Sharm",
+      "duration_bucket": "",
+      "old_price": 9405.0,
+      "new_price": 10947.0,
+      "price_change": 1542.0,
+      "price_change_pct": 16.395534290271133,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994315+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Hotel Sharm_2026-12-08_04-24_+16.4"
+    },
+    {
+      "hotel_name": "JAZ Neo Reef Marsa",
+      "duration_bucket": "",
+      "old_price": 4655.0,
+      "new_price": 5379.0,
+      "price_change": 724.0,
+      "price_change_pct": 15.553168635875403,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994322+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "JAZ Neo Reef Marsa_2026-12-08_04-24_+15.6"
+    },
+    {
+      "hotel_name": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)",
+      "duration_bucket": "",
+      "old_price": 8337.0,
+      "new_price": 9509.0,
+      "price_change": 1172.0,
+      "price_change_pct": 14.057814561592899,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994329+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)_2026-12-08_04-24_+14.1"
+    },
+    {
+      "hotel_name": "Amphoras Aqua",
+      "duration_bucket": "",
+      "old_price": 5716.0,
+      "new_price": 6563.0,
+      "price_change": 847.0,
+      "price_change_pct": 14.818054583624912,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994337+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amphoras Aqua_2026-12-08_04-24_+14.8"
+    },
+    {
+      "hotel_name": "Barcelo Tiran Sharm",
+      "duration_bucket": "",
+      "old_price": 7019.0,
+      "new_price": 8929.0,
+      "price_change": 1910.0,
+      "price_change_pct": 27.21185354039037,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994344+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Barcelo Tiran Sharm_2026-12-08_04-24_+27.2"
+    },
+    {
+      "hotel_name": "Ecotel Dahab Bay View Resort",
+      "duration_bucket": "",
+      "old_price": 4634.0,
+      "new_price": 5798.0,
+      "price_change": 1164.0,
+      "price_change_pct": 25.118687958567115,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994352+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ecotel Dahab Bay View Resort_2026-12-08_04-24_+25.1"
+    },
+    {
+      "hotel_name": "Minamark Beach Resort (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 4743.0,
+      "new_price": 5309.0,
+      "price_change": 566.0,
+      "price_change_pct": 11.93337550073793,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994359+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Minamark Beach Resort (Hurghada)_2026-12-08_04-24_+11.9"
+    },
+    {
+      "hotel_name": "Rewaya Inn Resort (ex. Hawaii Paradise Aqua Park Resort)",
+      "duration_bucket": "",
+      "old_price": 3919.0,
+      "new_price": 5599.0,
+      "price_change": 1680.0,
+      "price_change_pct": 42.86807859147741,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994366+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Inn Resort (ex. Hawaii Paradise Aqua Park Resort)_2026-12-08_04-24_+42.9"
+    },
+    {
+      "hotel_name": "Shams Lodge Resort",
+      "duration_bucket": "",
+      "old_price": 6170.0,
+      "new_price": 7594.0,
+      "price_change": 1424.0,
+      "price_change_pct": 23.079416531604537,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994373+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Shams Lodge Resort_2026-12-08_04-24_+23.1"
+    },
+    {
+      "hotel_name": "Flamenco Beach & Resort",
+      "duration_bucket": "",
+      "old_price": 6620.0,
+      "new_price": 7849.0,
+      "price_change": 1229.0,
+      "price_change_pct": 18.564954682779454,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994380+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Flamenco Beach & Resort_2026-12-08_04-24_+18.6"
+    },
+    {
+      "hotel_name": "Park Regency Resort (ex. Hyatt)",
+      "duration_bucket": "",
+      "old_price": 9437.0,
+      "new_price": 10852.0,
+      "price_change": 1415.0,
+      "price_change_pct": 14.994171876655718,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994388+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Park Regency Resort (ex. Hyatt)_2026-12-08_04-24_+15.0"
+    },
+    {
+      "hotel_name": "Viva Blue Resort & Diving Sports",
+      "duration_bucket": "",
+      "old_price": 4266.0,
+      "new_price": 4699.0,
+      "price_change": 433.0,
+      "price_change_pct": 10.15002344116268,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994395+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Viva Blue Resort & Diving Sports_2026-12-08_04-24_+10.2"
+    },
+    {
+      "hotel_name": "Arena Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 5092.0,
+      "new_price": 5594.0,
+      "price_change": 502.0,
+      "price_change_pct": 9.8586017282011,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994402+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Arena Beach Resort & Spa_2026-12-08_04-24_+9.9"
+    },
+    {
+      "hotel_name": "Red Sea Siva Grand Beach",
+      "duration_bucket": "",
+      "old_price": 7236.0,
+      "new_price": 8270.0,
+      "price_change": 1034.0,
+      "price_change_pct": 14.289662797125482,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994410+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Red Sea Siva Grand Beach_2026-12-08_04-24_+14.3"
+    },
+    {
+      "hotel_name": "Coral Sun Beach",
+      "duration_bucket": "",
+      "old_price": 7866.0,
+      "new_price": 9991.0,
+      "price_change": 2125.0,
+      "price_change_pct": 27.015001271294175,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994417+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sun Beach_2026-12-08_04-24_+27.0"
+    },
+    {
+      "hotel_name": "Charmillion Sea Life Resort",
+      "duration_bucket": "",
+      "old_price": 5444.0,
+      "new_price": 6905.0,
+      "price_change": 1461.0,
+      "price_change_pct": 26.836884643644375,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994424+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Sea Life Resort_2026-12-08_04-24_+26.8"
+    },
+    {
+      "hotel_name": "Sentido Naga Bay",
+      "duration_bucket": "",
+      "old_price": 7679.0,
+      "new_price": 10811.0,
+      "price_change": 3132.0,
+      "price_change_pct": 40.786560750097664,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994431+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sentido Naga Bay_2026-12-08_04-24_+40.8"
+    },
+    {
+      "hotel_name": "Jaz Elite Negma",
+      "duration_bucket": "",
+      "old_price": 10816.0,
+      "new_price": 12235.0,
+      "price_change": 1419.0,
+      "price_change_pct": 13.119452662721892,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994438+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Elite Negma_2026-12-08_04-24_+13.1"
+    },
+    {
+      "hotel_name": "Naama Bay Hotel & Resort",
+      "duration_bucket": "",
+      "old_price": 8871.0,
+      "new_price": 10672.0,
+      "price_change": 1801.0,
+      "price_change_pct": 20.302107992334573,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994445+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Naama Bay Hotel & Resort_2026-12-08_04-24_+20.3"
+    },
+    {
+      "hotel_name": "Calimera Blend Paradise Resort",
+      "duration_bucket": "",
+      "old_price": 6646.0,
+      "new_price": 7710.0,
+      "price_change": 1064.0,
+      "price_change_pct": 16.009629852542883,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994452+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Calimera Blend Paradise Resort_2026-12-08_04-24_+16.0"
+    },
+    {
+      "hotel_name": "Cleopatra Luxury Resort Sharm Adults Only",
+      "duration_bucket": "",
+      "old_price": 8349.0,
+      "new_price": 9799.0,
+      "price_change": 1450.0,
+      "price_change_pct": 17.36734938315966,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994459+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cleopatra Luxury Resort Sharm Adults Only_2026-12-08_04-24_+17.4"
+    },
+    {
+      "hotel_name": "Seagull Beach Resort (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 5725.0,
+      "new_price": 6504.0,
+      "price_change": 779.0,
+      "price_change_pct": 13.606986899563319,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994466+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seagull Beach Resort (Hurghada)_2026-12-08_04-24_+13.6"
+    },
+    {
+      "hotel_name": "Sunny Days El Palacio Resort & SPA",
+      "duration_bucket": "",
+      "old_price": 4719.0,
+      "new_price": 5412.0,
+      "price_change": 693.0,
+      "price_change_pct": 14.685314685314685,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994473+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunny Days El Palacio Resort & SPA_2026-12-08_04-24_+14.7"
+    },
+    {
+      "hotel_name": "Dreams Beach Sharm Resort (Sharm El Sheikh)",
+      "duration_bucket": "",
+      "old_price": 6487.0,
+      "new_price": 7976.0,
+      "price_change": 1489.0,
+      "price_change_pct": 22.953599506705718,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994480+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dreams Beach Sharm Resort (Sharm El Sheikh)_2026-12-08_04-24_+23.0"
+    },
+    {
+      "hotel_name": "Xperience Kiroseiz Premier",
+      "duration_bucket": "",
+      "old_price": 6691.0,
+      "new_price": 7641.0,
+      "price_change": 950.0,
+      "price_change_pct": 14.198176655208488,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994487+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperience Kiroseiz Premier_2026-12-08_04-24_+14.2"
+    },
+    {
+      "hotel_name": "Jaz Makadina",
+      "duration_bucket": "",
+      "old_price": 10770.0,
+      "new_price": 13060.0,
+      "price_change": 2290.0,
+      "price_change_pct": 21.262766945218196,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-08T04:25:35.994494+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Makadina_2026-12-08_04-24_+21.3"
+    },
+    {
+      "hotel_name": "Aldiana Club Naga Bay",
+      "duration_bucket": "",
+      "old_price": 11459.0,
+      "new_price": 11459.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994532+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aldiana Club Naga Bay_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Aurora Cyrene Resort",
+      "duration_bucket": "",
+      "old_price": 10322.0,
+      "new_price": 10322.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994541+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aurora Cyrene Resort_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Caribbean World Soma Bay",
+      "duration_bucket": "",
+      "old_price": 5619.0,
+      "new_price": 5619.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994549+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Caribbean World Soma Bay_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Club Paradisio El Gouna Red Sea (ex. Labranda Club Paradisio El Gouna)",
+      "duration_bucket": "",
+      "old_price": 11167.0,
+      "new_price": 11167.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994556+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Club Paradisio El Gouna Red Sea (ex. Labranda Club Paradisio El Gouna)_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Coral Sea Aqua Club",
+      "duration_bucket": "",
+      "old_price": 10942.0,
+      "new_price": 10942.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994562+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sea Aqua Club_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Coral Sea Holiday Resort",
+      "duration_bucket": "",
+      "old_price": 8077.0,
+      "new_price": 8077.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994569+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sea Holiday Resort_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Edge By Rotana Sea Beach",
+      "duration_bucket": "",
+      "old_price": 5340.0,
+      "new_price": 5340.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994575+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Edge By Rotana Sea Beach_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Grand Oasis Resort",
+      "duration_bucket": "",
+      "old_price": 10757.0,
+      "new_price": 10757.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994581+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Oasis Resort_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Lemon & Soul Makadi Garden (ex Labranda Garden Makadi)",
+      "duration_bucket": "",
+      "old_price": 4958.0,
+      "new_price": 4958.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994588+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lemon & Soul Makadi Garden (ex Labranda Garden Makadi)_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)",
+      "duration_bucket": "",
+      "old_price": 6561.0,
+      "new_price": 6561.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994594+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Seti Sharm Palm Beach Resort",
+      "duration_bucket": "",
+      "old_price": 9009.0,
+      "new_price": 9009.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994601+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seti Sharm Palm Beach Resort_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sharm Holiday",
+      "duration_bucket": "",
+      "old_price": 4765.0,
+      "new_price": 4765.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994607+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sharm Holiday_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Siva Golden Bay Makadi",
+      "duration_bucket": "",
+      "old_price": 5029.0,
+      "new_price": 5029.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994614+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Siva Golden Bay Makadi_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Star Resort & Aqua Park Sharm El Sheikh",
+      "duration_bucket": "",
+      "old_price": 4505.0,
+      "new_price": 4505.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994621+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Star Resort & Aqua Park Sharm El Sheikh_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Steigenberger Coraya Beach",
+      "duration_bucket": "",
+      "old_price": 17251.0,
+      "new_price": 18831.0,
+      "price_change": 1580.0,
+      "price_change_pct": 9.15888933974842,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994629+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Coraya Beach_2026-12-08_04-24_zone_out_+9.2"
+    },
+    {
+      "hotel_name": "Sun Resort & Aqua Park Sharm El Sheikh",
+      "duration_bucket": "",
+      "old_price": 3989.0,
+      "new_price": 3989.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994635+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sun Resort & Aqua Park Sharm El Sheikh_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Three Corners Equinox Beach Resort",
+      "duration_bucket": "",
+      "old_price": 5632.0,
+      "new_price": 5632.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994642+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Three Corners Equinox Beach Resort_2026-12-08_04-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Xperience Sea Breeze Resort",
+      "duration_bucket": "",
+      "old_price": 9004.0,
+      "new_price": 9004.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-08 04:24:02.406730+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-08T04:25:35.994648+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xperience Sea Breeze Resort_2026-12-08_04-24_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-08T04:24:02.406730+00:00",
+    "premium_state": {
+      "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
+        "history_max": 5574.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Citadel Sahl Hasheesh (ex. Citadel Azur Resort)": {
+        "history_max": 8729.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Blu Spa Resort Hurghada": {
+        "history_max": 8673.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Aqua Vista Resort": {
+        "history_max": 6091.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Aqua Park Resort (Sharm El Sheikh)": {
+        "history_max": 10780.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Aqua Park (Hurghada)": {
+        "history_max": 8437.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Aqua Blu Resort": {
+        "history_max": 8565.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Alf Leila Wa Leila Resort Neverland": {
+        "history_max": 7061.0,
+        "premium_peak": null
+      },
+      "Pharaoh Azur Resort (ex Sonesta Pharaoh Beach Resort)": {
+        "history_max": 5730.0,
+        "premium_peak": null
+      },
+      "Parrotel Lagoon Resort": {
+        "history_max": 5980.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Dana Beach Resort": {
+        "history_max": 7631.0,
+        "premium_peak": null
+      },
+      "Parrotel Beach Resort (ex. Radisson Blu)": {
+        "history_max": 7170.0,
+        "premium_peak": null
+      },
+      "Park Regency Resort (ex. Hyatt)": {
+        "history_max": 10852.0,
+        "premium_peak": null
+      },
+      "Panorama Naama Heights": {
+        "history_max": 6840.0,
+        "premium_peak": null
+      },
+      "Panorama Bungalows El Gouna": {
+        "history_max": 9710.0,
+        "premium_peak": null
+      },
+      "Palma Di Sharm Hollywood Resort": {
+        "history_max": 5456.0,
+        "premium_peak": null
+      },
+      "Palm Royale Soma Bay": {
+        "history_max": 13298.0,
+        "premium_peak": null
+      },
+      "Palm Beach Resort (Hurghada)": {
+        "history_max": 5638.0,
+        "premium_peak": null
+      },
+      "Palace Beach by White Valley Hotels & Resorts": {
+        "history_max": 4430.0,
+        "premium_peak": null
+      },
+      "Onatti Beach Resort": {
+        "history_max": 3705.0,
+        "premium_peak": null
+      },
+      "Old Vic Sharm Resort": {
+        "history_max": 5483.0,
+        "premium_peak": null
+      },
+      "Parrotel Aqua Park Resort (ex. Park Inn)": {
+        "history_max": 5485.0,
+        "premium_peak": null
+      },
+      "Old Palace Resort": {
+        "history_max": 8007.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Golf Beach Resort": {
+        "history_max": 8729.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Laguna Club Resort": {
+        "history_max": 7566.0,
+        "premium_peak": null
+      },
+      "Red Sea The Grand (Hurghada)": {
+        "history_max": 6010.0,
+        "premium_peak": null
+      },
+      "Red Sea Siva Grand Beach": {
+        "history_max": 8270.0,
+        "premium_peak": null
+      },
+      "Red Sea Makadi Palace": {
+        "history_max": 6958.0,
+        "premium_peak": null
+      },
+      "Red Sea Grand Waterworld Makadi (ex. Sunwing Waterworld Makadi)": {
+        "history_max": 8048.0,
+        "premium_peak": null
+      },
+      "Red Sea Grand Resort (Hurghada)": {
+        "history_max": 6774.0,
+        "premium_peak": null
+      },
+      "Red Sea Grand Makadi (Makadi Bay)": {
+        "history_max": 8559.0,
+        "premium_peak": null
+      },
+      "Protels Crystal Beach Resort": {
+        "history_max": 3300.0,
+        "premium_peak": null
+      },
+      "Protels Beach Club & SPA": {
+        "history_max": 4739.0,
+        "premium_peak": null
+      },
+      "Premier Le Reve & Spa": {
+        "history_max": 10306.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Jungle Aqua Park Resort Neverland": {
+        "history_max": 7548.0,
+        "premium_peak": null
+      },
+      "Pickalbatros White Beach Resort": {
+        "history_max": 8244.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Villaggio Resort Portofino": {
+        "history_max": 5889.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Sands Port Ghalib (ex. Red Sea Siva Sands)": {
+        "history_max": 6945.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Royal Moderna": {
+        "history_max": 9369.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Royal Grand Resort Sharm": {
+        "history_max": 10168.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Palace Resort": {
+        "history_max": 7107.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
+        "history_max": 8629.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Oasis Port Ghalib (ex. Red Sea Port Ghalib Resort)": {
+        "history_max": 6659.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Luxury Suites": {
+        "history_max": 8759.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Laguna Vista Beach": {
+        "history_max": 9599.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Vita Resort Portofino": {
+        "history_max": 5718.0,
+        "premium_peak": null
+      },
+      "Nuweiba Club Resort (ex. Helnan Nuweiba Bay Resort)": {
+        "history_max": 6634.0,
+        "premium_peak": null
+      },
+      "Nubian Village": {
+        "history_max": 10092.0,
+        "premium_peak": null
+      },
+      "Nubian Island": {
+        "history_max": 10092.0,
+        "premium_peak": null
+      },
+      "Jaz Solaya Resort (ex Sol Y Mar Solaya)": {
+        "history_max": 10433.0,
+        "premium_peak": null
+      },
+      "Jaz Palmariva Beach": {
+        "history_max": 7323.0,
+        "premium_peak": null
+      },
+      "Jaz Neo Sharks Bay": {
+        "history_max": 9320.0,
+        "premium_peak": null
+      },
+      "Jaz Neo Saraya Palms": {
+        "history_max": 8417.0,
+        "premium_peak": null
+      },
+      "Jaz Neo Naama Bay": {
+        "history_max": 7469.0,
+        "premium_peak": null
+      },
+      "Jaz Neo Dar El Madina": {
+        "history_max": 8529.0,
+        "premium_peak": null
+      },
+      "Jaz Mirabel Beach Resort": {
+        "history_max": 9559.0,
+        "premium_peak": null
+      },
+      "Jaz Makadina": {
+        "history_max": 13060.0,
+        "premium_peak": null
+      },
+      "Jaz Makadi Star & Spa": {
+        "history_max": 12708.0,
+        "premium_peak": null
+      },
+      "Jaz Soma Beach": {
+        "history_max": 7046.0,
+        "premium_peak": null
+      },
+      "Jaz Makadi Saraya (ex Iberotel)": {
+        "history_max": 9077.0,
+        "premium_peak": null
+      },
+      "Jaz Grand Marsa (ex Resta Grand Resort)": {
+        "history_max": 8386.0,
+        "premium_peak": null
+      },
+      "Jaz Elite Negma": {
+        "history_max": 12235.0,
+        "premium_peak": null
+      },
+      "Jaz Elite Casa Del Mar Beach": {
+        "history_max": 11024.0,
+        "premium_peak": null
+      },
+      "Jaz Dahabeya (ex Iberotel Dahabeya)": {
+        "history_max": 10189.0,
+        "premium_peak": null
+      },
+      "Jaz Casa Del Mar Resort": {
+        "history_max": 7056.0,
+        "premium_peak": null
+      },
+      "Jaz Aquaviva": {
+        "history_max": 9211.0,
+        "premium_peak": null
+      },
+      "Jaz Aquamarine Resort": {
+        "history_max": 8557.0,
+        "premium_peak": null
+      },
+      "JAZ Neo Reef Marsa": {
+        "history_max": 5379.0,
+        "premium_peak": null
+      },
+      "Ivy Cyrene Sharm": {
+        "history_max": 7406.0,
+        "premium_peak": null
+      },
+      "Jaz Makadi Oasis Resort": {
+        "history_max": 8338.0,
+        "premium_peak": null
+      },
+      "King Tut Resort": {
+        "history_max": 4913.0,
+        "premium_peak": null
+      },
+      "Le Pacha Resort (Hurghada)": {
+        "history_max": 4846.0,
+        "premium_peak": null
+      },
+      "Lemon & Soul Makadi Garden (ex Labranda Garden Makadi)": {
+        "history_max": 4958.0,
+        "premium_peak": null
+      },
+      "ananea Hurghada": {
+        "history_max": 7509.0,
+        "premium_peak": null
+      },
+      "New Eagles Aqua Park Resort": {
+        "history_max": 5674.0,
+        "premium_peak": null
+      },
+      "Naama Waves": {
+        "history_max": 10274.0,
+        "premium_peak": null
+      },
+      "Naama Bay Promenade Mountain Resort": {
+        "history_max": 8282.0,
+        "premium_peak": null
+      },
+      "Naama Bay Promenade Beach Resort": {
+        "history_max": 11393.0,
+        "premium_peak": null
+      },
+      "Naama Bay Hotel & Resort": {
+        "history_max": 10672.0,
+        "premium_peak": null
+      },
+      "Movenpick Waterpark Resort & Spa Soma Bay": {
+        "history_max": 7658.0,
+        "premium_peak": null
+      },
+      "Movenpick Resort Sharm el Sheikh": {
+        "history_max": 11279.0,
+        "premium_peak": null
+      },
+      "Movenpick Resort El Quseir": {
+        "history_max": 9109.0,
+        "premium_peak": null
+      },
+      "Movenpick Resort & Spa El Gouna": {
+        "history_max": 13429.0,
+        "premium_peak": null
+      },
+      "Moreno Horizon Spa & Resort": {
+        "history_max": 9575.0,
+        "premium_peak": null
+      },
+      "Monte Carlo Resort Spa": {
+        "history_max": 10585.0,
+        "premium_peak": null
+      },
+      "Minamark Beach Resort (Hurghada)": {
+        "history_max": 5309.0,
+        "premium_peak": null
+      },
+      "Mercure Hurghada": {
+        "history_max": 6154.0,
+        "premium_peak": null
+      },
+      "Meraki Resort Hurghada": {
+        "history_max": 9870.0,
+        "premium_peak": null
+      },
+      "Marriott Hurghada Beach Resort": {
+        "history_max": 9454.0,
+        "premium_peak": null
+      },
+      "Marlin Inn Azur Resort": {
+        "history_max": 6072.0,
+        "premium_peak": null
+      },
+      "Magic Beach": {
+        "history_max": 4811.0,
+        "premium_peak": null
+      },
+      "MG Alexander The Great (ex. Dessole Alexander the Great)": {
+        "history_max": 3126.0,
+        "premium_peak": null
+      },
+      "Long Beach Resort (ex Hilton Long Beach)": {
+        "history_max": 5826.0,
+        "premium_peak": null
+      },
+      "Life Resorts Coral Hills": {
+        "history_max": 3545.0,
+        "premium_peak": null
+      },
+      "Reef Oasis Beach Resort": {
+        "history_max": 9752.0,
+        "premium_peak": null
+      },
+      "Regency Plaza Aqua Park Spa": {
+        "history_max": 7003.0,
+        "premium_peak": null
+      },
+      "Regina Resort": {
+        "history_max": 4899.0,
+        "premium_peak": null
+      },
+      "Rehana Royal Beach Resort & Spa": {
+        "history_max": 6997.0,
+        "premium_peak": null
+      },
+      "The Three Corners Equinox Beach Resort": {
+        "history_max": 5632.0,
+        "premium_peak": null
+      },
+      "The Cascades Golf Resort Spa & Thalasso (ex Westin Soma Bay)": {
+        "history_max": 8987.0,
+        "premium_peak": null
+      },
+      "Tamra Beach Sharm": {
+        "history_max": 9619.0,
+        "premium_peak": null
+      },
+      "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)": {
+        "history_max": 3645.0,
+        "premium_peak": null
+      },
+      "Swissotel Resort El Quseir": {
+        "history_max": 6185.0,
+        "premium_peak": null
+      },
+      "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
+        "history_max": 9347.0,
+        "premium_peak": null
+      },
+      "Swiss Inn Resort Dahab": {
+        "history_max": 8353.0,
+        "premium_peak": null
+      },
+      "Sunrise Solara Aqua Park Resort": {
+        "history_max": 18894.0,
+        "premium_peak": 18894.0
+      },
+      "Sunrise Serano Club Resort": {
+        "history_max": 5631.0,
+        "premium_peak": null
+      },
+      "The Three Corners Ocean View": {
+        "history_max": 7660.0,
+        "premium_peak": null
+      },
+      "Sunrise Serano Aqua Park Resort (ex. Riviera Aqua Park)": {
+        "history_max": 5582.0,
+        "premium_peak": null
+      },
+      "Sunrise Royal Makadi Resort": {
+        "history_max": 11391.0,
+        "premium_peak": null
+      },
+      "Sunrise Remal Resort (ex. Tiran Island)": {
+        "history_max": 14995.0,
+        "premium_peak": null
+      },
+      "Sunrise Juman Beach Resort (ex. Coral Beach Resort)": {
+        "history_max": 6024.0,
+        "premium_peak": null
+      },
+      "Sunrise Holidays Resort": {
+        "history_max": 8999.0,
+        "premium_peak": null
+      },
+      "Sunrise Azalea Aqua Park Resort (ex. Aster)": {
+        "history_max": 5582.0,
+        "premium_peak": null
+      },
+      "Sunrise Aqua Joy": {
+        "history_max": 7197.0,
+        "premium_peak": null
+      },
+      "Sunrise Anjum Resort": {
+        "history_max": 7537.0,
+        "premium_peak": null
+      },
+      "Sunrise Alora Aqua Park Resort": {
+        "history_max": 5645.0,
+        "premium_peak": null
+      },
+      "Sunrise Alma Bay Resort (ex. Grand Seas by Sunrise)": {
+        "history_max": 6235.0,
+        "premium_peak": null
+      },
+      "Sunrise Select Garden Beach Resort & Spa": {
+        "history_max": 7819.0,
+        "premium_peak": null
+      },
+      "The Three Corners Rihana Resort": {
+        "history_max": 7821.0,
+        "premium_peak": null
+      },
+      "The V Luxury Resort": {
+        "history_max": 6987.0,
+        "premium_peak": null
+      },
+      "Three Corners Fayrouz Plaza Beach Resort": {
+        "history_max": 6942.0,
+        "premium_peak": null
+      },
+      "Xperience St. George Homestay": {
+        "history_max": 11174.0,
+        "premium_peak": null
+      },
+      "Xperience Sea Breeze Resort": {
+        "history_max": 9004.0,
+        "premium_peak": null
+      },
+      "Xperience Kiroseiz Premier": {
+        "history_max": 7641.0,
+        "premium_peak": null
+      },
+      "Xperience Kiroseiz Parkland": {
+        "history_max": 7918.0,
+        "premium_peak": null
+      },
+      "Xanadu Makadi Bay": {
+        "history_max": 10242.0,
+        "premium_peak": null
+      },
+      "Xanadu Club Makadi Bay": {
+        "history_max": 12167.0,
+        "premium_peak": null
+      },
+      "Viva Blue Resort & Diving Sports": {
+        "history_max": 4699.0,
+        "premium_peak": null
+      },
+      "V Hotel Sharm": {
+        "history_max": 10947.0,
+        "premium_peak": null
+      },
+      "V Grand Beach Resort Sahl Hasheesh": {
+        "history_max": 6127.0,
+        "premium_peak": null
+      },
+      "Utopia Blue Resort": {
+        "history_max": 5675.0,
+        "premium_peak": null
+      },
+      "Utopia Beach Club": {
+        "history_max": 4714.0,
+        "premium_peak": null
+      },
+      "True Beach Resort": {
+        "history_max": 5341.0,
+        "premium_peak": null
+      },
+      "Tropitel Sahl Hasheesh": {
+        "history_max": 7165.0,
+        "premium_peak": null
+      },
+      "Tropitel Dahab Oasis": {
+        "history_max": 6026.0,
+        "premium_peak": null
+      },
+      "Titanic Royal": {
+        "history_max": 7219.0,
+        "premium_peak": null
+      },
+      "Titanic Resort & Aquapark (ex. Dessole)": {
+        "history_max": 7460.0,
+        "premium_peak": null
+      },
+      "Titanic Pearl": {
+        "history_max": 5812.0,
+        "premium_peak": null
+      },
+      "Titanic Palace Resort": {
+        "history_max": 7460.0,
+        "premium_peak": null
+      },
+      "Time Coral Nuweiba Resort (ex. Hilton Nuweiba Coral Resort)": {
+        "history_max": 5667.0,
+        "premium_peak": null
+      },
+      "Three Corners Sunny Beach": {
+        "history_max": 7272.0,
+        "premium_peak": null
+      },
+      "Three Corners Sea Beach": {
+        "history_max": 8198.0,
+        "premium_peak": null
+      },
+      "Sunny Days Palma De Mirette Resort": {
+        "history_max": 5412.0,
+        "premium_peak": null
+      },
+      "Ivy Cyrene Island Resort": {
+        "history_max": 7636.0,
+        "premium_peak": null
+      },
+      "Sunny Days El Palacio Resort & SPA": {
+        "history_max": 5412.0,
+        "premium_peak": null
+      },
+      "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)": {
+        "history_max": 9509.0,
+        "premium_peak": null
+      },
+      "Sentido Mamlouk Palace Resort & Spa (ex Sunrise)": {
+        "history_max": 19678.0,
+        "premium_peak": 19678.0
+      },
+      "Sentido Akassia Beach (ex. LTI Akassia Beach)": {
+        "history_max": 7093.0,
+        "premium_peak": null
+      },
+      "Seagull Beach Resort (Hurghada)": {
+        "history_max": 6504.0,
+        "premium_peak": null
+      },
+      "Sea Star Beau Rivage": {
+        "history_max": 7643.0,
+        "premium_peak": null
+      },
+      "Sataya Resort (ex. Labranda Sataya Marsa Alam)": {
+        "history_max": 7768.0,
+        "premium_peak": null
+      },
+      "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)": {
+        "history_max": 6561.0,
+        "premium_peak": null
+      },
+      "Safir Dahab Resort": {
+        "history_max": 10056.0,
+        "premium_peak": null
+      },
+      "Royal Star Beach Resort (ex Three Corners)": {
+        "history_max": 6317.0,
+        "premium_peak": null
+      },
+      "Royal Regency Club": {
+        "history_max": 8244.0,
+        "premium_peak": null
+      },
+      "Sentido Naga Bay": {
+        "history_max": 10811.0,
+        "premium_peak": null
+      },
+      "Royal Lagoons Aqua (ex. Premium Blue)": {
+        "history_max": 6628.0,
+        "premium_peak": null
+      },
+      "Rosetta & Spa": {
+        "history_max": 7691.0,
+        "premium_peak": null
+      },
+      "Romance Regency Club": {
+        "history_max": 7643.0,
+        "premium_peak": null
+      },
+      "Rohanou Beach Resort El Quseir": {
+        "history_max": 5612.0,
+        "premium_peak": null
+      },
+      "Rewaya Majestic Resort": {
+        "history_max": 5612.0,
+        "premium_peak": null
+      },
+      "Rewaya Luxury Resort": {
+        "history_max": 5830.0,
+        "premium_peak": null
+      },
+      "Rewaya Inn Resort (ex. Hawaii Paradise Aqua Park Resort)": {
+        "history_max": 5599.0,
+        "premium_peak": null
+      },
+      "Retac Qunay Dahab Resort & Spa": {
+        "history_max": 5570.0,
+        "premium_peak": null
+      },
+      "Renaissance Golden View Beach Resort by Marriott": {
+        "history_max": 10649.0,
+        "premium_peak": null
+      },
+      "Rehana Sharm Resort & Spa": {
+        "history_max": 5929.0,
+        "premium_peak": null
+      },
+      "Royal Brayka Beach Resort (ex Zee Brayka)": {
+        "history_max": 7779.0,
+        "premium_peak": null
+      },
+      "Serenity Alma Heights (ex. Serenity Fun City)": {
+        "history_max": 6181.0,
+        "premium_peak": null
+      },
+      "Serenity Alpha Beach (ex. Serenity Makadi Beach)": {
+        "history_max": 7387.0,
+        "premium_peak": null
+      },
+      "Serenity Sky Arc": {
+        "history_max": 8522.0,
+        "premium_peak": null
+      },
+      "Stella Beach Resort & Spa": {
+        "history_max": 8046.0,
+        "premium_peak": null
+      },
+      "Steigenberger Coraya Beach": {
+        "history_max": 18831.0,
+        "premium_peak": 18831.0
+      },
+      "Steigenberger Aqua Magic": {
+        "history_max": 9853.0,
+        "premium_peak": null
+      },
+      "Steigenberger Alcazar": {
+        "history_max": 17972.0,
+        "premium_peak": null
+      },
+      "Steigenberger Al Dau Beach": {
+        "history_max": 12563.0,
+        "premium_peak": null
+      },
+      "Star Resort & Aqua Park Sharm El Sheikh": {
+        "history_max": 4505.0,
+        "premium_peak": null
+      },
+      "Sphinx Resort": {
+        "history_max": 4629.0,
+        "premium_peak": null
+      },
+      "Siva Golden Bay Makadi": {
+        "history_max": 5029.0,
+        "premium_peak": null
+      },
+      "Sirena Beach Resort & Spa": {
+        "history_max": 5889.0,
+        "premium_peak": null
+      },
+      "Sindbad Club": {
+        "history_max": 7440.0,
+        "premium_peak": null
+      },
+      "Sierra": {
+        "history_max": 15264.0,
+        "premium_peak": null
+      },
+      "Shoni Bay Resort": {
+        "history_max": 3256.0,
+        "premium_peak": null
+      },
+      "Sheraton Sharm Resort Villas & Spa": {
+        "history_max": 9747.0,
+        "premium_peak": null
+      },
+      "Sharm Holiday": {
+        "history_max": 4765.0,
+        "premium_peak": null
+      },
+      "Sharm Grand Plaza Resort": {
+        "history_max": 7369.0,
+        "premium_peak": null
+      },
+      "Sharm Bride Resort Aqua & Spa (ex. Aqua Resort & Spa)": {
+        "history_max": 4393.0,
+        "premium_peak": null
+      },
+      "Shams Safaga": {
+        "history_max": 7081.0,
+        "premium_peak": null
+      },
+      "Shams Lodge Resort": {
+        "history_max": 7594.0,
+        "premium_peak": null
+      },
+      "Shams Alam Beach Resort": {
+        "history_max": 4628.0,
+        "premium_peak": null
+      },
+      "Seven Seas Jolie Bay": {
+        "history_max": 7655.0,
+        "premium_peak": null
+      },
+      "Seti Sharm Palm Beach Resort": {
+        "history_max": 9009.0,
+        "premium_peak": null
+      },
+      "Sun Resort & Aqua Park Sharm El Sheikh": {
+        "history_max": 3989.0,
+        "premium_peak": null
+      },
+      "Invidia Coral Beach Tiran": {
+        "history_max": 7595.0,
+        "premium_peak": null
+      },
+      "Novotel Marsa Alam": {
+        "history_max": 5181.0,
+        "premium_peak": null
+      },
+      "Imperial Shams Abu Soma Resort": {
+        "history_max": 7722.0,
+        "premium_peak": null
+      },
+      "Diamond Beach by Pearl Resort": {
+        "history_max": 7558.0,
+        "premium_peak": null
+      },
+      "Amwaj Oyoun Resort & Casino": {
+        "history_max": 6169.0,
+        "premium_peak": null
+      },
+      "Fantazia Resort": {
+        "history_max": 5379.0,
+        "premium_peak": null
+      },
+      "Bliss Nada Beach Resort (ex. Hotelux Jolie Beach Resort Marsa Alam)": {
+        "history_max": 3940.0,
+        "premium_peak": null
+      },
+      "Fantazia Royal Resort": {
+        "history_max": 5999.0,
+        "premium_peak": null
+      },
+      "Amwaj Beach Club Resort (ex. Pickalbatros Beach Club)": {
+        "history_max": 4497.0,
+        "premium_peak": null
+      },
+      "Desert Rose Resort": {
+        "history_max": 8633.0,
+        "premium_peak": null
+      },
+      "Flamenco Beach & Resort": {
+        "history_max": 7849.0,
+        "premium_peak": null
+      },
+      "Amphoras Blu": {
+        "history_max": 8596.0,
+        "premium_peak": null
+      },
+      "Brayka Bay Resort": {
+        "history_max": 7919.0,
+        "premium_peak": null
+      },
+      "Flow Aqua Legends Resort": {
+        "history_max": 10041.0,
+        "premium_peak": null
+      },
+      "Elysees Hurghada (ex. Elysees Dream Beach)": {
+        "history_max": 5369.0,
+        "premium_peak": null
+      },
+      "Creek Hotel and Residences": {
+        "history_max": 7437.0,
+        "premium_peak": null
+      },
+      "Flow Spectrum": {
+        "history_max": 6302.0,
+        "premium_peak": null
+      },
+      "Coral Sun Beach": {
+        "history_max": 9991.0,
+        "premium_peak": null
+      },
+      "Fort Arabesque Resort Spa & Villas": {
+        "history_max": 9136.0,
+        "premium_peak": null
+      },
+      "Beach Albatros Marsa Alam": {
+        "history_max": 9058.0,
+        "premium_peak": null
+      },
+      "Calimera Blend Paradise Resort": {
+        "history_max": 7710.0,
+        "premium_peak": null
+      },
+      "Coral Sea Holiday Resort": {
+        "history_max": 8077.0,
+        "premium_peak": null
+      },
+      "Gafy Resort": {
+        "history_max": 7903.0,
+        "premium_peak": null
+      },
+      "Amarina Sapphire Resort": {
+        "history_max": 8839.0,
+        "premium_peak": null
+      },
+      "Coral Sea Aqua Club": {
+        "history_max": 10942.0,
+        "premium_peak": null
+      },
+      "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
+        "history_max": 6351.0,
+        "premium_peak": null
+      },
+      "Amarina Queen Resort": {
+        "history_max": 4792.0,
+        "premium_peak": null
+      },
+      "Amphoras Beach": {
+        "history_max": 9662.0,
+        "premium_peak": null
+      },
+      "Ancient Sands Golf Resort": {
+        "history_max": 12011.0,
+        "premium_peak": null
+      },
+      "Blend Elphistone Resort": {
+        "history_max": 6974.0,
+        "premium_peak": null
+      },
+      "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)": {
+        "history_max": 5521.0,
+        "premium_peak": null
+      },
+      "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)": {
+        "history_max": 5438.0,
+        "premium_peak": null
+      },
+      "Beach Albatros Resort": {
+        "history_max": 6835.0,
+        "premium_peak": null
+      },
+      "Double Tree by Hilton Mangroovy El Gouna Resort": {
+        "history_max": 10885.0,
+        "premium_peak": null
+      },
+      "Dreams Beach (Marsa Alam)": {
+        "history_max": 4618.0,
+        "premium_peak": null
+      },
+      "Beach Safari Nubian Resort": {
+        "history_max": 3547.0,
+        "premium_peak": null
+      },
+      "Dreams Beach Sharm Resort (Sharm El Sheikh)": {
+        "history_max": 7976.0,
+        "premium_peak": null
+      },
+      "Domina Coral Bay Resort": {
+        "history_max": 8626.0,
+        "premium_peak": null
+      },
+      "Baron Palace Resort (Sahl Hasheesh)": {
+        "history_max": 12466.0,
+        "premium_peak": null
+      },
+      "Dreams Vacation Sharm Resort": {
+        "history_max": 8969.0,
+        "premium_peak": null
+      },
+      "Barcelo Tiran Sharm": {
+        "history_max": 8929.0,
+        "premium_peak": null
+      },
+      "Eagles Down Town Zahabia Resort": {
+        "history_max": 6693.0,
+        "premium_peak": null
+      },
+      "Bellagio Beach Resort & Spa (ex. Panorama Bungalows Hurghada)": {
+        "history_max": 7869.0,
+        "premium_peak": null
+      },
+      "Eagles Paradise Abu Soma Resort": {
+        "history_max": 6787.0,
+        "premium_peak": null
+      },
+      "Aurora Oriental Resort": {
+        "history_max": 8644.0,
+        "premium_peak": null
+      },
+      "Aurora Cyrene Resort": {
+        "history_max": 10322.0,
+        "premium_peak": null
+      },
+      "Ecotel Dahab Bay View Resort": {
+        "history_max": 5798.0,
+        "premium_peak": null
+      },
+      "Domina Coral Bay Harem": {
+        "history_max": 9053.0,
+        "premium_peak": null
+      },
+      "Cleopatra Luxury Resort (Makadi Bay)": {
+        "history_max": 8251.0,
+        "premium_peak": null
+      },
+      "Edge By Rotana Sea Beach": {
+        "history_max": 5340.0,
+        "premium_peak": null
+      },
+      "Arena Beach Resort & Spa": {
+        "history_max": 5594.0,
+        "premium_peak": null
+      },
+      "El Faraana Heights": {
+        "history_max": 5423.0,
+        "premium_peak": null
+      },
+      "Blend Club Aqua Resort (ex. Golden Five Club)": {
+        "history_max": 6066.0,
+        "premium_peak": null
+      },
+      "El Faraana Reef Resort": {
+        "history_max": 9136.0,
+        "premium_peak": null
+      },
+      "Arabia Azur": {
+        "history_max": 8117.0,
+        "premium_peak": null
+      },
+      "Domina Coral Bay Aquamarine": {
+        "history_max": 8772.0,
+        "premium_peak": null
+      },
+      "Cardina Resort by Sunrise": {
+        "history_max": 4502.0,
+        "premium_peak": null
+      },
+      "Gewan Momento Resort & Aqua Park": {
+        "history_max": 6823.0,
+        "premium_peak": null
+      },
+      "Amphoras Aqua": {
+        "history_max": 6563.0,
+        "premium_peak": null
+      },
+      "Charmillion Club Resort": {
+        "history_max": 8483.0,
+        "premium_peak": null
+      },
+      "Albatros Sharm Resort (ex. Beach Albatros)": {
+        "history_max": 9373.0,
+        "premium_peak": null
+      },
+      "Gravity Hotel & Aquapark Hurghada (ex. Samra Bay Resort)": {
+        "history_max": 8439.0,
+        "premium_peak": null
+      },
+      "Concorde El Salam Sport": {
+        "history_max": 8024.0,
+        "premium_peak": null
+      },
+      "Albatros Sea World Resort Marsa Alam": {
+        "history_max": 5865.0,
+        "premium_peak": null
+      },
+      "Gravity Sahl Hasheesh (Ex. Ocean Breeze)": {
+        "history_max": 7438.0,
+        "premium_peak": null
+      },
+      "Giftun Azur Resort": {
+        "history_max": 5734.0,
+        "premium_peak": null
+      },
+      "Albatros Makadi Resort (ex Royal Pharaohs Makadi)": {
+        "history_max": 7362.0,
+        "premium_peak": null
+      },
+      "Hilton Dahab": {
+        "history_max": 9701.0,
+        "premium_peak": null
+      },
+      "Concorde El Salam Front Area": {
+        "history_max": 9049.0,
+        "premium_peak": null
+      },
+      "Charmillion Garden Aqua Park": {
+        "history_max": 7557.0,
+        "premium_peak": null
+      },
+      "Club Paradisio El Gouna Red Sea (ex. Labranda Club Paradisio El Gouna)": {
+        "history_max": 11167.0,
+        "premium_peak": null
+      },
+      "Aladdin Beach Resort": {
+        "history_max": 8542.0,
+        "premium_peak": null
+      },
+      "Hilton Marsa Alam Nubian Resort": {
+        "history_max": 8319.0,
+        "premium_peak": null
+      },
+      "Akassia Swiss Resort (ex. Calimera Club Akassia Swiss Resort)": {
+        "history_max": 5272.0,
+        "premium_peak": null
+      },
+      "Hilton Plaza (Hurghada)": {
+        "history_max": 8619.0,
+        "premium_peak": null
+      },
+      "Cleopatra Signature Marsa Alam": {
+        "history_max": 9335.0,
+        "premium_peak": null
+      },
+      "Charmillion Sea Life Resort": {
+        "history_max": 6905.0,
+        "premium_peak": null
+      },
+      "Ajira Resort Sahl Hasheesh": {
+        "history_max": 7135.0,
+        "premium_peak": null
+      },
+      "IL Mercato Splash Aqua Park": {
+        "history_max": 5839.0,
+        "premium_peak": null
+      },
+      "Cleopatra Luxury Resort Sharm Adults Only": {
+        "history_max": 9799.0,
+        "premium_peak": null
+      },
+      "Iberotel Makadi Beach": {
+        "history_max": 10740.0,
+        "premium_peak": null
+      },
+      "Acel Beach Resort (Marsa Alam)": {
+        "history_max": 5681.0,
+        "premium_peak": null
+      },
+      "Cleopatra Luxury Resort": {
+        "history_max": 9921.0,
+        "premium_peak": null
+      },
+      "Grand Rotana Resort & Spa": {
+        "history_max": 10449.0,
+        "premium_peak": null
+      },
+      "Concorde Moreen Beach Resort & Spa": {
+        "history_max": 5189.0,
+        "premium_peak": null
+      },
+      "DoubleTree by Hilton Sharm El Sheikh - Sharm Bay": {
+        "history_max": 9339.0,
+        "premium_peak": null
+      },
+      "Continental Plaza Beach Resort": {
+        "history_max": 8612.0,
+        "premium_peak": null
+      },
+      "Caves Beach Resort": {
+        "history_max": 10012.0,
+        "premium_peak": null
+      },
+      "Continental (ex Movenpick Resort)": {
+        "history_max": 8627.0,
+        "premium_peak": null
+      },
+      "Golf Villas And Suites Sharm": {
+        "history_max": 11410.0,
+        "premium_peak": null
+      },
+      "Caribbean World Soma Bay": {
+        "history_max": 5619.0,
+        "premium_peak": null
+      },
+      "Golden Beach Resort (ex Movie Gate)": {
+        "history_max": 7912.0,
+        "premium_peak": null
+      },
+      "Ali Baba Palace": {
+        "history_max": 5918.0,
+        "premium_peak": null
+      },
+      "Gorgonia Beach": {
+        "history_max": 5418.0,
+        "premium_peak": null
+      },
+      "Amarina Jannah Resort Aquapark": {
+        "history_max": 7289.0,
+        "premium_peak": null
+      },
+      "Amarina Jannah Heights Resort & Aqua Park": {
+        "history_max": 6474.0,
+        "premium_peak": null
+      },
+      "Aldiana Club Naga Bay": {
+        "history_max": 11459.0,
+        "premium_peak": null
+      },
+      "Grand Oasis Resort": {
+        "history_max": 10757.0,
+        "premium_peak": null
+      },
+      "Charmillion Club Aqua Park": {
+        "history_max": 7016.0,
+        "premium_peak": null
+      },
+      "Bel Air Azur Resort": {
+        "history_max": 12200.0,
+        "premium_peak": null
+      },
+      "Sheraton Soma Bay": {
+        "history_max": 13463.0,
+        "premium_peak": null
+      },
+      "Titanic Beach Spa & Aqua Park": {
+        "history_max": 7460.0,
+        "premium_peak": null
+      },
+      "Three Corners Rihana Inn": {
+        "history_max": 9208.0,
+        "premium_peak": null
+      },
+      "Stella Di Mare Beach & Spa": {
+        "history_max": 14168.0,
+        "premium_peak": null
+      },
+      "Baron Palms": {
+        "history_max": 11442.0,
+        "premium_peak": null
+      },
+      "Steigenberger Makadi": {
+        "history_max": 14324.0,
+        "premium_peak": null
+      },
+      "Baron Resort (Sharm El Sheikh)": {
+        "history_max": 12259.0,
+        "premium_peak": null
+      },
+      "Jolie Ville Resort and Casino": {
+        "history_max": 12453.0,
+        "premium_peak": null
+      },
+      "Jaz Elite Asteria (Hurghada)": {
+        "history_max": 13927.0,
+        "premium_peak": null
+      },
+      "Jaz Belvedere": {
+        "history_max": 11859.0,
+        "premium_peak": null
+      },
+      "Jaz Fayrouz Resort Sharm El Sheikh (ex. Hilton Fayrouz Resort)": {
+        "history_max": 13841.0,
+        "premium_peak": null
+      },
+      "KaiSol Romance Resort (ex. Sunrise Romance Resort)": {
+        "history_max": 14457.0,
+        "premium_peak": null
+      },
+      "Jaz Lamaya Resort (ex Iberotel)": {
+        "history_max": 11639.0,
+        "premium_peak": null
+      },
+      "Cooee Prima Life Makadi Bay": {
+        "history_max": 12197.0,
+        "premium_peak": null
+      },
+      "Reef Oasis Blue Bay Resort": {
+        "history_max": 11348.0,
+        "premium_peak": null
+      },
+      "Domina Coral Bay Bella Vista": {
+        "history_max": 8772.0,
+        "premium_peak": null
+      },
+      "Domina Coral Bay King's Lake": {
+        "history_max": 12636.0,
+        "premium_peak": null
+      },
+      "Domina Coral Bay Oasis": {
+        "history_max": 8772.0,
+        "premium_peak": null
+      }
+    }
+  }
 }
