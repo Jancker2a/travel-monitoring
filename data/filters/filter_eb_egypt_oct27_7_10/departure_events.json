@@ -1,6 +1,26 @@
 {
   "events": [
     {
+      "event_time": "2026-12-09T16:37:29+0000",
+      "departure_key": "egipt|marsa-alam|2027-10-04|2027-10-11|7|Warszawa - Modlin|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "egipt",
+      "region": "marsa-alam",
+      "departure_date": "2027-10-04",
+      "return_date": "2027-10-11",
+      "nights": 7,
+      "days_to_departure": 299,
+      "old_min_price": "",
+      "new_min_price": 6567.0,
+      "min_drop_pct": -9.11,
+      "p10_drop_pct": -4.88,
+      "median_drop_pct": 0.0,
+      "hotel_count": 17,
+      "hotel_delta": 0,
+      "hot_score": 0
+    },
+    {
       "event_time": "2026-12-04T06:00:56+0000",
       "departure_key": "egipt|sharm-el-sheikh|2027-10-07|2027-10-14|7|Warszawa - Modlin|",
       "event_type": "mass_price_drop",

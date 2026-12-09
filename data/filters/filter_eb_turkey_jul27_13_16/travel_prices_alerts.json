@@ -91,10 +91,36 @@
       "created_at": "2026-12-08T16:46:59.065855+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Q Premium Resort_2026-12-08_16-45_zone_out_gone"
+    },
+    {
+      "hotel_name": "Club Kastalia",
+      "duration_bucket": "",
+      "old_price": 15717.0,
+      "new_price": 16057.0,
+      "price_change": 340.0,
+      "price_change_pct": 2.1632627091684165,
+      "timestamp": "2026-12-09 16:38:34.136568+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-09T16:40:04.373088+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Club Kastalia_2026-12-09_16-38_zone_out_+2.2"
+    },
+    {
+      "hotel_name": "Miarosa Beach (Kemer)",
+      "duration_bucket": "",
+      "old_price": 17699.0,
+      "new_price": 15547.0,
+      "price_change": -2152.0,
+      "price_change_pct": -12.158879032713713,
+      "timestamp": "2026-12-09 16:38:34.136568+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-09T16:40:04.373132+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Miarosa Beach (Kemer)_2026-12-09_16-38_comeback_12.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-08T16:45:31.435290+00:00",
+    "last_processed_run": "2026-12-09T16:38:34.136568+00:00",
     "premium_state": {
       "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)": {
         "history_max": 17137.0,
@@ -109,8 +135,8 @@
         "premium_peak": 19997.0
       },
       "Gypsophila Holiday Village": {
-        "history_max": 17176.0,
-        "premium_peak": 17176.0
+        "history_max": 17328.0,
+        "premium_peak": 17328.0
       },
       "Senza Grand Santana (Alanya)": {
         "history_max": 12728.0,
@@ -281,8 +307,8 @@
         "premium_peak": 17784.0
       },
       "Side Premium by OZ Hotels": {
-        "history_max": 16820.0,
-        "premium_peak": 16820.0
+        "history_max": 17264.0,
+        "premium_peak": 17264.0
       },
       "Ephesia Holiday Beach Club": {
         "history_max": 18763.0,
@@ -749,7 +775,7 @@
         "premium_peak": null
       },
       "M. C. Beach Resort (ex. Otium MC Beach Resort)": {
-        "history_max": 13133.0,
+        "history_max": 13285.0,
         "premium_peak": null
       },
       "M. C. Arancia Resort": {
@@ -865,8 +891,8 @@
         "premium_peak": 16414.0
       },
       "Sy Belek Boutique Luxury": {
-        "history_max": 19246.0,
-        "premium_peak": 19246.0
+        "history_max": 19292.0,
+        "premium_peak": 19292.0
       },
       "Victory Resort": {
         "history_max": 18963.0,
@@ -945,8 +971,8 @@
         "premium_peak": null
       },
       "Utopia Resort & Residence (ex Alara Park)": {
-        "history_max": 16519.0,
-        "premium_peak": 16519.0
+        "history_max": 16651.0,
+        "premium_peak": 16651.0
       },
       "Aydinbey Famous": {
         "history_max": 19660.0,
@@ -1061,8 +1087,8 @@
         "premium_peak": 17059.0
       },
       "Club Kastalia": {
-        "history_max": 15717.0,
-        "premium_peak": null
+        "history_max": 16057.0,
+        "premium_peak": 16057.0
       },
       "Aska Just in Beach": {
         "history_max": 15115.0,
@@ -1093,7 +1119,7 @@
         "premium_peak": null
       },
       "Daima Biz (Kemer)": {
-        "history_max": 14154.0,
+        "history_max": 14366.0,
         "premium_peak": null
       },
       "Sun Star Resort": {
@@ -1299,6 +1325,10 @@
       "Miarosa Incekum Beach (ex Alara Kum)": {
         "history_max": 12479.0,
         "premium_peak": null
+      },
+      "Raxeria (Side)": {
+        "history_max": 17314.0,
+        "premium_peak": 17314.0
       }
     }
   }

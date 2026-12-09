@@ -1,16 +1,43 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Filion Suites Resort",
+      "duration_bucket": "",
+      "old_price": 10780.0,
+      "new_price": 11879.0,
+      "price_change": 1099.0,
+      "price_change_pct": 10.194805194805195,
+      "timestamp": "2026-12-09 16:37:53.659998+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-09T16:38:31.720708+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Filion Suites Resort_2026-12-09_16-37_+10.2"
+    },
+    {
+      "hotel_name": "Galini Sea View (Agia Marina)",
+      "duration_bucket": "",
+      "old_price": 10151.0,
+      "new_price": 10151.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-09 16:37:53.659998+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-09T16:38:31.720743+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Galini Sea View (Agia Marina)_2026-12-09_16-37_zone_out_gone"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2026-12-08T16:44:52.470919+00:00",
+    "last_processed_run": "2026-12-09T16:37:53.659998+00:00",
     "premium_state": {
       "Aeolian Village Beach Resort": {
         "history_max": 14160.0,
         "premium_peak": 14160.0
       },
       "Knossos Beach": {
-        "history_max": 17314.0,
-        "premium_peak": 17314.0
+        "history_max": 17315.0,
+        "premium_peak": 17315.0
       },
       "Kouros Palace": {
         "history_max": 14197.0,
@@ -25,8 +52,8 @@
         "premium_peak": 12874.0
       },
       "Lindos Royal (ex. COOEE)": {
-        "history_max": 15038.0,
-        "premium_peak": 15038.0
+        "history_max": 15039.0,
+        "premium_peak": 15039.0
       },
       "Lydia Maris Resort & Spa": {
         "history_max": 9344.0,
@@ -45,8 +72,8 @@
         "premium_peak": 15209.0
       },
       "Minos Imperial": {
-        "history_max": 15166.0,
-        "premium_peak": 15166.0
+        "history_max": 15823.0,
+        "premium_peak": 15823.0
       },
       "Minos Mare Royal": {
         "history_max": 16664.0,
@@ -97,16 +124,16 @@
         "premium_peak": 14777.0
       },
       "Galini Palace": {
-        "history_max": 13079.0,
-        "premium_peak": 13079.0
+        "history_max": 13099.0,
+        "premium_peak": 13099.0
       },
       "Galini Sea View (Agia Marina)": {
         "history_max": 10191.0,
         "premium_peak": null
       },
       "Georgioupolis Resort & Aqua Park": {
-        "history_max": 15178.0,
-        "premium_peak": 15178.0
+        "history_max": 15235.0,
+        "premium_peak": 15235.0
       },
       "Georgioupolis Suites": {
         "history_max": 19629.0,
@@ -121,8 +148,8 @@
         "premium_peak": 12292.0
       },
       "Grecotel LuxMe Daphnila Bay Dassia": {
-        "history_max": 18699.0,
-        "premium_peak": 18699.0
+        "history_max": 18746.0,
+        "premium_peak": 18746.0
       },
       "Hersonissos Palace": {
         "history_max": 11118.0,
@@ -209,8 +236,8 @@
         "premium_peak": 18407.0
       },
       "Valmar Corfu": {
-        "history_max": 17980.0,
-        "premium_peak": 17980.0
+        "history_max": 17981.0,
+        "premium_peak": 17981.0
       },
       "Village Heights Resort": {
         "history_max": 17531.0,
@@ -245,8 +272,8 @@
         "premium_peak": 16050.0
       },
       "Sea Coast Halkidiki": {
-        "history_max": 16394.0,
-        "premium_peak": 16394.0
+        "history_max": 16412.0,
+        "premium_peak": 16412.0
       },
       "Santa Marina Pearl": {
         "history_max": 12877.0,
@@ -289,12 +316,12 @@
         "premium_peak": 13497.0
       },
       "Pilot Beach Resort": {
-        "history_max": 19452.0,
-        "premium_peak": 19452.0
+        "history_max": 19509.0,
+        "premium_peak": 19509.0
       },
       "Fodele Beach & Water Park Holiday Resort": {
-        "history_max": 17586.0,
-        "premium_peak": 17586.0
+        "history_max": 17643.0,
+        "premium_peak": 17643.0
       },
       "Portes Lithos Luxury Resort": {
         "history_max": 17360.0,
@@ -337,24 +364,24 @@
         "premium_peak": 14830.0
       },
       "Filion Suites Resort": {
-        "history_max": 10823.0,
+        "history_max": 11879.0,
         "premium_peak": null
       },
       "King Minos Retreat (ex. King Minos Palace)": {
-        "history_max": 18565.0,
-        "premium_peak": 18565.0
+        "history_max": 18567.0,
+        "premium_peak": 18567.0
       },
       "Blue Marine Resort & SPA": {
-        "history_max": 12416.0,
-        "premium_peak": 12416.0
+        "history_max": 12730.0,
+        "premium_peak": 12730.0
       },
       "Atlantica Aegean Blue": {
         "history_max": 18284.0,
         "premium_peak": 18284.0
       },
       "Amus": {
-        "history_max": 16898.0,
-        "premium_peak": 16898.0
+        "history_max": 16899.0,
+        "premium_peak": 16899.0
       },
       "Costa Lindia Beach": {
         "history_max": 14539.0,
@@ -377,7 +404,7 @@
         "premium_peak": null
       },
       "All Senses Nautica Blue Exclusive Resort & Spa (ex Aegean Breeze)": {
-        "history_max": 9564.0,
+        "history_max": 10019.0,
         "premium_peak": null
       },
       "Cabana Blu Hotel & Suites": {
@@ -385,8 +412,8 @@
         "premium_peak": 12734.0
       },
       "Atlantica Dreams Resort": {
-        "history_max": 17700.0,
-        "premium_peak": 17700.0
+        "history_max": 17702.0,
+        "premium_peak": 17702.0
       },
       "Almyra Village": {
         "history_max": 11277.0,
@@ -473,8 +500,8 @@
         "premium_peak": 18077.0
       },
       "Aquila Rithymna Beach": {
-        "history_max": 16123.0,
-        "premium_peak": 16123.0
+        "history_max": 16473.0,
+        "premium_peak": 16473.0
       },
       "Akti Imperial Deluxe Resort (ex Capsis Rhodes)": {
         "history_max": 13016.0,
@@ -513,8 +540,8 @@
         "premium_peak": 18157.0
       },
       "Porto Carras Meliton": {
-        "history_max": 17400.0,
-        "premium_peak": 17400.0
+        "history_max": 17429.0,
+        "premium_peak": 17429.0
       }
     }
   }

@@ -65,18 +65,96 @@
       "created_at": "2026-12-08T16:48:57.586507+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Porto Bello_2026-12-08_16-47_zone_out_+24.6"
+    },
+    {
+      "hotel_name": "Aska Lara Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 9795.0,
+      "new_price": 8948.0,
+      "price_change": -847.0,
+      "price_change_pct": -8.647269014803472,
+      "timestamp": "2026-12-09 16:41:21.484529+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-09T16:42:11.327722+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Lara Resort & Spa_2026-12-09_16-41_-8.6"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 6101.0,
+      "new_price": 9330.0,
+      "price_change": 3229.0,
+      "price_change_pct": 52.92574987706933,
+      "timestamp": "2026-12-09 16:41:21.484529+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-09T16:42:11.327747+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-09_16-41_+52.9"
+    },
+    {
+      "hotel_name": "Kamelya Selin",
+      "duration_bucket": "",
+      "old_price": 9002.0,
+      "new_price": 11789.0,
+      "price_change": 2787.0,
+      "price_change_pct": 30.95978671406354,
+      "timestamp": "2026-12-09 16:41:21.484529+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-09T16:42:11.327769+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kamelya Selin_2026-12-09_16-41_zone_out_+31.0"
+    },
+    {
+      "hotel_name": "Orange County Belek",
+      "duration_bucket": "",
+      "old_price": 7539.0,
+      "new_price": 10587.0,
+      "price_change": 3048.0,
+      "price_change_pct": 40.42976522085157,
+      "timestamp": "2026-12-09 16:41:21.484529+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-09T16:42:11.327779+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange County Belek_2026-12-09_16-41_zone_out_+40.4"
+    },
+    {
+      "hotel_name": "Side Prenses",
+      "duration_bucket": "",
+      "old_price": 8073.0,
+      "new_price": 13589.0,
+      "price_change": 5516.0,
+      "price_change_pct": 68.32652050043355,
+      "timestamp": "2026-12-09 16:41:21.484529+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-09T16:42:11.327788+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Prenses_2026-12-09_16-41_zone_out_+68.3"
+    },
+    {
+      "hotel_name": "Side Royal Style (ex. Side Royal Luxury)",
+      "duration_bucket": "",
+      "old_price": 9916.0,
+      "new_price": 10070.0,
+      "price_change": 154.0,
+      "price_change_pct": 1.5530455828963292,
+      "timestamp": "2026-12-09 16:41:21.484529+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-09T16:42:11.327796+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Style (ex. Side Royal Luxury)_2026-12-09_16-41_zone_out_+1.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-08T16:47:57.108110+00:00",
+    "last_processed_run": "2026-12-09T16:41:21.484529+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16061.0,
         "premium_peak": 16061.0
       },
       "MegaSaray Club Belek": {
-        "history_max": 11571.0,
-        "premium_peak": 11571.0
+        "history_max": 15649.0,
+        "premium_peak": 15649.0
       },
       "Mardan Palace": {
         "history_max": 14429.0,
@@ -127,8 +205,8 @@
         "premium_peak": 15808.0
       },
       "Korumar Deluxe": {
-        "history_max": 12437.0,
-        "premium_peak": 12437.0
+        "history_max": 14896.0,
+        "premium_peak": 14896.0
       },
       "Side Star Resort": {
         "history_max": 12234.0,
@@ -147,8 +225,8 @@
         "premium_peak": 10565.0
       },
       "Kamelya Selin": {
-        "history_max": 9002.0,
-        "premium_peak": null
+        "history_max": 11789.0,
+        "premium_peak": 11789.0
       },
       "Innvista Belek (ex. Vera Verde)": {
         "history_max": 8536.0,
@@ -159,8 +237,8 @@
         "premium_peak": 16032.0
       },
       "Side Prenses": {
-        "history_max": 8073.0,
-        "premium_peak": null
+        "history_max": 13589.0,
+        "premium_peak": 13589.0
       },
       "IC Santai Family Resort (Belek)": {
         "history_max": 10334.0,
@@ -179,12 +257,12 @@
         "premium_peak": 10292.0
       },
       "Royal Wings": {
-        "history_max": 11372.0,
-        "premium_peak": 11372.0
+        "history_max": 13000.0,
+        "premium_peak": 13000.0
       },
       "Renex": {
-        "history_max": 10174.0,
-        "premium_peak": 10174.0
+        "history_max": 11468.0,
+        "premium_peak": 11468.0
       },
       "Ramada Plaza Antalya": {
         "history_max": 9370.0,
@@ -211,12 +289,12 @@
         "premium_peak": null
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
-        "history_max": 12274.0,
-        "premium_peak": 12274.0
+        "history_max": 13771.0,
+        "premium_peak": 13771.0
       },
       "Seashell Resort & Spa": {
-        "history_max": 13486.0,
-        "premium_peak": 13486.0
+        "history_max": 14014.0,
+        "premium_peak": 14014.0
       },
       "Paloma Oceana Resort (ex Paloma Beach)": {
         "history_max": 11131.0,
@@ -231,8 +309,8 @@
         "premium_peak": null
       },
       "Orange County Belek": {
-        "history_max": 7539.0,
-        "premium_peak": null
+        "history_max": 10587.0,
+        "premium_peak": 10587.0
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
         "history_max": 13982.0,
@@ -271,8 +349,8 @@
         "premium_peak": 17117.0
       },
       "Royal Taj Mahal": {
-        "history_max": 10288.0,
-        "premium_peak": 10288.0
+        "history_max": 11822.0,
+        "premium_peak": 11822.0
       },
       "Voyage Belek Golf & Spa": {
         "history_max": 14068.0,
@@ -283,15 +361,15 @@
         "premium_peak": 10554.0
       },
       "Charisma Deluxe (Kusadasi)": {
-        "history_max": 13116.0,
-        "premium_peak": 13116.0
+        "history_max": 16477.0,
+        "premium_peak": 16477.0
       },
       "Trendy Aspendos Beach": {
         "history_max": 10618.0,
         "premium_peak": 10618.0
       },
       "Castival (ex. La Grande Resort & Spa)": {
-        "history_max": 6180.0,
+        "history_max": 9330.0,
         "premium_peak": null
       },
       "Bellis Deluxe": {
@@ -303,7 +381,7 @@
         "premium_peak": 19883.0
       },
       "Sural Resort": {
-        "history_max": 9862.0,
+        "history_max": 9898.0,
         "premium_peak": null
       },
       "Trendy Lara": {
@@ -323,8 +401,8 @@
         "premium_peak": 10561.0
       },
       "Trendy Perge Resort & Suites": {
-        "history_max": 10642.0,
-        "premium_peak": 10642.0
+        "history_max": 12658.0,
+        "premium_peak": 12658.0
       },
       "Villa Side Residence": {
         "history_max": 9976.0,
@@ -343,8 +421,8 @@
         "premium_peak": null
       },
       "Tusan Beach Resort": {
-        "history_max": 12362.0,
-        "premium_peak": 12362.0
+        "history_max": 16551.0,
+        "premium_peak": 16551.0
       },
       "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
         "history_max": 13020.0,
@@ -371,8 +449,8 @@
         "premium_peak": 16167.0
       },
       "Elite World Kusadasi (ex Marina)": {
-        "history_max": 14413.0,
-        "premium_peak": 14413.0
+        "history_max": 16162.0,
+        "premium_peak": 16162.0
       },
       "Adalya Elite Lara": {
         "history_max": 11181.0,
@@ -411,8 +489,8 @@
         "premium_peak": null
       },
       "Akka Antedon": {
-        "history_max": 10711.0,
-        "premium_peak": 10711.0
+        "history_max": 12549.0,
+        "premium_peak": 12549.0
       },
       "Aska Lara Resort & Spa": {
         "history_max": 9932.0,
@@ -421,6 +499,26 @@
       "Ducale Lara": {
         "history_max": 19951.0,
         "premium_peak": 19951.0
+      },
+      "Swandor Topkapi Palace (ex WOW)": {
+        "history_max": 13195.0,
+        "premium_peak": 13195.0
+      },
+      "Sueno Deluxe Belek": {
+        "history_max": 18565.0,
+        "premium_peak": 18565.0
+      },
+      "Justiniano Deluxe Resort": {
+        "history_max": 10453.0,
+        "premium_peak": 10453.0
+      },
+      "Papillon Zeugma Reluxury": {
+        "history_max": 16056.0,
+        "premium_peak": 16056.0
+      },
+      "Pine Bay Holiday Resort": {
+        "history_max": 18737.0,
+        "premium_peak": 18737.0
       }
     }
   }
