@@ -143,10 +143,75 @@
       "created_at": "2026-12-09T16:42:11.327796+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Side Royal Style (ex. Side Royal Luxury)_2026-12-09_16-41_zone_out_+1.6"
+    },
+    {
+      "hotel_name": "Aska Lara Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 8948.0,
+      "new_price": 9908.0,
+      "price_change": 960.0,
+      "price_change_pct": 10.728654447921324,
+      "timestamp": "2026-12-10 06:58:43.899936+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-10T06:59:19.712236+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Lara Resort & Spa_2026-12-10_06-58_+10.7"
+    },
+    {
+      "hotel_name": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)",
+      "duration_bucket": "",
+      "old_price": 9381.0,
+      "new_price": 12288.0,
+      "price_change": 2907.0,
+      "price_change_pct": 30.98816757275344,
+      "timestamp": "2026-12-10 06:58:43.899936+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:59:19.712293+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)_2026-12-10_06-58_zone_out_+31.0"
+    },
+    {
+      "hotel_name": "Seher Sun Palace Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 8770.0,
+      "new_price": 13253.0,
+      "price_change": 4483.0,
+      "price_change_pct": 51.11744583808437,
+      "timestamp": "2026-12-10 06:58:43.899936+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:59:19.712308+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seher Sun Palace Resort & Spa_2026-12-10_06-58_zone_out_+51.1"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 8319.0,
+      "new_price": 10056.0,
+      "price_change": 1737.0,
+      "price_change_pct": 20.879913451135952,
+      "timestamp": "2026-12-10 06:58:43.899936+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:59:19.712318+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-10_06-58_zone_out_+20.9"
+    },
+    {
+      "hotel_name": "Sural Resort",
+      "duration_bucket": "",
+      "old_price": 9898.0,
+      "new_price": 9898.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:58:43.899936+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:59:19.712326+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sural Resort_2026-12-10_06-58_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-09T16:41:21.484529+00:00",
+    "last_processed_run": "2026-12-10T06:58:43.899936+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16061.0,
@@ -193,8 +258,8 @@
         "premium_peak": null
       },
       "Liberty Lara (Ex Lara Beach)": {
-        "history_max": 12289.0,
-        "premium_peak": 12289.0
+        "history_max": 12434.0,
+        "premium_peak": 12434.0
       },
       "Side Star Park": {
         "history_max": 15668.0,
@@ -205,8 +270,8 @@
         "premium_peak": 15808.0
       },
       "Korumar Deluxe": {
-        "history_max": 14896.0,
-        "premium_peak": 14896.0
+        "history_max": 15167.0,
+        "premium_peak": 15167.0
       },
       "Side Star Resort": {
         "history_max": 12234.0,
@@ -237,16 +302,16 @@
         "premium_peak": 16032.0
       },
       "Side Prenses": {
-        "history_max": 13589.0,
-        "premium_peak": 13589.0
+        "history_max": 13601.0,
+        "premium_peak": 13601.0
       },
       "IC Santai Family Resort (Belek)": {
         "history_max": 10334.0,
         "premium_peak": 10334.0
       },
       "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
-        "history_max": 9655.0,
-        "premium_peak": null
+        "history_max": 12288.0,
+        "premium_peak": 12288.0
       },
       "Side Moon Palace": {
         "history_max": 7510.0,
@@ -261,8 +326,8 @@
         "premium_peak": 13000.0
       },
       "Renex": {
-        "history_max": 11468.0,
-        "premium_peak": 11468.0
+        "history_max": 11477.0,
+        "premium_peak": 11477.0
       },
       "Ramada Plaza Antalya": {
         "history_max": 9370.0,
@@ -273,8 +338,8 @@
         "premium_peak": 13247.0
       },
       "Porto Bello": {
-        "history_max": 11324.0,
-        "premium_peak": 11324.0
+        "history_max": 12499.0,
+        "premium_peak": 12499.0
       },
       "Port Side Resort": {
         "history_max": 12381.0,
@@ -305,8 +370,8 @@
         "premium_peak": 10611.0
       },
       "Seher Sun Palace Resort & Spa": {
-        "history_max": 8791.0,
-        "premium_peak": null
+        "history_max": 13253.0,
+        "premium_peak": 13253.0
       },
       "Orange County Belek": {
         "history_max": 10587.0,
@@ -317,8 +382,8 @@
         "premium_peak": 13982.0
       },
       "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
-        "history_max": 8594.0,
-        "premium_peak": null
+        "history_max": 10056.0,
+        "premium_peak": 10056.0
       },
       "Mirage Park Resort": {
         "history_max": 11692.0,
@@ -361,15 +426,15 @@
         "premium_peak": 10554.0
       },
       "Charisma Deluxe (Kusadasi)": {
-        "history_max": 16477.0,
-        "premium_peak": 16477.0
+        "history_max": 16491.0,
+        "premium_peak": 16491.0
       },
       "Trendy Aspendos Beach": {
         "history_max": 10618.0,
         "premium_peak": 10618.0
       },
       "Castival (ex. La Grande Resort & Spa)": {
-        "history_max": 9330.0,
+        "history_max": 9336.0,
         "premium_peak": null
       },
       "Bellis Deluxe": {
@@ -421,8 +486,8 @@
         "premium_peak": null
       },
       "Tusan Beach Resort": {
-        "history_max": 16551.0,
-        "premium_peak": 16551.0
+        "history_max": 16564.0,
+        "premium_peak": 16564.0
       },
       "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
         "history_max": 13020.0,
@@ -449,8 +514,8 @@
         "premium_peak": 16167.0
       },
       "Elite World Kusadasi (ex Marina)": {
-        "history_max": 16162.0,
-        "premium_peak": 16162.0
+        "history_max": 16175.0,
+        "premium_peak": 16175.0
       },
       "Adalya Elite Lara": {
         "history_max": 11181.0,
@@ -481,8 +546,8 @@
         "premium_peak": 14799.0
       },
       "The Sense Deluxe": {
-        "history_max": 10683.0,
-        "premium_peak": 10683.0
+        "history_max": 14554.0,
+        "premium_peak": 14554.0
       },
       "Crystal De Luxe Comfort Collection": {
         "history_max": 8521.0,
@@ -517,8 +582,16 @@
         "premium_peak": 16056.0
       },
       "Pine Bay Holiday Resort": {
-        "history_max": 18737.0,
-        "premium_peak": 18737.0
+        "history_max": 18753.0,
+        "premium_peak": 18753.0
+      },
+      "Grand Okan": {
+        "history_max": 14274.0,
+        "premium_peak": 14274.0
+      },
+      "Side Crown Palace (Side)": {
+        "history_max": 14044.0,
+        "premium_peak": 14044.0
       }
     }
   }

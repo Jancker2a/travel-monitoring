@@ -117,10 +117,62 @@
       "created_at": "2026-12-09T16:44:03.366445+00:00",
       "threshold_percent": 8.0,
       "unique_key": "The Athens Mirabello Hotel_2026-12-09_16-43_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Alassia Hotel",
+      "duration_bucket": "",
+      "old_price": 6447.0,
+      "new_price": 5158.0,
+      "price_change": -1289.0,
+      "price_change_pct": -19.993795563828137,
+      "timestamp": "2026-12-10 06:59:56.148201+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-10T07:00:08.210548+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Alassia Hotel_2026-12-10_06-59_-20.0"
+    },
+    {
+      "hotel_name": "ATHENS TIARE",
+      "duration_bucket": "",
+      "old_price": 7127.0,
+      "new_price": 7127.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:59:56.148201+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T07:00:08.210581+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ATHENS TIARE_2026-12-10_06-59_zone_out_gone"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 6917.0,
+      "new_price": 6917.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:59:56.148201+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T07:00:08.210593+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2026-12-10_06-59_zone_out_gone"
+    },
+    {
+      "hotel_name": "Marina Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 6127.0,
+      "new_price": 6127.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:59:56.148201+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T07:00:08.210604+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marina Athens Hotel_2026-12-10_06-59_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-09T16:43:48.701940+00:00",
+    "last_processed_run": "2026-12-10T06:59:56.148201+00:00",
     "premium_state": {
       "Connect Studios and Apartments": {
         "history_max": 5055.0,
@@ -156,6 +208,10 @@
       },
       "Evita Asty Hotel": {
         "history_max": 6917.0,
+        "premium_peak": null
+      },
+      "Acropolis Select": {
+        "history_max": 4965.0,
         "premium_peak": null
       }
     }

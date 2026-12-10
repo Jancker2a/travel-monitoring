@@ -91,10 +91,75 @@
       "created_at": "2026-12-09T16:35:36.918882+00:00",
       "threshold_percent": 8.0,
       "unique_key": "King Jason Paphos_2026-12-09_16-35_zone_out_gone"
+    },
+    {
+      "hotel_name": "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)",
+      "duration_bucket": "",
+      "old_price": 3619.0,
+      "new_price": 4274.0,
+      "price_change": 655.0,
+      "price_change_pct": 18.098922354241502,
+      "timestamp": "2026-12-10 06:53:32.958669+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-10T06:53:55.282423+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)_2026-12-10_06-53_+18.1"
+    },
+    {
+      "hotel_name": "Paphos Gardens Holiday Resort (ex Leptos )",
+      "duration_bucket": "",
+      "old_price": 3809.0,
+      "new_price": 4199.0,
+      "price_change": 390.0,
+      "price_change_pct": 10.238907849829351,
+      "timestamp": "2026-12-10 06:53:32.958669+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-10T06:53:55.282453+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Paphos Gardens Holiday Resort (ex Leptos )_2026-12-10_06-53_+10.2"
+    },
+    {
+      "hotel_name": "Chrysomare",
+      "duration_bucket": "",
+      "old_price": 4453.0,
+      "new_price": 4453.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:53:32.958669+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:53:55.282472+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Chrysomare_2026-12-10_06-53_zone_out_gone"
+    },
+    {
+      "hotel_name": "Constantinos The Great Beach",
+      "duration_bucket": "",
+      "old_price": 3963.0,
+      "new_price": 3963.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:53:32.958669+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:53:55.282480+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Constantinos The Great Beach_2026-12-10_06-53_zone_out_gone"
+    },
+    {
+      "hotel_name": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)",
+      "duration_bucket": "",
+      "old_price": 14863.0,
+      "new_price": 4451.0,
+      "price_change": -10412.0,
+      "price_change_pct": -70.05315212272085,
+      "timestamp": "2026-12-10 06:53:32.958669+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-10T06:53:55.282511+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)_2026-12-10_06-53_comeback_70.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-09T16:35:06.998956+00:00",
+    "last_processed_run": "2026-12-10T06:53:32.958669+00:00",
     "premium_state": {
       "Aquamare Beach & Spa": {
         "history_max": 5329.0,
@@ -109,7 +174,7 @@
         "premium_peak": 8110.0
       },
       "Paphos Gardens Holiday Resort (ex Leptos )": {
-        "history_max": 3809.0,
+        "history_max": 4199.0,
         "premium_peak": null
       },
       "Olympic Lagoon Resort Paphos": {
@@ -125,7 +190,7 @@
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 3835.0,
+        "history_max": 3855.0,
         "premium_peak": null
       },
       "Louis Ivi Mare": {
@@ -133,11 +198,11 @@
         "premium_peak": null
       },
       "Theo Sunset Bay Holiday Village (Pafos)": {
-        "history_max": 3441.0,
+        "history_max": 3461.0,
         "premium_peak": null
       },
       "Leonardo Cypria Maris (ex. RIU)": {
-        "history_max": 7789.0,
+        "history_max": 7800.0,
         "premium_peak": null
       },
       "King Jason Paphos": {
@@ -149,7 +214,7 @@
         "premium_peak": null
       },
       "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)": {
-        "history_max": 3619.0,
+        "history_max": 4274.0,
         "premium_peak": null
       },
       "Grand Resort (Limassol)": {
@@ -173,7 +238,7 @@
         "premium_peak": null
       },
       "Eleni Resort (ex. Eleni Holiday Village)": {
-        "history_max": 3758.0,
+        "history_max": 3880.0,
         "premium_peak": null
       },
       "Limak Cyprus Deluxe": {
@@ -194,6 +259,10 @@
       },
       "Chrysomare": {
         "history_max": 4453.0,
+        "premium_peak": null
+      },
+      "Chamada Prestige (ex. Malpas Hotel & Casino)": {
+        "history_max": 7509.0,
         "premium_peak": null
       }
     }

@@ -52,17 +52,56 @@
       "created_at": "2026-12-09T16:41:57.135044+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Zeus Wyndham Athens Grand_2026-12-09_16-41_zone_out_gone"
+    },
+    {
+      "hotel_name": "ZEUS WYNDHAM GRAND ATHENS",
+      "duration_bucket": "",
+      "old_price": 8277.0,
+      "new_price": 8277.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-10 06:58:42.974994+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-10T06:59:08.885641+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ZEUS WYNDHAM GRAND ATHENS_2026-12-10_06-58_zone_out_gone"
+    },
+    {
+      "hotel_name": "Royal Olympic",
+      "duration_bucket": "",
+      "old_price": 10287.0,
+      "new_price": 8655.0,
+      "price_change": -1632.0,
+      "price_change_pct": -15.864683581219014,
+      "timestamp": "2026-12-10 06:58:42.974994+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-10T06:59:08.885681+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Olympic_2026-12-10_06-58_comeback_15.9"
+    },
+    {
+      "hotel_name": "Life Gallery Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 10337.0,
+      "new_price": 5437.0,
+      "price_change": -4900.0,
+      "price_change_pct": -47.40253458450228,
+      "timestamp": "2026-12-10 06:58:42.974994+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-10T06:59:08.885698+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Life Gallery Athens Hotel_2026-12-10_06-58_comeback_47.4"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-09T16:41:21.877621+00:00",
+    "last_processed_run": "2026-12-10T06:58:42.974994+00:00",
     "premium_state": {
       "Life Gallery Athens Hotel": {
         "history_max": 10337.0,
         "premium_peak": 10337.0
       },
       "NLH Fix": {
-        "history_max": 6667.0,
+        "history_max": 6917.0,
         "premium_peak": null
       },
       "Royal Olympic": {
@@ -74,7 +113,7 @@
         "premium_peak": null
       },
       "Zeus Wyndham Athens Grand": {
-        "history_max": 7436.0,
+        "history_max": 7505.0,
         "premium_peak": null
       },
       "NJV Athens Plaza": {
