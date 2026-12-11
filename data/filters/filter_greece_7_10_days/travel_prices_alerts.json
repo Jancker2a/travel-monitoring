@@ -91,17 +91,43 @@
       "created_at": "2026-12-10T06:59:08.885698+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Life Gallery Athens Hotel_2026-12-10_06-58_comeback_47.4"
+    },
+    {
+      "hotel_name": "Royal Olympic",
+      "duration_bucket": "",
+      "old_price": 8655.0,
+      "new_price": 8655.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-11 00:13:18.950963+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-11T00:13:54.017743+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Olympic_2026-12-11_00-13_zone_out_gone"
+    },
+    {
+      "hotel_name": "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE",
+      "duration_bucket": "",
+      "old_price": 7887.0,
+      "new_price": 7887.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-11 00:13:18.950963+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-11T00:13:54.017773+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE_2026-12-11_00-13_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-10T06:58:42.974994+00:00",
+    "last_processed_run": "2026-12-11T00:13:18.950963+00:00",
     "premium_state": {
       "Life Gallery Athens Hotel": {
         "history_max": 10337.0,
         "premium_peak": 10337.0
       },
       "NLH Fix": {
-        "history_max": 6917.0,
+        "history_max": 6997.0,
         "premium_peak": null
       },
       "Royal Olympic": {
@@ -126,6 +152,10 @@
       },
       "ZEUS WYNDHAM GRAND ATHENS": {
         "history_max": 8277.0,
+        "premium_peak": null
+      },
+      "September City Resort - Spa and Conferen": {
+        "history_max": 8479.0,
         "premium_peak": null
       }
     }
