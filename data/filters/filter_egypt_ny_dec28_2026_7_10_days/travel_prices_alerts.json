@@ -117,10 +117,36 @@
       "created_at": "2026-12-11T00:13:03.684197+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sataya Resort (ex. Labranda Sataya Marsa Alam)_2026-12-11_00-12_zone_out_gone"
+    },
+    {
+      "hotel_name": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 10433.0,
+      "new_price": 8988.0,
+      "price_change": -1445.0,
+      "price_change_pct": -13.850282756637592,
+      "timestamp": "2026-12-11 15:07:12.150963+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-11T15:07:29.655969+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2026-12-11_15-07_-13.9"
+    },
+    {
+      "hotel_name": "Retac Qunay Dahab Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 9097.0,
+      "new_price": 9097.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-11 15:07:12.150963+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-11T15:07:29.656011+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Retac Qunay Dahab Resort & Spa_2026-12-11_15-07_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-11T00:12:42.937011+00:00",
+    "last_processed_run": "2026-12-11T15:07:12.150963+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 10433.0,
@@ -187,7 +213,23 @@
         "premium_peak": null
       },
       "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
-        "history_max": 10592.0,
+        "history_max": 10728.0,
+        "premium_peak": null
+      },
+      "Serenity Alma Heights (ex. Serenity Fun City)": {
+        "history_max": 10888.0,
+        "premium_peak": null
+      },
+      "Rewaya Majestic Resort": {
+        "history_max": 10281.0,
+        "premium_peak": null
+      },
+      "Calimera Blend Paradise Resort": {
+        "history_max": 10736.0,
+        "premium_peak": null
+      },
+      "V Grand Beach Resort Sahl Hasheesh": {
+        "history_max": 10464.0,
         "premium_peak": null
       }
     }

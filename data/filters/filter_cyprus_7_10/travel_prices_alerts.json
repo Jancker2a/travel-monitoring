@@ -91,10 +91,36 @@
       "created_at": "2026-12-11T00:17:03.409114+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Atlantica Miramare Beach_2026-12-11_00-16_-17.2"
+    },
+    {
+      "hotel_name": "Mayfair",
+      "duration_bucket": "",
+      "old_price": 5429.0,
+      "new_price": 5899.0,
+      "price_change": 470.0,
+      "price_change_pct": 8.657211272794253,
+      "timestamp": "2026-12-11 15:11:04.685543+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-11T15:11:20.618782+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair_2026-12-11_15-11_+8.7"
+    },
+    {
+      "hotel_name": "Les Palmiers (Larnaka)",
+      "duration_bucket": "",
+      "old_price": 4982.0,
+      "new_price": 4982.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-11 15:11:04.685543+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-11T15:11:20.618823+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Les Palmiers (Larnaka)_2026-12-11_15-11_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-11T00:16:33.654498+00:00",
+    "last_processed_run": "2026-12-11T15:11:04.685543+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 3889.0,
@@ -173,7 +199,7 @@
         "premium_peak": null
       },
       "Leonardo Boutique Larnaca": {
-        "history_max": 5779.0,
+        "history_max": 5899.0,
         "premium_peak": null
       },
       "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)": {
@@ -325,11 +351,11 @@
         "premium_peak": null
       },
       "Mayfair": {
-        "history_max": 5819.0,
+        "history_max": 5899.0,
         "premium_peak": null
       },
       "Dome (Girne)": {
-        "history_max": 5979.0,
+        "history_max": 5999.0,
         "premium_peak": null
       },
       "Adams Beach": {
