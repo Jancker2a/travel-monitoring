@@ -919,6 +919,26 @@
       "hotel_count": 38,
       "hotel_delta": 5,
       "hot_score": 48
+    },
+    {
+      "event_time": "2026-12-12T07:48:39+0000",
+      "departure_key": "egipt|sharm-el-sheikh|2026-12-15|2026-12-22|7|Gdańsk|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "egipt",
+      "region": "sharm-el-sheikh",
+      "departure_date": "2026-12-15",
+      "return_date": "2026-12-22",
+      "nights": 7.0,
+      "days_to_departure": 3,
+      "old_min_price": "",
+      "new_min_price": 1925.0,
+      "min_drop_pct": -32.22,
+      "p10_drop_pct": -22.46,
+      "median_drop_pct": -3.58,
+      "hotel_count": 56,
+      "hotel_delta": 18,
+      "hot_score": 100
     }
   ]
 }

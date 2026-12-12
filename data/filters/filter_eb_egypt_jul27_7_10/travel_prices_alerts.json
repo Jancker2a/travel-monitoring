@@ -884,10 +884,114 @@
       "created_at": "2026-12-11T15:04:16.687612+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Royal Regency Club_2026-12-11_15-03_comeback_11.5"
+    },
+    {
+      "hotel_name": "Palm Royale Soma Bay",
+      "duration_bucket": "",
+      "old_price": 9184.0,
+      "new_price": 10284.0,
+      "price_change": 1100.0,
+      "price_change_pct": 11.977351916376307,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-12T07:45:19.189683+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Palm Royale Soma Bay_2026-12-12_07-44_+12.0"
+    },
+    {
+      "hotel_name": "Tropitel Sahl Hasheesh",
+      "duration_bucket": "",
+      "old_price": 8457.0,
+      "new_price": 9225.0,
+      "price_change": 768.0,
+      "price_change_pct": 9.081234480312167,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-12T07:45:19.189706+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Tropitel Sahl Hasheesh_2026-12-12_07-44_+9.1"
+    },
+    {
+      "hotel_name": "Concorde El Salam",
+      "duration_bucket": "",
+      "old_price": 10258.0,
+      "new_price": 11119.0,
+      "price_change": 861.0,
+      "price_change_pct": 8.393449015402613,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-12T07:45:19.189714+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde El Salam_2026-12-12_07-44_+8.4"
+    },
+    {
+      "hotel_name": "Sunrise Montemare Resort",
+      "duration_bucket": "",
+      "old_price": 10222.0,
+      "new_price": 11082.0,
+      "price_change": 860.0,
+      "price_change_pct": 8.4132263744864,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-12T07:45:19.189719+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Montemare Resort_2026-12-12_07-44_+8.4"
+    },
+    {
+      "hotel_name": "Marriott Hurghada Beach Resort",
+      "duration_bucket": "",
+      "old_price": 11741.0,
+      "new_price": 12141.0,
+      "price_change": 400.0,
+      "price_change_pct": 3.4068648326377655,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-12T07:45:19.189737+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marriott Hurghada Beach Resort_2026-12-12_07-44_zone_out_+3.4"
+    },
+    {
+      "hotel_name": "Pickalbatros Laguna Vista Beach",
+      "duration_bucket": "",
+      "old_price": 11965.0,
+      "new_price": 12057.0,
+      "price_change": 92.0,
+      "price_change_pct": 0.7689093188466359,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-12T07:45:19.189742+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Laguna Vista Beach_2026-12-12_07-44_zone_out_+0.8"
+    },
+    {
+      "hotel_name": "Steigenberger Alcazar",
+      "duration_bucket": "",
+      "old_price": 11967.0,
+      "new_price": 12167.0,
+      "price_change": 200.0,
+      "price_change_pct": 1.6712626389237069,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-12T07:45:19.189746+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Alcazar_2026-12-12_07-44_zone_out_+1.7"
+    },
+    {
+      "hotel_name": "Xanadu Club Makadi Bay",
+      "duration_bucket": "",
+      "old_price": 11604.0,
+      "new_price": 12410.0,
+      "price_change": 806.0,
+      "price_change_pct": 6.945880730782489,
+      "timestamp": "2026-12-12 07:44:37.877532+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-12T07:45:19.189752+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xanadu Club Makadi Bay_2026-12-12_07-44_zone_out_+6.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-11T15:03:17.823589+00:00",
+    "last_processed_run": "2026-12-12T07:44:37.877532+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9218.0,
@@ -998,8 +1102,8 @@
         "premium_peak": null
       },
       "Pickalbatros Water Valley Resort Neverland": {
-        "history_max": 15245.0,
-        "premium_peak": 15245.0
+        "history_max": 15641.0,
+        "premium_peak": 15641.0
       },
       "Pickalbatros Vita Resort Portofino": {
         "history_max": 10487.0,
@@ -1038,7 +1142,7 @@
         "premium_peak": null
       },
       "Jaz Royal Palmariva": {
-        "history_max": 11655.0,
+        "history_max": 11995.0,
         "premium_peak": null
       },
       "Jaz Palmariva Beach": {
@@ -1094,7 +1198,7 @@
         "premium_peak": 13247.0
       },
       "Rewaya Inn Resort (ex. Hawaii Paradise Aqua Park Resort)": {
-        "history_max": 10214.0,
+        "history_max": 10282.0,
         "premium_peak": null
       },
       "Jaz Tamerina (ex. Jaz Oriental Club)": {
@@ -1122,7 +1226,7 @@
         "premium_peak": null
       },
       "Movenpick Waterpark Resort & Spa Soma Bay": {
-        "history_max": 9861.0,
+        "history_max": 9867.0,
         "premium_peak": null
       },
       "Movenpick Resort Sharm el Sheikh": {
@@ -1142,12 +1246,12 @@
         "premium_peak": null
       },
       "Mercure Hurghada": {
-        "history_max": 12424.0,
-        "premium_peak": 12424.0
+        "history_max": 12508.0,
+        "premium_peak": 12508.0
       },
       "Marriott Hurghada Beach Resort": {
-        "history_max": 11741.0,
-        "premium_peak": null
+        "history_max": 12141.0,
+        "premium_peak": 12141.0
       },
       "Lazuli (Marsa Alam)": {
         "history_max": 10717.0,
@@ -1222,7 +1326,7 @@
         "premium_peak": 16994.0
       },
       "Sunrise Anjum Resort": {
-        "history_max": 11475.0,
+        "history_max": 11491.0,
         "premium_peak": null
       },
       "Sultan Gardens Resort": {
@@ -1422,11 +1526,11 @@
         "premium_peak": null
       },
       "Sheraton Miramar Resort (El Gouna)": {
-        "history_max": 11339.0,
+        "history_max": 11409.0,
         "premium_peak": null
       },
       "Shams Lodge Resort": {
-        "history_max": 11911.0,
+        "history_max": 11991.0,
         "premium_peak": null
       },
       "Shams Alam Beach Resort": {
@@ -1446,7 +1550,7 @@
         "premium_peak": null
       },
       "Serenity Alpha Beach (ex. Serenity Makadi Beach)": {
-        "history_max": 9809.0,
+        "history_max": 9852.0,
         "premium_peak": null
       },
       "Sharm Grand Plaza Resort": {
@@ -1494,7 +1598,7 @@
         "premium_peak": null
       },
       "Ancient Sands Golf Resort": {
-        "history_max": 10592.0,
+        "history_max": 10650.0,
         "premium_peak": null
       },
       "Hilton Plaza (Hurghada)": {
@@ -1618,7 +1722,7 @@
         "premium_peak": 15697.0
       },
       "Gravity Hotel & Aquapark Hurghada (ex. Samra Bay Resort)": {
-        "history_max": 11259.0,
+        "history_max": 11334.0,
         "premium_peak": null
       },
       "Amarina Queen Resort": {
@@ -1626,8 +1730,8 @@
         "premium_peak": null
       },
       "Iberotel Makadi Beach": {
-        "history_max": 12984.0,
-        "premium_peak": 12984.0
+        "history_max": 13526.0,
+        "premium_peak": 13526.0
       },
       "Casa Mare Resort (ex. Royal Tulip Beach Resort)": {
         "history_max": 10357.0,
@@ -1662,8 +1766,8 @@
         "premium_peak": null
       },
       "Jaz Elite Amara": {
-        "history_max": 13065.0,
-        "premium_peak": 13065.0
+        "history_max": 13107.0,
+        "premium_peak": 13107.0
       },
       "Concorde El Salam": {
         "history_max": 11220.0,
