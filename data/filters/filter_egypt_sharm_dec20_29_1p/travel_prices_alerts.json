@@ -2093,10 +2093,101 @@
       "created_at": "2026-12-12T07:47:40.687185+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Jaz Sharm Dreams Resort_2026-12-12_07-47_zone_out_gone"
+    },
+    {
+      "hotel_name": "Jaz Belvedere",
+      "duration_bucket": "",
+      "old_price": 13209.0,
+      "new_price": 6817.0,
+      "price_change": -6392.0,
+      "price_change_pct": -48.39124839124839,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-13T13:30:05.057828+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Belvedere_2026-12-13_13-29_-48.4"
+    },
+    {
+      "hotel_name": "Sunrise Montemare Resort",
+      "duration_bucket": "",
+      "old_price": 10074.0,
+      "new_price": 9140.0,
+      "price_change": -934.0,
+      "price_change_pct": -9.271391701409568,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-13T13:30:05.057860+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Montemare Resort_2026-12-13_13-29_-9.3"
+    },
+    {
+      "hotel_name": "Grand Oasis Resort",
+      "duration_bucket": "",
+      "old_price": 5725.0,
+      "new_price": 6324.0,
+      "price_change": 599.0,
+      "price_change_pct": 10.462882096069869,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-13T13:30:05.057871+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Oasis Resort_2026-12-13_13-29_+10.5"
+    },
+    {
+      "hotel_name": "Jaz Fanara Resort (ex Iberotel Club Fanara)",
+      "duration_bucket": "",
+      "old_price": 11073.0,
+      "new_price": 13156.0,
+      "price_change": 2083.0,
+      "price_change_pct": 18.811523525693126,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-13T13:30:05.057880+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Fanara Resort (ex Iberotel Club Fanara)_2026-12-13_13-29_+18.8"
+    },
+    {
+      "hotel_name": "Concorde El Salam Sport",
+      "duration_bucket": "",
+      "old_price": 9782.0,
+      "new_price": 7188.0,
+      "price_change": -2594.0,
+      "price_change_pct": -26.518094459210793,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-13T13:30:05.057888+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde El Salam Sport_2026-12-13_13-29_-26.5"
+    },
+    {
+      "hotel_name": "Panorama Naama Heights",
+      "duration_bucket": "",
+      "old_price": 3988.0,
+      "new_price": 3988.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-13T13:30:05.057914+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Panorama Naama Heights_2026-12-13_13-29_zone_out_gone"
+    },
+    {
+      "hotel_name": "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)",
+      "duration_bucket": "",
+      "old_price": 5537.0,
+      "new_price": 5537.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-13 13:29:37.861755+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-13T13:30:05.057922+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)_2026-12-13_13-29_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-12T07:47:22.046482+00:00",
+    "last_processed_run": "2026-12-13T13:29:37.861755+00:00",
     "premium_state": {
       "Albatros Sharm Resort (ex. Beach Albatros)": {
         "history_max": 6409.0,
@@ -2563,11 +2654,15 @@
         "premium_peak": null
       },
       "Grand Oasis Resort": {
-        "history_max": 5725.0,
+        "history_max": 6324.0,
         "premium_peak": null
       },
       "Concorde El Salam": {
         "history_max": 7582.0,
+        "premium_peak": null
+      },
+      "Naama Bay Promenade Beach Resort": {
+        "history_max": 5600.0,
         "premium_peak": null
       }
     }
