@@ -1,5 +1,251 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Avlida",
+      "duration_bucket": "",
+      "old_price": 3878.0,
+      "new_price": 3099.0,
+      "price_change": -779.0,
+      "price_change_pct": -20.08767405879319,
+      "timestamp": "2026-12-14 22:40:59.837752+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-14T22:41:18.158447+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Avlida_2026-12-14_22-40_-20.1"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-14T22:40:59.837752+00:00",
+    "premium_state": {
+      "Acapulco Resort": {
+        "history_max": 3929.0,
+        "premium_peak": null
+      },
+      "Louis Phaethon Beach": {
+        "history_max": 4849.0,
+        "premium_peak": null
+      },
+      "Lordos Beach": {
+        "history_max": 4381.0,
+        "premium_peak": null
+      },
+      "Livadhiotis City": {
+        "history_max": 2586.0,
+        "premium_peak": null
+      },
+      "Liquid Apartments": {
+        "history_max": 2799.0,
+        "premium_peak": null
+      },
+      "Limanaki Beach": {
+        "history_max": 4199.0,
+        "premium_peak": null
+      },
+      "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)": {
+        "history_max": 4200.0,
+        "premium_peak": null
+      },
+      "Leonardo Boutique Larnaca": {
+        "history_max": 5566.0,
+        "premium_peak": null
+      },
+      "Vuni Palace": {
+        "history_max": 5139.0,
+        "premium_peak": null
+      },
+      "King Evelthon Beach Hotel and Resort": {
+        "history_max": 4762.0,
+        "premium_peak": null
+      },
+      "Kapetanios Limassol": {
+        "history_max": 3231.0,
+        "premium_peak": null
+      },
+      "Grand Sapphire Resort (Famagusta)": {
+        "history_max": 5249.0,
+        "premium_peak": null
+      },
+      "Grand Sapphire City": {
+        "history_max": 1829.0,
+        "premium_peak": null
+      },
+      "Grand Resort (Limassol)": {
+        "history_max": 5273.0,
+        "premium_peak": null
+      },
+      "Grand Pasha Casino": {
+        "history_max": 5279.0,
+        "premium_peak": null
+      },
+      "Golden Bay Beach (Larnaka)": {
+        "history_max": 5176.0,
+        "premium_peak": null
+      },
+      "M Boutique Hotel (ex. Daphne)": {
+        "history_max": 5142.0,
+        "premium_peak": null
+      },
+      "MC Palace": {
+        "history_max": 3089.0,
+        "premium_peak": null
+      },
+      "Mayfair": {
+        "history_max": 5779.0,
+        "premium_peak": null
+      },
+      "Mayfair Gardens": {
+        "history_max": 5538.0,
+        "premium_peak": null
+      },
+      "Veronica (Paphos)": {
+        "history_max": 2626.0,
+        "premium_peak": null
+      },
+      "Theo Sunset Bay Holiday Village (Pafos)": {
+        "history_max": 3359.0,
+        "premium_peak": null
+      },
+      "Thalassa Boutique & SPA (ex. SENTIDO Thalassa Coral Bay)": {
+        "history_max": 4869.0,
+        "premium_peak": null
+      },
+      "Sveltos": {
+        "history_max": 3024.0,
+        "premium_peak": null
+      },
+      "Sun Hall": {
+        "history_max": 4456.0,
+        "premium_peak": null
+      },
+      "St. Raphael Resort": {
+        "history_max": 5646.0,
+        "premium_peak": null
+      },
+      "San Remo (Larnaka)": {
+        "history_max": 2284.0,
+        "premium_peak": null
+      },
+      "Frangiorgio": {
+        "history_max": 4348.0,
+        "premium_peak": null
+      },
+      "Salamis Bay Conti": {
+        "history_max": 4149.0,
+        "premium_peak": null
+      },
+      "Radisson Beach Resort (ex. Princess Beach)": {
+        "history_max": 4560.0,
+        "premium_peak": null
+      },
+      "Protaras Plaza": {
+        "history_max": 2792.0,
+        "premium_peak": null
+      },
+      "Poseidonia Beach": {
+        "history_max": 4252.0,
+        "premium_peak": null
+      },
+      "Park Beach": {
+        "history_max": 3261.0,
+        "premium_peak": null
+      },
+      "Paphos Gardens Holiday Resort (ex Leptos )": {
+        "history_max": 2884.0,
+        "premium_peak": null
+      },
+      "Navarria": {
+        "history_max": 2469.0,
+        "premium_peak": null
+      },
+      "NYX Limassol by Leonardo": {
+        "history_max": 5680.0,
+        "premium_peak": null
+      },
+      "Riverside Garden Resort": {
+        "history_max": 1889.0,
+        "premium_peak": null
+      },
+      "Eleni Resort (ex. Eleni Holiday Village)": {
+        "history_max": 3813.0,
+        "premium_peak": null
+      },
+      "Lebay Beach": {
+        "history_max": 3463.0,
+        "premium_peak": null
+      },
+      "Bare Hill Holiday Village": {
+        "history_max": 3059.0,
+        "premium_peak": null
+      },
+      "Atlantica Oasis": {
+        "history_max": 3221.0,
+        "premium_peak": null
+      },
+      "Best Western Plus Larco": {
+        "history_max": 3405.0,
+        "premium_peak": null
+      },
+      "Atlantica Miramare Beach": {
+        "history_max": 3729.0,
+        "premium_peak": null
+      },
+      "Capital Coast Resort & Spa": {
+        "history_max": 1880.0,
+        "premium_peak": null
+      },
+      "Arkin Palm Beach": {
+        "history_max": 5299.0,
+        "premium_peak": null
+      },
+      "Cavo Zoe Seaside (ex. Iris Splash Beach)": {
+        "history_max": 2459.0,
+        "premium_peak": null
+      },
+      "Aquamare Beach & Spa": {
+        "history_max": 3909.0,
+        "premium_peak": null
+      },
+      "Chrysomare": {
+        "history_max": 4427.0,
+        "premium_peak": null
+      },
+      "Constantinos The Great Beach": {
+        "history_max": 3880.0,
+        "premium_peak": null
+      },
+      "Aphrodite Beach (Polis)": {
+        "history_max": 3156.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Beach (Paphos)": {
+        "history_max": 4529.0,
+        "premium_peak": null
+      },
+      "Avlida": {
+        "history_max": 3878.0,
+        "premium_peak": null
+      },
+      "Altinkaya Resort": {
+        "history_max": 3109.0,
+        "premium_peak": null
+      },
+      "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)": {
+        "history_max": 4861.0,
+        "premium_peak": null
+      },
+      "Alexander the Great Beach (Paphos)": {
+        "history_max": 5369.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Royal Beach": {
+        "history_max": 4187.0,
+        "premium_peak": null
+      },
+      "Crystallo": {
+        "history_max": 2557.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

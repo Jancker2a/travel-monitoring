@@ -1,5 +1,60 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Casual Kubic Athens",
+      "duration_bucket": "",
+      "old_price": 2815.0,
+      "new_price": 3339.0,
+      "price_change": 524.0,
+      "price_change_pct": 18.614564831261102,
+      "timestamp": "2026-12-14 22:33:03.679942+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-14T22:33:18.308643+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Casual Kubic Athens_2026-12-14_22-33_+18.6"
+    },
+    {
+      "hotel_name": "Athens One Smart Hotel",
+      "duration_bucket": "",
+      "old_price": 3422.0,
+      "new_price": 3422.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-14 22:33:03.679942+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-14T22:33:18.308689+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens One Smart Hotel_2026-12-14_22-33_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-14T22:33:03.679942+00:00",
+    "premium_state": {
+      "Athens One Smart Hotel": {
+        "history_max": 3422.0,
+        "premium_peak": null
+      },
+      "Boss Boutique Hotel Athens": {
+        "history_max": 2969.0,
+        "premium_peak": null
+      },
+      "Breeze Boutique Athens": {
+        "history_max": 3499.0,
+        "premium_peak": null
+      },
+      "Candia Hotel": {
+        "history_max": 2339.0,
+        "premium_peak": null
+      },
+      "Casual Kubic Athens": {
+        "history_max": 3339.0,
+        "premium_peak": null
+      },
+      "Novus City Hotel": {
+        "history_max": 5039.0,
+        "premium_peak": null
+      }
+    }
+  }
 }
