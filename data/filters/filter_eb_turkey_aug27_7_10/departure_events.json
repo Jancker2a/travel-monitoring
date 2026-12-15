@@ -1,3 +1,24 @@
 {
-  "events": []
+  "events": [
+    {
+      "event_time": "2026-12-15T16:52:11+0000",
+      "departure_key": "turcja|alanya|2027-08-28|2027-09-04|7|Warszawa|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "turcja",
+      "region": "alanya",
+      "departure_date": "2027-08-28",
+      "return_date": "2027-09-04",
+      "nights": 7,
+      "days_to_departure": 256,
+      "old_min_price": "",
+      "new_min_price": 4851.0,
+      "min_drop_pct": -12.53,
+      "p10_drop_pct": -9.93,
+      "median_drop_pct": -0.89,
+      "hotel_count": 19,
+      "hotel_delta": 5,
+      "hot_score": 0
+    }
+  ]
 }

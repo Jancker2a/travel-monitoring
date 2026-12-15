@@ -39,10 +39,49 @@
       "created_at": "2026-12-14T22:33:52.510961+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Kleopatra Atlas_2026-12-14_22-33_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sural Resort",
+      "duration_bucket": "",
+      "old_price": 4262.0,
+      "new_price": 4637.0,
+      "price_change": 375.0,
+      "price_change_pct": 8.798686062881277,
+      "timestamp": "2026-12-15 16:49:52.808188+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-15T16:51:08.248054+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sural Resort_2026-12-15_16-49_+8.8"
+    },
+    {
+      "hotel_name": "Side Crown Palace (Side)",
+      "duration_bucket": "",
+      "old_price": 8189.0,
+      "new_price": 7074.0,
+      "price_change": -1115.0,
+      "price_change_pct": -13.615826108193918,
+      "timestamp": "2026-12-15 16:49:52.808188+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-15T16:51:08.248136+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Crown Palace (Side)_2026-12-15_16-49_-13.6"
+    },
+    {
+      "hotel_name": "Kaya (Belek)",
+      "duration_bucket": "",
+      "old_price": 12004.0,
+      "new_price": 12004.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-15 16:49:52.808188+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-15T16:51:08.248193+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kaya (Belek)_2026-12-15_16-49_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-14T22:33:22.824526+00:00",
+    "last_processed_run": "2026-12-15T16:49:52.808188+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10193.0,
@@ -85,7 +124,7 @@
         "premium_peak": null
       },
       "Port River & Spa": {
-        "history_max": 3648.0,
+        "history_max": 3768.0,
         "premium_peak": null
       },
       "Porto Bello": {
@@ -265,7 +304,7 @@
         "premium_peak": null
       },
       "Sural Resort": {
-        "history_max": 4262.0,
+        "history_max": 4637.0,
         "premium_peak": null
       },
       "Sunprime C-Lounge": {
@@ -289,7 +328,7 @@
         "premium_peak": null
       },
       "Seashell Resort & Spa": {
-        "history_max": 10927.0,
+        "history_max": 11351.0,
         "premium_peak": null
       },
       "Seher Sun Palace Resort & Spa": {
@@ -506,6 +545,14 @@
       },
       "Grand Seker": {
         "history_max": 6431.0,
+        "premium_peak": null
+      },
+      "Kaya Signature Belek": {
+        "history_max": 12004.0,
+        "premium_peak": null
+      },
+      "Delphin Be Grand Resort": {
+        "history_max": 11659.0,
         "premium_peak": null
       }
     }

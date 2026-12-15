@@ -26,17 +26,43 @@
       "created_at": "2026-12-14T22:33:18.308689+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Athens One Smart Hotel_2026-12-14_22-33_zone_out_gone"
+    },
+    {
+      "hotel_name": "Breeze Boutique Athens",
+      "duration_bucket": "",
+      "old_price": 3499.0,
+      "new_price": 2761.0,
+      "price_change": -738.0,
+      "price_change_pct": -21.09174049728494,
+      "timestamp": "2026-12-15 16:49:35.179864+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-15T16:49:50.454504+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Breeze Boutique Athens_2026-12-15_16-49_-21.1"
+    },
+    {
+      "hotel_name": "Novus City Hotel",
+      "duration_bucket": "",
+      "old_price": 5039.0,
+      "new_price": 5039.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-15 16:49:35.179864+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-15T16:49:50.454539+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Novus City Hotel_2026-12-15_16-49_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-14T22:33:03.679942+00:00",
+    "last_processed_run": "2026-12-15T16:49:35.179864+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3422.0,
         "premium_peak": null
       },
       "Boss Boutique Hotel Athens": {
-        "history_max": 2969.0,
+        "history_max": 2979.0,
         "premium_peak": null
       },
       "Breeze Boutique Athens": {
@@ -53,6 +79,14 @@
       },
       "Novus City Hotel": {
         "history_max": 5039.0,
+        "premium_peak": null
+      },
+      "Athens Tiare By Mage Hotels": {
+        "history_max": 3434.0,
+        "premium_peak": null
+      },
+      "NLH Fix": {
+        "history_max": 3509.0,
         "premium_peak": null
       }
     }

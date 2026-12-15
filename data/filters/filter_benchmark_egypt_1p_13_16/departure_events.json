@@ -199,6 +199,26 @@
       "hotel_count": 10,
       "hotel_delta": -8,
       "hot_score": 40
+    },
+    {
+      "event_time": "2026-12-15T16:48:56+0000",
+      "departure_key": "egipt|sharm-el-sheikh|2027-01-06|2027-01-19|13|Katowice|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "egipt",
+      "region": "sharm-el-sheikh",
+      "departure_date": "2027-01-06",
+      "return_date": "2027-01-19",
+      "nights": 13.0,
+      "days_to_departure": 22,
+      "old_min_price": "",
+      "new_min_price": 5689.0,
+      "min_drop_pct": -0.84,
+      "p10_drop_pct": 0.1,
+      "median_drop_pct": -5.58,
+      "hotel_count": 25,
+      "hotel_delta": 7,
+      "hot_score": 0
     }
   ]
 }
