@@ -1,8 +1,256 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Linda Resort (Side)",
+      "duration_bucket": "",
+      "old_price": 9770.0,
+      "new_price": 7220.0,
+      "price_change": -2550.0,
+      "price_change_pct": -26.10030706243603,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-16T08:10:08.938747+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Linda Resort (Side)_2026-12-16_08-09_-26.1"
+    },
+    {
+      "hotel_name": "Side Moon Palace",
+      "duration_bucket": "",
+      "old_price": 9342.0,
+      "new_price": 7192.0,
+      "price_change": -2150.0,
+      "price_change_pct": -23.01434382359238,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-16T08:10:08.938778+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Moon Palace_2026-12-16_08-09_-23.0"
+    },
+    {
+      "hotel_name": "Port River & Spa",
+      "duration_bucket": "",
+      "old_price": 9205.0,
+      "new_price": 6338.0,
+      "price_change": -2867.0,
+      "price_change_pct": -31.146116241173278,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-16T08:10:08.938787+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Port River & Spa_2026-12-16_08-09_-31.1"
+    },
+    {
+      "hotel_name": "Ramada Plaza Antalya",
+      "duration_bucket": "",
+      "old_price": 12163.0,
+      "new_price": 9041.0,
+      "price_change": -3122.0,
+      "price_change_pct": -25.668009537120778,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938810+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Plaza Antalya_2026-12-16_08-09_comeback_25.7"
+    },
+    {
+      "hotel_name": "Paloma Oceana Resort (ex Paloma Beach)",
+      "duration_bucket": "",
+      "old_price": 13155.0,
+      "new_price": 9852.0,
+      "price_change": -3303.0,
+      "price_change_pct": -25.108323831242874,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938819+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Paloma Oceana Resort (ex Paloma Beach)_2026-12-16_08-09_comeback_25.1"
+    },
+    {
+      "hotel_name": "Ramada Resort Lara",
+      "duration_bucket": "",
+      "old_price": 10713.0,
+      "new_price": 8262.0,
+      "price_change": -2451.0,
+      "price_change_pct": -22.878745449453934,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938827+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Resort Lara_2026-12-16_08-09_comeback_22.9"
+    },
+    {
+      "hotel_name": "Side Royal Palace",
+      "duration_bucket": "",
+      "old_price": 12483.0,
+      "new_price": 9972.0,
+      "price_change": -2511.0,
+      "price_change_pct": -20.115356885364093,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938834+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Palace_2026-12-16_08-09_comeback_20.1"
+    },
+    {
+      "hotel_name": "Side Royal Style (ex. Side Royal Luxury)",
+      "duration_bucket": "",
+      "old_price": 12371.0,
+      "new_price": 9858.0,
+      "price_change": -2513.0,
+      "price_change_pct": -20.313636731064584,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938843+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Style (ex. Side Royal Luxury)_2026-12-16_08-09_comeback_20.3"
+    },
+    {
+      "hotel_name": "Porto Bello",
+      "duration_bucket": "",
+      "old_price": 12642.0,
+      "new_price": 8770.0,
+      "price_change": -3872.0,
+      "price_change_pct": -30.6280651795602,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938855+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Porto Bello_2026-12-16_08-09_comeback_30.6"
+    },
+    {
+      "hotel_name": "Akka Alinda",
+      "duration_bucket": "",
+      "old_price": 12211.0,
+      "new_price": 8761.0,
+      "price_change": -3450.0,
+      "price_change_pct": -28.253214314961923,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938866+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Akka Alinda_2026-12-16_08-09_comeback_28.3"
+    },
+    {
+      "hotel_name": "Limak Lara De Luxe",
+      "duration_bucket": "",
+      "old_price": 14284.0,
+      "new_price": 8665.0,
+      "price_change": -5619.0,
+      "price_change_pct": -39.33772052646318,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938874+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Lara De Luxe_2026-12-16_08-09_comeback_39.3"
+    },
+    {
+      "hotel_name": "Korumar Deluxe",
+      "duration_bucket": "",
+      "old_price": 14170.0,
+      "new_price": 9390.0,
+      "price_change": -4780.0,
+      "price_change_pct": -33.733239237826396,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938882+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Korumar Deluxe_2026-12-16_08-09_comeback_33.7"
+    },
+    {
+      "hotel_name": "Kamelya Selin",
+      "duration_bucket": "",
+      "old_price": 12201.0,
+      "new_price": 8915.0,
+      "price_change": -3286.0,
+      "price_change_pct": -26.932218670600772,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938889+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kamelya Selin_2026-12-16_08-09_comeback_26.9"
+    },
+    {
+      "hotel_name": "Innvista Belek (ex. Vera Verde)",
+      "duration_bucket": "",
+      "old_price": 12235.0,
+      "new_price": 9413.0,
+      "price_change": -2822.0,
+      "price_change_pct": -23.06497752349816,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938911+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Innvista Belek (ex. Vera Verde)_2026-12-16_08-09_comeback_23.1"
+    },
+    {
+      "hotel_name": "Club Sera",
+      "duration_bucket": "",
+      "old_price": 14276.0,
+      "new_price": 9307.0,
+      "price_change": -4969.0,
+      "price_change_pct": -34.80666853460353,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938918+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Club Sera_2026-12-16_08-09_comeback_34.8"
+    },
+    {
+      "hotel_name": "Aydinbey Queens Palace & Spa",
+      "duration_bucket": "",
+      "old_price": 11597.0,
+      "new_price": 9472.0,
+      "price_change": -2125.0,
+      "price_change_pct": -18.32370440631198,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938925+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aydinbey Queens Palace & Spa_2026-12-16_08-09_comeback_18.3"
+    },
+    {
+      "hotel_name": "Aydinbey Kings Palace",
+      "duration_bucket": "",
+      "old_price": 13862.0,
+      "new_price": 9342.0,
+      "price_change": -4520.0,
+      "price_change_pct": -32.607127398643776,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938932+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aydinbey Kings Palace_2026-12-16_08-09_comeback_32.6"
+    },
+    {
+      "hotel_name": "Aska Lara Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 10444.0,
+      "new_price": 8216.0,
+      "price_change": -2228.0,
+      "price_change_pct": -21.332822673305245,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938939+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Lara Resort & Spa_2026-12-16_08-09_comeback_21.3"
+    },
+    {
+      "hotel_name": "Orange County Belek",
+      "duration_bucket": "",
+      "old_price": 11184.0,
+      "new_price": 7630.0,
+      "price_change": -3554.0,
+      "price_change_pct": -31.77753934191702,
+      "timestamp": "2026-12-16 08:09:37.678837+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-16T08:10:08.938946+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange County Belek_2026-12-16_08-09_comeback_31.8"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2026-12-15T16:55:29.495650+00:00",
+    "last_processed_run": "2026-12-16T08:09:37.678837+00:00",
     "premium_state": {
       "Adalya Elite Lara": {
         "history_max": 15949.0,
@@ -81,8 +329,8 @@
         "premium_peak": null
       },
       "Limak Limra": {
-        "history_max": 11511.0,
-        "premium_peak": 11511.0
+        "history_max": 13678.0,
+        "premium_peak": 13678.0
       },
       "Limak Lara De Luxe": {
         "history_max": 14284.0,
@@ -307,6 +555,82 @@
       "Innvista Belek (ex. Vera Verde)": {
         "history_max": 12235.0,
         "premium_peak": 12235.0
+      },
+      "The Land Of Legends Nickelodeon": {
+        "history_max": 17726.0,
+        "premium_peak": 17726.0
+      },
+      "Voyage Kundu": {
+        "history_max": 19040.0,
+        "premium_peak": 19040.0
+      },
+      "Voyage Belek Golf & Spa": {
+        "history_max": 18532.0,
+        "premium_peak": 18532.0
+      },
+      "Side Star Park": {
+        "history_max": 15376.0,
+        "premium_peak": 15376.0
+      },
+      "Sirene Belek": {
+        "history_max": 18132.0,
+        "premium_peak": 18132.0
+      },
+      "Sural Resort": {
+        "history_max": 9644.0,
+        "premium_peak": null
+      },
+      "Viking Star": {
+        "history_max": 9440.0,
+        "premium_peak": null
+      },
+      "Acanthus & Cennet Barut Collection": {
+        "history_max": 15131.0,
+        "premium_peak": 15131.0
+      },
+      "Kempinski The Dome Belek": {
+        "history_max": 18941.0,
+        "premium_peak": 18941.0
+      },
+      "Kaya Signature Belek": {
+        "history_max": 19117.0,
+        "premium_peak": 19117.0
+      },
+      "IC Santai Family Resort (Belek)": {
+        "history_max": 10536.0,
+        "premium_peak": 10536.0
+      },
+      "Gloria Verde Resort": {
+        "history_max": 18660.0,
+        "premium_peak": 18660.0
+      },
+      "Ela Excellence Resort (ex. Ela Quality Resort)": {
+        "history_max": 19328.0,
+        "premium_peak": 19328.0
+      },
+      "Crystal De Luxe Comfort Collection": {
+        "history_max": 8404.0,
+        "premium_peak": null
+      },
+      "Korumar Ephesus Beach": {
+        "history_max": 12772.0,
+        "premium_peak": 12772.0
+      },
+      "Barut Hemera": {
+        "history_max": 14680.0,
+        "premium_peak": 14680.0
+      },
+      "Mardan Palace": {
+        "history_max": 18041.0,
+        "premium_peak": 18041.0
+      },
+      "Orange Palace": {
+        "history_max": 9307.0,
+        "premium_peak": null
+      },
+      "Mirage Park Resort": {
+        "history_max": 13017.0,
+        "premium_peak": 13017.0
       }
     }
   }

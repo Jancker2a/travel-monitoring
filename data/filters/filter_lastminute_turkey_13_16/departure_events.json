@@ -99,6 +99,26 @@
       "hotel_count": 23,
       "hotel_delta": 6,
       "hot_score": 48
+    },
+    {
+      "event_time": "2026-12-16T08:11:04+0000",
+      "departure_key": "turcja|side|2026-12-19|2027-01-02|14|Kraków|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "turcja",
+      "region": "side",
+      "departure_date": "2026-12-19",
+      "return_date": "2027-01-02",
+      "nights": 14,
+      "days_to_departure": 3,
+      "old_min_price": "",
+      "new_min_price": 10588.0,
+      "min_drop_pct": -7.24,
+      "p10_drop_pct": -3.32,
+      "median_drop_pct": -7.75,
+      "hotel_count": 15,
+      "hotel_delta": -1,
+      "hot_score": 58
     }
   ]
 }

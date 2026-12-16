@@ -52,13 +52,52 @@
       "created_at": "2026-12-15T16:49:50.454539+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Novus City Hotel_2026-12-15_16-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Breeze Boutique Athens",
+      "duration_bucket": "",
+      "old_price": 2761.0,
+      "new_price": 3519.0,
+      "price_change": 758.0,
+      "price_change_pct": 27.453821079319084,
+      "timestamp": "2026-12-16 08:05:12.048221+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-16T08:05:22.997634+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Breeze Boutique Athens_2026-12-16_08-05_+27.5"
+    },
+    {
+      "hotel_name": "Athens Tiare By Mage Hotels",
+      "duration_bucket": "",
+      "old_price": 3434.0,
+      "new_price": 3434.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-16 08:05:12.048221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-16T08:05:22.997666+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens Tiare By Mage Hotels_2026-12-16_08-05_zone_out_gone"
+    },
+    {
+      "hotel_name": "Candia Hotel",
+      "duration_bucket": "",
+      "old_price": 2339.0,
+      "new_price": 2339.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-16 08:05:12.048221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-16T08:05:22.997674+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Candia Hotel_2026-12-16_08-05_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-15T16:49:35.179864+00:00",
+    "last_processed_run": "2026-12-16T08:05:12.048221+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
-        "history_max": 3422.0,
+        "history_max": 3460.0,
         "premium_peak": null
       },
       "Boss Boutique Hotel Athens": {
@@ -66,7 +105,7 @@
         "premium_peak": null
       },
       "Breeze Boutique Athens": {
-        "history_max": 3499.0,
+        "history_max": 3519.0,
         "premium_peak": null
       },
       "Candia Hotel": {
