@@ -286,10 +286,62 @@
       "created_at": "2026-12-17T07:19:39.526605+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Amarina Queen Resort_2026-12-17_07-18_+8.1"
+    },
+    {
+      "hotel_name": "IL Mercato Splash Aqua Park",
+      "duration_bucket": "",
+      "old_price": 9950.0,
+      "new_price": 10250.0,
+      "price_change": 300.0,
+      "price_change_pct": 3.015075376884422,
+      "timestamp": "2026-12-17 14:29:23.838898+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:30:56.263025+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "IL Mercato Splash Aqua Park_2026-12-17_14-29_zone_out_+3.0"
+    },
+    {
+      "hotel_name": "Lazuli (Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 9857.0,
+      "new_price": 11057.0,
+      "price_change": 1200.0,
+      "price_change_pct": 12.174089479557674,
+      "timestamp": "2026-12-17 14:29:23.838898+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:30:56.263068+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lazuli (Marsa Alam)_2026-12-17_14-29_zone_out_+12.2"
+    },
+    {
+      "hotel_name": "Shams Safaga",
+      "duration_bucket": "",
+      "old_price": 9753.0,
+      "new_price": 12348.0,
+      "price_change": 2595.0,
+      "price_change_pct": 26.607197785296833,
+      "timestamp": "2026-12-17 14:29:23.838898+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:30:56.263090+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Shams Safaga_2026-12-17_14-29_zone_out_+26.6"
+    },
+    {
+      "hotel_name": "Serenity Alpha Beach (ex. Serenity Makadi Beach)",
+      "duration_bucket": "",
+      "old_price": 12631.0,
+      "new_price": 9907.0,
+      "price_change": -2724.0,
+      "price_change_pct": -21.565988441136884,
+      "timestamp": "2026-12-17 14:29:23.838898+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:30:56.263127+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Alpha Beach (ex. Serenity Makadi Beach)_2026-12-17_14-29_comeback_21.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T07:18:56.862149+00:00",
+    "last_processed_run": "2026-12-17T14:29:23.838898+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 10505.0,
@@ -460,16 +512,16 @@
         "premium_peak": 19090.0
       },
       "Sunrise Alora Aqua Park Resort": {
-        "history_max": 12477.0,
-        "premium_peak": 12477.0
+        "history_max": 14201.0,
+        "premium_peak": 14201.0
       },
       "Sunrise Anjum Resort": {
         "history_max": 18133.0,
         "premium_peak": 18133.0
       },
       "Sunrise Holidays Resort": {
-        "history_max": 16816.0,
-        "premium_peak": 16816.0
+        "history_max": 18657.0,
+        "premium_peak": 18657.0
       },
       "Sunrise Select Garden Beach Resort & Spa": {
         "history_max": 16057.0,
@@ -636,8 +688,8 @@
         "premium_peak": 14838.0
       },
       "Baron Resort (Sharm El Sheikh)": {
-        "history_max": 17517.0,
-        "premium_peak": 17517.0
+        "history_max": 17705.0,
+        "premium_peak": 17705.0
       },
       "Dreams Beach (Marsa Alam)": {
         "history_max": 12628.0,
@@ -816,8 +868,8 @@
         "premium_peak": 16610.0
       },
       "Lazuli (Marsa Alam)": {
-        "history_max": 9857.0,
-        "premium_peak": null
+        "history_max": 11057.0,
+        "premium_peak": 11057.0
       },
       "Movenpick Resort El Quseir": {
         "history_max": 18797.0,
@@ -832,8 +884,8 @@
         "premium_peak": 17847.0
       },
       "Coral Sea Sensatori (ex Coral Sea Imperial)": {
-        "history_max": 11462.0,
-        "premium_peak": 11462.0
+        "history_max": 11762.0,
+        "premium_peak": 11762.0
       },
       "El Malikia Resort Abu Dabbab (ex.Sol Y Mar)": {
         "history_max": 12777.0,
@@ -852,8 +904,8 @@
         "premium_peak": 17114.0
       },
       "Concorde El Salam Sport": {
-        "history_max": 12754.0,
-        "premium_peak": 12754.0
+        "history_max": 13054.0,
+        "premium_peak": 13054.0
       },
       "Pickalbatros Royal Grand Resort Sharm": {
         "history_max": 19883.0,
@@ -872,8 +924,8 @@
         "premium_peak": 14932.0
       },
       "Jaz Solaya Resort (ex Sol Y Mar Solaya)": {
-        "history_max": 16257.0,
-        "premium_peak": 16257.0
+        "history_max": 17015.0,
+        "premium_peak": 17015.0
       },
       "Monte Carlo Resort Spa": {
         "history_max": 18953.0,
@@ -900,8 +952,8 @@
         "premium_peak": 18773.0
       },
       "Titanic Palace Resort": {
-        "history_max": 11588.0,
-        "premium_peak": 11588.0
+        "history_max": 12118.0,
+        "premium_peak": 12118.0
       },
       "Titanic Pearl": {
         "history_max": 10845.0,
@@ -958,6 +1010,10 @@
       "Jaz Makadina": {
         "history_max": 19833.0,
         "premium_peak": 19833.0
+      },
+      "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
+        "history_max": 14895.0,
+        "premium_peak": 14895.0
       }
     }
   }

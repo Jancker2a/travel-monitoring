@@ -1027,10 +1027,114 @@
       "created_at": "2026-12-17T07:18:56.123090+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Rehana Royal Beach Resort & Spa_2026-12-17_07-17_zone_out_gone"
+    },
+    {
+      "hotel_name": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)",
+      "duration_bucket": "",
+      "old_price": 4632.0,
+      "new_price": 3069.0,
+      "price_change": -1563.0,
+      "price_change_pct": -33.74352331606217,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:14.608207+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)_2026-12-17_14-24_-33.7"
+    },
+    {
+      "hotel_name": "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)",
+      "duration_bucket": "",
+      "old_price": 7557.0,
+      "new_price": 6757.0,
+      "price_change": -800.0,
+      "price_change_pct": -10.586211459573905,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:14.608254+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)_2026-12-17_14-24_-10.6"
+    },
+    {
+      "hotel_name": "Sun Resort & Aqua Park Sharm El Sheikh",
+      "duration_bucket": "",
+      "old_price": 5911.0,
+      "new_price": 5193.0,
+      "price_change": -718.0,
+      "price_change_pct": -12.146844865504992,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:14.608293+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sun Resort & Aqua Park Sharm El Sheikh_2026-12-17_14-24_-12.1"
+    },
+    {
+      "hotel_name": "Edge By Rotana Sea Beach",
+      "duration_bucket": "",
+      "old_price": 6869.0,
+      "new_price": 6187.0,
+      "price_change": -682.0,
+      "price_change_pct": -9.928665016741883,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:14.608334+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Edge By Rotana Sea Beach_2026-12-17_14-24_-9.9"
+    },
+    {
+      "hotel_name": "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)",
+      "duration_bucket": "",
+      "old_price": 4901.0,
+      "new_price": 3429.0,
+      "price_change": -1472.0,
+      "price_change_pct": -30.034686798612526,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:14.608364+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)_2026-12-17_14-24_-30.0"
+    },
+    {
+      "hotel_name": "Grand Oasis Resort",
+      "duration_bucket": "",
+      "old_price": 7140.0,
+      "new_price": 7788.0,
+      "price_change": 648.0,
+      "price_change_pct": 9.07563025210084,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T14:26:14.608388+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Oasis Resort_2026-12-17_14-24_+9.1"
+    },
+    {
+      "hotel_name": "Domina Coral Bay Aquamarine",
+      "duration_bucket": "",
+      "old_price": 7296.0,
+      "new_price": 7296.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:26:14.608457+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Domina Coral Bay Aquamarine_2026-12-17_14-24_zone_out_gone"
+    },
+    {
+      "hotel_name": "Pickalbatros Portofino Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 9299.0,
+      "new_price": 9299.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-17 14:24:43.751510+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:26:14.608481+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Portofino Marsa Alam_2026-12-17_14-24_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T07:17:45.192515+00:00",
+    "last_processed_run": "2026-12-17T14:24:43.751510+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 4994.0,
@@ -1073,7 +1177,7 @@
         "premium_peak": null
       },
       "Pickalbatros Jungle Aqua Park Resort Neverland": {
-        "history_max": 5813.0,
+        "history_max": 5886.0,
         "premium_peak": null
       },
       "Pharaoh Azur Resort (ex Sonesta Pharaoh Beach Resort)": {
@@ -1441,7 +1545,7 @@
         "premium_peak": null
       },
       "Tamra Beach Sharm": {
-        "history_max": 7645.0,
+        "history_max": 7760.0,
         "premium_peak": null
       },
       "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)": {
@@ -1517,7 +1621,7 @@
         "premium_peak": null
       },
       "Three Corners Sunny Beach": {
-        "history_max": 6180.0,
+        "history_max": 6226.0,
         "premium_peak": null
       },
       "Xperience St. George Homestay": {
@@ -1525,7 +1629,7 @@
         "premium_peak": null
       },
       "Xperience Sea Breeze Resort": {
-        "history_max": 7386.0,
+        "history_max": 7483.0,
         "premium_peak": null
       },
       "Xperience Kiroseiz Premier": {
@@ -2005,7 +2109,7 @@
         "premium_peak": null
       },
       "Arabella Azur": {
-        "history_max": 7413.0,
+        "history_max": 7473.0,
         "premium_peak": null
       },
       "Dreams Vacation Sharm Resort": {
@@ -2101,7 +2205,7 @@
         "premium_peak": null
       },
       "Golf Villas And Suites Sharm": {
-        "history_max": 8075.0,
+        "history_max": 8228.0,
         "premium_peak": null
       },
       "Aladdin Beach Resort": {
@@ -2141,7 +2245,7 @@
         "premium_peak": null
       },
       "Club Reef (Sharm El Sheikh)": {
-        "history_max": 8757.0,
+        "history_max": 8924.0,
         "premium_peak": null
       },
       "Fort Arabesque Resort Spa & Villas": {

@@ -351,10 +351,101 @@
       "created_at": "2026-12-17T01:00:00.340291+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Serenity Alma Heights Ross Park Collection_2026-12-17_00-59_zone_out_+14.8"
+    },
+    {
+      "hotel_name": "Retac Qunay Dahab Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 10593.0,
+      "new_price": 11541.0,
+      "price_change": 948.0,
+      "price_change_pct": 8.949306145567828,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T14:27:24.165890+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Retac Qunay Dahab Resort & Spa_2026-12-17_14-26_+8.9"
+    },
+    {
+      "hotel_name": "Palm Royale Soma Bay",
+      "duration_bucket": "",
+      "old_price": 9664.0,
+      "new_price": 8828.0,
+      "price_change": -836.0,
+      "price_change_pct": -8.650662251655628,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:27:24.165958+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Palm Royale Soma Bay_2026-12-17_14-26_-8.7"
+    },
+    {
+      "hotel_name": "Steigenberger Ras Soma",
+      "duration_bucket": "",
+      "old_price": 11977.0,
+      "new_price": 12827.0,
+      "price_change": 850.0,
+      "price_change_pct": 7.096935793604409,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:27:24.166016+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Ras Soma_2026-12-17_14-26_zone_out_+7.1"
+    },
+    {
+      "hotel_name": "Xanadu Club Makadi Bay",
+      "duration_bucket": "",
+      "old_price": 11970.0,
+      "new_price": 12084.0,
+      "price_change": 114.0,
+      "price_change_pct": 0.9523809523809524,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:27:24.166043+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xanadu Club Makadi Bay_2026-12-17_14-26_zone_out_+1.0"
+    },
+    {
+      "hotel_name": "Royal Regency Club",
+      "duration_bucket": "",
+      "old_price": 14821.0,
+      "new_price": 11980.0,
+      "price_change": -2841.0,
+      "price_change_pct": -19.168747048107416,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:27:24.166094+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Regency Club_2026-12-17_14-26_comeback_19.2"
+    },
+    {
+      "hotel_name": "Iberotel Makadi Beach",
+      "duration_bucket": "",
+      "old_price": 13126.0,
+      "new_price": 11460.0,
+      "price_change": -1666.0,
+      "price_change_pct": -12.692366295901264,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:27:24.166125+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Iberotel Makadi Beach_2026-12-17_14-26_comeback_12.7"
+    },
+    {
+      "hotel_name": "Coral Sea Holiday Resort",
+      "duration_bucket": "",
+      "old_price": 14892.0,
+      "new_price": 11928.0,
+      "price_change": -2964.0,
+      "price_change_pct": -19.90330378726833,
+      "timestamp": "2026-12-17 14:26:19.962273+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:27:24.166152+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sea Holiday Resort_2026-12-17_14-26_comeback_19.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T00:59:15.090773+00:00",
+    "last_processed_run": "2026-12-17T14:26:19.962273+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9067.0,
@@ -421,7 +512,7 @@
         "premium_peak": 16317.0
       },
       "Shams Alam Beach Resort": {
-        "history_max": 8837.0,
+        "history_max": 9007.0,
         "premium_peak": null
       },
       "Lazuli (Marsa Alam)": {
@@ -477,7 +568,7 @@
         "premium_peak": null
       },
       "Jaz Mirabel Beach": {
-        "history_max": 8877.0,
+        "history_max": 9277.0,
         "premium_peak": null
       },
       "Jaz Almaza Blu": {
@@ -525,8 +616,8 @@
         "premium_peak": 15193.0
       },
       "Steigenberger Ras Soma": {
-        "history_max": 12276.0,
-        "premium_peak": 12276.0
+        "history_max": 12827.0,
+        "premium_peak": 12827.0
       },
       "Jaz Elite Maraya": {
         "history_max": 13585.0,
@@ -613,7 +704,7 @@
         "premium_peak": 15037.0
       },
       "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
-        "history_max": 9129.0,
+        "history_max": 9457.0,
         "premium_peak": null
       },
       "Pickalbatros Palace Resort": {
@@ -701,7 +792,7 @@
         "premium_peak": 15867.0
       },
       "Retac Qunay Dahab Resort & Spa": {
-        "history_max": 10593.0,
+        "history_max": 11541.0,
         "premium_peak": null
       },
       "Rewaya Majestic Resort": {
@@ -845,7 +936,7 @@
         "premium_peak": 14517.0
       },
       "Jaz Elite Negma": {
-        "history_max": 11464.0,
+        "history_max": 11721.0,
         "premium_peak": null
       },
       "Jasmine Palace": {
@@ -913,7 +1004,7 @@
         "premium_peak": null
       },
       "Concorde Moreen Beach Resort & Spa": {
-        "history_max": 7789.0,
+        "history_max": 8116.0,
         "premium_peak": null
       },
       "Three Corners Fayrouz Plaza Beach Resort": {
@@ -981,7 +1072,7 @@
         "premium_peak": null
       },
       "Albatros Sea World Resort Marsa Alam": {
-        "history_max": 8913.0,
+        "history_max": 9025.0,
         "premium_peak": null
       },
       "Xperience Kiroseiz Parkland": {
@@ -997,15 +1088,15 @@
         "premium_peak": null
       },
       "Xanadu Makadi Bay": {
-        "history_max": 12357.0,
-        "premium_peak": 12357.0
+        "history_max": 12387.0,
+        "premium_peak": 12387.0
       },
       "Amarina Jannah Heights Resort & Aqua Park": {
         "history_max": 7645.0,
         "premium_peak": null
       },
       "Amarina Jannah Resort Aquapark": {
-        "history_max": 7654.0,
+        "history_max": 7981.0,
         "premium_peak": null
       },
       "Xanadu Club Makadi Bay": {
@@ -1109,7 +1200,7 @@
         "premium_peak": 13503.0
       },
       "Fantazia Resort": {
-        "history_max": 8807.0,
+        "history_max": 9135.0,
         "premium_peak": null
       },
       "Sunrise Diamond Beach Resort Grand Select": {
@@ -1226,6 +1317,10 @@
       },
       "Pearl Resorts Akassia Beach (ex. Sentido Akassia Beach)": {
         "history_max": 10484.0,
+        "premium_peak": null
+      },
+      "Caribbean World Soma Bay": {
+        "history_max": 11397.0,
         "premium_peak": null
       }
     }

@@ -260,10 +260,62 @@
       "created_at": "2026-12-17T01:03:28.481725+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Trendy Aspendos Beach_2026-12-17_01-02_comeback_17.8"
+    },
+    {
+      "hotel_name": "Innvista Belek (ex. Vera Verde)",
+      "duration_bucket": "",
+      "old_price": 9413.0,
+      "new_price": 8399.0,
+      "price_change": -1014.0,
+      "price_change_pct": -10.772336130882822,
+      "timestamp": "2026-12-17 14:31:32.234827+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:32:26.935325+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Innvista Belek (ex. Vera Verde)_2026-12-17_14-31_-10.8"
+    },
+    {
+      "hotel_name": "Aska Lara Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 8216.0,
+      "new_price": 8994.0,
+      "price_change": 778.0,
+      "price_change_pct": 9.469328140214216,
+      "timestamp": "2026-12-17 14:31:32.234827+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T14:32:26.935356+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Lara Resort & Spa_2026-12-17_14-31_+9.5"
+    },
+    {
+      "hotel_name": "Club Sera",
+      "duration_bucket": "",
+      "old_price": 9307.0,
+      "new_price": 16861.0,
+      "price_change": 7554.0,
+      "price_change_pct": 81.16471473084775,
+      "timestamp": "2026-12-17 14:31:32.234827+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:32:26.935381+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Club Sera_2026-12-17_14-31_zone_out_+81.2"
+    },
+    {
+      "hotel_name": "Diamond De Luxe ( Colakli)",
+      "duration_bucket": "",
+      "old_price": 13634.0,
+      "new_price": 9813.0,
+      "price_change": -3821.0,
+      "price_change_pct": -28.025524424233534,
+      "timestamp": "2026-12-17 14:31:32.234827+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:32:26.935409+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Diamond De Luxe ( Colakli)_2026-12-17_14-31_comeback_28.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T07:20:34.603668+00:00",
+    "last_processed_run": "2026-12-17T14:31:32.234827+00:00",
     "premium_state": {
       "Adalya Elite Lara": {
         "history_max": 15949.0,
@@ -506,8 +558,8 @@
         "premium_peak": 10444.0
       },
       "Club Sera": {
-        "history_max": 14276.0,
-        "premium_peak": 14276.0
+        "history_max": 16861.0,
+        "premium_peak": 16861.0
       },
       "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)": {
         "history_max": 18467.0,
@@ -598,8 +650,8 @@
         "premium_peak": null
       },
       "Acanthus & Cennet Barut Collection": {
-        "history_max": 15131.0,
-        "premium_peak": 15131.0
+        "history_max": 15141.0,
+        "premium_peak": 15141.0
       },
       "Kempinski The Dome Belek": {
         "history_max": 18941.0,
@@ -618,16 +670,16 @@
         "premium_peak": 18660.0
       },
       "Ela Excellence Resort (ex. Ela Quality Resort)": {
-        "history_max": 19328.0,
-        "premium_peak": 19328.0
+        "history_max": 19901.0,
+        "premium_peak": 19901.0
       },
       "Crystal De Luxe Comfort Collection": {
         "history_max": 8404.0,
         "premium_peak": null
       },
       "Korumar Ephesus Beach": {
-        "history_max": 12961.0,
-        "premium_peak": 12961.0
+        "history_max": 12971.0,
+        "premium_peak": 12971.0
       },
       "Barut Hemera": {
         "history_max": 14680.0,
@@ -648,6 +700,14 @@
       "Limak Arcadia Sport Resort": {
         "history_max": 15663.0,
         "premium_peak": 15663.0
+      },
+      "Bayou Lara": {
+        "history_max": 19468.0,
+        "premium_peak": 19468.0
+      },
+      "Seven Seas Life": {
+        "history_max": 14514.0,
+        "premium_peak": 14514.0
       }
     }
   }

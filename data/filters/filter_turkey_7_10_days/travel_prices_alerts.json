@@ -1131,10 +1131,114 @@
       "created_at": "2026-12-17T07:22:03.766291+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Port Side Resort_2026-12-17_07-20_+12.7"
+    },
+    {
+      "hotel_name": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)",
+      "duration_bucket": "",
+      "old_price": 7508.0,
+      "new_price": 6807.0,
+      "price_change": -701.0,
+      "price_change_pct": -9.336707511987214,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:32:54.411768+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)_2026-12-17_14-31_-9.3"
+    },
+    {
+      "hotel_name": "Baia Lara",
+      "duration_bucket": "",
+      "old_price": 8213.0,
+      "new_price": 6977.0,
+      "price_change": -1236.0,
+      "price_change_pct": -15.049312066236453,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:32:54.411812+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Baia Lara_2026-12-17_14-31_-15.0"
+    },
+    {
+      "hotel_name": "Alba Queen",
+      "duration_bucket": "",
+      "old_price": 6491.0,
+      "new_price": 7792.0,
+      "price_change": 1301.0,
+      "price_change_pct": 20.04313665074719,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T14:32:54.411840+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Alba Queen_2026-12-17_14-31_+20.0"
+    },
+    {
+      "hotel_name": "Porto Bello",
+      "duration_bucket": "",
+      "old_price": 5969.0,
+      "new_price": 5418.0,
+      "price_change": -551.0,
+      "price_change_pct": -9.231026972692243,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:32:54.411861+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Porto Bello_2026-12-17_14-31_-9.2"
+    },
+    {
+      "hotel_name": "Sealife Family Resort",
+      "duration_bucket": "",
+      "old_price": 5791.0,
+      "new_price": 5237.0,
+      "price_change": -554.0,
+      "price_change_pct": -9.566568813676394,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:32:54.411883+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sealife Family Resort_2026-12-17_14-31_-9.6"
+    },
+    {
+      "hotel_name": "Gloria Verde Resort",
+      "duration_bucket": "",
+      "old_price": 10311.0,
+      "new_price": 9302.0,
+      "price_change": -1009.0,
+      "price_change_pct": -9.785665793812433,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:32:54.411938+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gloria Verde Resort_2026-12-17_14-31_comeback_9.8"
+    },
+    {
+      "hotel_name": "Kaya Signature Belek",
+      "duration_bucket": "",
+      "old_price": 10992.0,
+      "new_price": 9488.0,
+      "price_change": -1504.0,
+      "price_change_pct": -13.682678311499272,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:32:54.411961+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kaya Signature Belek_2026-12-17_14-31_comeback_13.7"
+    },
+    {
+      "hotel_name": "Delphin Imperial Lara",
+      "duration_bucket": "",
+      "old_price": 10394.0,
+      "new_price": 9158.0,
+      "price_change": -1236.0,
+      "price_change_pct": -11.89147585145276,
+      "timestamp": "2026-12-17 14:31:43.448716+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T14:32:54.411981+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Delphin Imperial Lara_2026-12-17_14-31_comeback_11.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T07:20:34.163844+00:00",
+    "last_processed_run": "2026-12-17T14:31:43.448716+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10338.0,
@@ -1205,7 +1309,7 @@
         "premium_peak": null
       },
       "Side Prenses": {
-        "history_max": 9513.0,
+        "history_max": 9527.0,
         "premium_peak": null
       },
       "Linda Resort (Side)": {
@@ -1221,28 +1325,28 @@
         "premium_peak": null
       },
       "Hagia Sofia Mansions Curio by Hilton (ex. Yesil Ev)": {
-        "history_max": 14315.0,
-        "premium_peak": 14315.0
+        "history_max": 14329.0,
+        "premium_peak": 14329.0
       },
       "Hilton Istanbul Bakirkoy": {
-        "history_max": 11697.0,
-        "premium_peak": 11697.0
+        "history_max": 11711.0,
+        "premium_peak": 11711.0
       },
       "Spice": {
         "history_max": 7426.0,
         "premium_peak": null
       },
       "Hilton Istanbul Bomonti": {
-        "history_max": 11836.0,
-        "premium_peak": 11836.0
+        "history_max": 11849.0,
+        "premium_peak": 11849.0
       },
       "Hilton Istanbul Bosphorus": {
-        "history_max": 14345.0,
-        "premium_peak": 14345.0
+        "history_max": 14359.0,
+        "premium_peak": 14359.0
       },
       "Sofitel Istanbul Taksim": {
-        "history_max": 16263.0,
-        "premium_peak": 16263.0
+        "history_max": 16277.0,
+        "premium_peak": 16277.0
       },
       "Hilton Istanbul Kozyatagi": {
         "history_max": 12199.0,
@@ -1393,7 +1497,7 @@
         "premium_peak": null
       },
       "Yenisehir Palas": {
-        "history_max": 8621.0,
+        "history_max": 8635.0,
         "premium_peak": null
       },
       "Melas Istanbul": {
@@ -1469,8 +1573,8 @@
         "premium_peak": null
       },
       "Wyndham Grand Kalamis Marina": {
-        "history_max": 15336.0,
-        "premium_peak": 15336.0
+        "history_max": 15357.0,
+        "premium_peak": 15357.0
       },
       "Crowne Plaza Istanbul Old City": {
         "history_max": 8206.0,
@@ -1489,11 +1593,11 @@
         "premium_peak": null
       },
       "Conrad Istanbul Bosphorus": {
-        "history_max": 14485.0,
-        "premium_peak": 14485.0
+        "history_max": 14499.0,
+        "premium_peak": 14499.0
       },
       "Alba Queen": {
-        "history_max": 6629.0,
+        "history_max": 7792.0,
         "premium_peak": null
       },
       "Concorde Deluxe Resort": {
@@ -1513,7 +1617,7 @@
         "premium_peak": null
       },
       "Cher and Spa Istanbul": {
-        "history_max": 8192.0,
+        "history_max": 8206.0,
         "premium_peak": null
       },
       "Grand Okan": {
@@ -1565,8 +1669,8 @@
         "premium_peak": null
       },
       "Barcelo Istanbul": {
-        "history_max": 11378.0,
-        "premium_peak": 11378.0
+        "history_max": 11392.0,
+        "premium_peak": 11392.0
       },
       "Viking Star": {
         "history_max": 7312.0,
@@ -1589,8 +1693,8 @@
         "premium_peak": null
       },
       "Titanic Luxury Collection Belek": {
-        "history_max": 17941.0,
-        "premium_peak": 17941.0
+        "history_max": 19955.0,
+        "premium_peak": 19955.0
       },
       "Swandor Topkapi Palace (ex WOW)": {
         "history_max": 7508.0,
@@ -1673,8 +1777,8 @@
         "premium_peak": 11387.0
       },
       "Dosso Dossi Down Town": {
-        "history_max": 13373.0,
-        "premium_peak": 13373.0
+        "history_max": 17247.0,
+        "premium_peak": 17247.0
       },
       "Delphin Imperial Lara": {
         "history_max": 10394.0,
@@ -1685,8 +1789,8 @@
         "premium_peak": null
       },
       "Ducale Lara": {
-        "history_max": 12211.0,
-        "premium_peak": 12211.0
+        "history_max": 12225.0,
+        "premium_peak": 12225.0
       },
       "The Sense Deluxe": {
         "history_max": 8624.0,
@@ -1719,6 +1823,10 @@
       "Maxx Royal (Belek)": {
         "history_max": 16270.0,
         "premium_peak": 16270.0
+      },
+      "Beach Club Doganay": {
+        "history_max": 5692.0,
+        "premium_peak": null
       }
     }
   }

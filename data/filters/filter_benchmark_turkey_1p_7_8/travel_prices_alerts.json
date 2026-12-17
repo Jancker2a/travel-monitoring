@@ -1417,10 +1417,88 @@
       "created_at": "2026-12-17T07:19:23.838250+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Kleopatra Atlas_2026-12-17_07-18_-11.5"
+    },
+    {
+      "hotel_name": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)",
+      "duration_bucket": "",
+      "old_price": 4210.0,
+      "new_price": 3788.0,
+      "price_change": -422.0,
+      "price_change_pct": -10.02375296912114,
+      "timestamp": "2026-12-17 14:26:14.087632+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:52.312517+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)_2026-12-17_14-26_-10.0"
+    },
+    {
+      "hotel_name": "Beach Club Doganay",
+      "duration_bucket": "",
+      "old_price": 3770.0,
+      "new_price": 2292.0,
+      "price_change": -1478.0,
+      "price_change_pct": -39.204244031830235,
+      "timestamp": "2026-12-17 14:26:14.087632+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:52.312574+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Club Doganay_2026-12-17_14-26_-39.2"
+    },
+    {
+      "hotel_name": "Gloria Verde Resort",
+      "duration_bucket": "",
+      "old_price": 6263.0,
+      "new_price": 5688.0,
+      "price_change": -575.0,
+      "price_change_pct": -9.180903720261856,
+      "timestamp": "2026-12-17 14:26:14.087632+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T14:26:52.312596+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gloria Verde Resort_2026-12-17_14-26_-9.2"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 3480.0,
+      "new_price": 3762.0,
+      "price_change": 282.0,
+      "price_change_pct": 8.103448275862068,
+      "timestamp": "2026-12-17 14:26:14.087632+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T14:26:52.312622+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-17_14-26_+8.1"
+    },
+    {
+      "hotel_name": "Justiniano Deluxe Resort",
+      "duration_bucket": "",
+      "old_price": 2767.0,
+      "new_price": 2767.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-17 14:26:14.087632+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:26:52.312665+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Justiniano Deluxe Resort_2026-12-17_14-26_zone_out_gone"
+    },
+    {
+      "hotel_name": "Port Side Resort",
+      "duration_bucket": "",
+      "old_price": 7334.0,
+      "new_price": 10379.0,
+      "price_change": 3045.0,
+      "price_change_pct": 41.51895282247068,
+      "timestamp": "2026-12-17 14:26:14.087632+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T14:26:52.312690+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Port Side Resort_2026-12-17_14-26_zone_out_+41.5"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T07:18:56.628642+00:00",
+    "last_processed_run": "2026-12-17T14:26:14.087632+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 6282.0,
@@ -1471,8 +1549,8 @@
         "premium_peak": null
       },
       "Port Side Resort": {
-        "history_max": 7334.0,
-        "premium_peak": null
+        "history_max": 10379.0,
+        "premium_peak": 10379.0
       },
       "Porto Bello": {
         "history_max": 3226.0,
@@ -1531,7 +1609,7 @@
         "premium_peak": null
       },
       "Kleopatra Arsi (ex. Kleopatra Inn)": {
-        "history_max": 2410.0,
+        "history_max": 2414.0,
         "premium_peak": null
       },
       "Kleopatra Atlas": {
@@ -1771,7 +1849,7 @@
         "premium_peak": null
       },
       "Castival (ex. La Grande Resort & Spa)": {
-        "history_max": 2758.0,
+        "history_max": 2762.0,
         "premium_peak": null
       },
       "Falcon": {
@@ -1791,15 +1869,15 @@
         "premium_peak": null
       },
       "Alba Royal": {
-        "history_max": 6109.0,
+        "history_max": 6449.0,
         "premium_peak": null
       },
       "Ducale Lara": {
-        "history_max": 6078.0,
+        "history_max": 6096.0,
         "premium_peak": null
       },
       "Arsi Blue Beach": {
-        "history_max": 2176.0,
+        "history_max": 2180.0,
         "premium_peak": null
       },
       "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)": {
@@ -1811,7 +1889,7 @@
         "premium_peak": null
       },
       "Arsi Enfi City Beach": {
-        "history_max": 2148.0,
+        "history_max": 2151.0,
         "premium_peak": null
       },
       "Delphin Imperial Lara": {
@@ -1879,7 +1957,7 @@
         "premium_peak": null
       },
       "Aska Lara Resort & Spa": {
-        "history_max": 3174.0,
+        "history_max": 3191.0,
         "premium_peak": null
       },
       "Fame Residence Lara (Antalya)": {
@@ -1960,6 +2038,10 @@
       },
       "Beach Club Doganay": {
         "history_max": 3770.0,
+        "premium_peak": null
+      },
+      "Seven Seas Life": {
+        "history_max": 5017.0,
         "premium_peak": null
       }
     }
