@@ -117,10 +117,23 @@
       "created_at": "2026-12-17T00:58:40.586344+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Athens One Smart Hotel_2026-12-17_00-58_zone_out_gone"
+    },
+    {
+      "hotel_name": "Novus City Hotel",
+      "duration_bucket": "",
+      "old_price": 5059.0,
+      "new_price": 5059.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-17 07:18:10.173619+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T07:18:21.935417+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Novus City Hotel_2026-12-17_07-18_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T00:58:30.384698+00:00",
+    "last_processed_run": "2026-12-17T07:18:10.173619+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3460.0,
@@ -152,6 +165,10 @@
       },
       "NLH Fix": {
         "history_max": 3509.0,
+        "premium_peak": null
+      },
+      "Evita Asty Hotel": {
+        "history_max": 3809.0,
         "premium_peak": null
       }
     }

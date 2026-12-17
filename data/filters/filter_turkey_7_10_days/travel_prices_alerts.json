@@ -1105,10 +1105,36 @@
       "created_at": "2026-12-17T01:03:30.571143+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Mardan Palace_2026-12-17_01-02_comeback_8.1"
+    },
+    {
+      "hotel_name": "Villa Side Residence",
+      "duration_bucket": "",
+      "old_price": 7191.0,
+      "new_price": 6529.0,
+      "price_change": -662.0,
+      "price_change_pct": -9.20595188429982,
+      "timestamp": "2026-12-17 07:20:34.163844+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-17T07:22:03.766265+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Villa Side Residence_2026-12-17_07-20_-9.2"
+    },
+    {
+      "hotel_name": "Port Side Resort",
+      "duration_bucket": "",
+      "old_price": 7491.0,
+      "new_price": 8441.0,
+      "price_change": 950.0,
+      "price_change_pct": 12.681884928580963,
+      "timestamp": "2026-12-17 07:20:34.163844+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T07:22:03.766291+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Port Side Resort_2026-12-17_07-20_+12.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T01:02:51.617718+00:00",
+    "last_processed_run": "2026-12-17T07:20:34.163844+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10338.0,
@@ -1299,7 +1325,7 @@
         "premium_peak": null
       },
       "Port Side Resort": {
-        "history_max": 7491.0,
+        "history_max": 8441.0,
         "premium_peak": null
       },
       "Seaden Quality Resort & Spa": {
@@ -1683,8 +1709,8 @@
         "premium_peak": 11075.0
       },
       "Regnum Carya Golf & Spa Resort": {
-        "history_max": 18110.0,
-        "premium_peak": 18110.0
+        "history_max": 18530.0,
+        "premium_peak": 18530.0
       },
       "Regnum The Crown": {
         "history_max": 18656.0,
