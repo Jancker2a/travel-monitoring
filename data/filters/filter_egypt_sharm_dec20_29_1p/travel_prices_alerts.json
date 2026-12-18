@@ -1339,10 +1339,49 @@
       "created_at": "2026-12-17T19:49:53.988238+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Naama Bay Hotel & Resort_2026-12-17_19-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Naama Waves",
+      "duration_bucket": "",
+      "old_price": 5160.0,
+      "new_price": 9726.0,
+      "price_change": 4566.0,
+      "price_change_pct": 88.48837209302326,
+      "timestamp": "2026-12-17 23:43:10.057164+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T23:43:34.739209+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Naama Waves_2026-12-17_23-43_+88.5"
+    },
+    {
+      "hotel_name": "Coral Sea Water World Resort",
+      "duration_bucket": "",
+      "old_price": 7166.0,
+      "new_price": 9274.0,
+      "price_change": 2108.0,
+      "price_change_pct": 29.416689924644153,
+      "timestamp": "2026-12-17 23:43:10.057164+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T23:43:34.739255+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sea Water World Resort_2026-12-17_23-43_+29.4"
+    },
+    {
+      "hotel_name": "Charmillion Sea Life Resort",
+      "duration_bucket": "",
+      "old_price": 3859.0,
+      "new_price": 4192.0,
+      "price_change": 333.0,
+      "price_change_pct": 8.629178543664162,
+      "timestamp": "2026-12-17 23:43:10.057164+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T23:43:34.739272+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Sea Life Resort_2026-12-17_23-43_+8.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T19:49:28.283938+00:00",
+    "last_processed_run": "2026-12-17T23:43:10.057164+00:00",
     "premium_state": {
       "Albatros Sharm Resort (ex. Beach Albatros)": {
         "history_max": 5699.0,
@@ -1393,7 +1432,7 @@
         "premium_peak": null
       },
       "Naama Waves": {
-        "history_max": 5160.0,
+        "history_max": 9726.0,
         "premium_peak": null
       },
       "Naama Bay Promenade Mountain Resort": {
@@ -1769,7 +1808,7 @@
         "premium_peak": null
       },
       "Coral Sea Water World Resort": {
-        "history_max": 7861.0,
+        "history_max": 9274.0,
         "premium_peak": null
       },
       "Cataract Resort": {

@@ -3705,10 +3705,88 @@
       "created_at": "2026-12-17T19:52:11.134433+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Tropitel Sahl Hasheesh_2026-12-17_19-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Mercure Hurghada",
+      "duration_bucket": "",
+      "old_price": 14453.0,
+      "new_price": 16243.0,
+      "price_change": 1790.0,
+      "price_change_pct": 12.384971978136026,
+      "timestamp": "2026-12-17 23:45:04.071917+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T23:45:46.101278+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mercure Hurghada_2026-12-17_23-45_+12.4"
+    },
+    {
+      "hotel_name": "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 12478.0,
+      "new_price": 13639.0,
+      "price_change": 1161.0,
+      "price_change_pct": 9.304375701234171,
+      "timestamp": "2026-12-17 23:45:04.071917+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-17T23:45:46.101310+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)_2026-12-17_23-45_+9.3"
+    },
+    {
+      "hotel_name": "Beach Albatros Resort",
+      "duration_bucket": "",
+      "old_price": 17931.0,
+      "new_price": 18012.0,
+      "price_change": 81.0,
+      "price_change_pct": 0.45173163794545756,
+      "timestamp": "2026-12-17 23:45:04.071917+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T23:45:46.101340+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Albatros Resort_2026-12-17_23-45_zone_out_+0.5"
+    },
+    {
+      "hotel_name": "Flamenco Beach & Resort",
+      "duration_bucket": "",
+      "old_price": 16911.0,
+      "new_price": 18593.0,
+      "price_change": 1682.0,
+      "price_change_pct": 9.946188871148957,
+      "timestamp": "2026-12-17 23:45:04.071917+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T23:45:46.101349+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Flamenco Beach & Resort_2026-12-17_23-45_zone_out_+9.9"
+    },
+    {
+      "hotel_name": "Old Palace Resort",
+      "duration_bucket": "",
+      "old_price": 17926.0,
+      "new_price": 19424.0,
+      "price_change": 1498.0,
+      "price_change_pct": 8.356577038937855,
+      "timestamp": "2026-12-17 23:45:04.071917+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-17T23:45:46.101356+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Old Palace Resort_2026-12-17_23-45_zone_out_+8.4"
+    },
+    {
+      "hotel_name": "Jaz Soma Beach",
+      "duration_bucket": "",
+      "old_price": 19736.0,
+      "new_price": 16179.0,
+      "price_change": -3557.0,
+      "price_change_pct": -18.02290231049858,
+      "timestamp": "2026-12-17 23:45:04.071917+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-17T23:45:46.101378+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Soma Beach_2026-12-17_23-45_comeback_18.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T19:51:28.659524+00:00",
+    "last_processed_run": "2026-12-17T23:45:04.071917+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 11293.0,
@@ -3823,7 +3901,7 @@
         "premium_peak": null
       },
       "Empire Hotel Aqua Park (ex. Triton Empire Hotel Hurghada)": {
-        "history_max": 11142.0,
+        "history_max": 11252.0,
         "premium_peak": null
       },
       "Sharm Bride Resort Aqua & Spa (ex. Aqua Resort & Spa)": {
@@ -3839,15 +3917,15 @@
         "premium_peak": null
       },
       "Flamenco Beach & Resort": {
-        "history_max": 16911.0,
-        "premium_peak": null
+        "history_max": 18593.0,
+        "premium_peak": 18593.0
       },
       "Serenity Alpha Beach (ex. Serenity Makadi Beach)": {
         "history_max": 13717.0,
         "premium_peak": null
       },
       "Flow Spectrum": {
-        "history_max": 16137.0,
+        "history_max": 16255.0,
         "premium_peak": null
       },
       "Fort Arabesque Resort Spa & Villas": {
@@ -3855,7 +3933,7 @@
         "premium_peak": 18019.0
       },
       "Serenity Alma Heights (ex. Serenity Fun City)": {
-        "history_max": 17685.0,
+        "history_max": 17866.0,
         "premium_peak": null
       },
       "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
@@ -3935,8 +4013,8 @@
         "premium_peak": null
       },
       "Old Palace Resort": {
-        "history_max": 17926.0,
-        "premium_peak": null
+        "history_max": 19424.0,
+        "premium_peak": 19424.0
       },
       "Pickalbatros Royal Moderna": {
         "history_max": 18861.0,
@@ -3991,7 +4069,7 @@
         "premium_peak": 18187.0
       },
       "Pickalbatros Alf Leila Wa Leila Resort Neverland": {
-        "history_max": 17143.0,
+        "history_max": 17228.0,
         "premium_peak": null
       },
       "Pickalbatros Aqua Blu Resort": {
@@ -4095,7 +4173,7 @@
         "premium_peak": 18671.0
       },
       "Mercure Hurghada": {
-        "history_max": 14453.0,
+        "history_max": 16243.0,
         "premium_peak": null
       },
       "Monte Carlo Resort Spa": {
@@ -4235,7 +4313,7 @@
         "premium_peak": null
       },
       "Sunrise Serano Aqua Park Resort (ex. Riviera Aqua Park)": {
-        "history_max": 16374.0,
+        "history_max": 16518.0,
         "premium_peak": null
       },
       "Charmillion Club Aqua Park": {
@@ -4267,8 +4345,8 @@
         "premium_peak": 19568.0
       },
       "Beach Albatros Resort": {
-        "history_max": 17931.0,
-        "premium_peak": null
+        "history_max": 18012.0,
+        "premium_peak": 18012.0
       },
       "Arena Beach Resort & Spa": {
         "history_max": 17034.0,
@@ -4415,7 +4493,7 @@
         "premium_peak": null
       },
       "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)": {
-        "history_max": 12478.0,
+        "history_max": 13639.0,
         "premium_peak": null
       },
       "Shoni Bay Resort": {
