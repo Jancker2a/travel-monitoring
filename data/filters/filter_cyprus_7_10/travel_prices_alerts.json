@@ -221,17 +221,95 @@
       "created_at": "2026-12-18T11:31:16.708248+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Livadhiotis City_2026-12-18_11-30_zone_out_gone"
+    },
+    {
+      "hotel_name": "Avlida",
+      "duration_bucket": "",
+      "old_price": 4078.0,
+      "new_price": 3439.0,
+      "price_change": -639.0,
+      "price_change_pct": -15.669445806768023,
+      "timestamp": "2026-12-18 22:02:40.885764+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T22:02:55.719138+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Avlida_2026-12-18_22-02_-15.7"
+    },
+    {
+      "hotel_name": "Mayfair Gardens",
+      "duration_bucket": "",
+      "old_price": 5617.0,
+      "new_price": 4899.0,
+      "price_change": -718.0,
+      "price_change_pct": -12.78262417660673,
+      "timestamp": "2026-12-18 22:02:40.885764+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T22:02:55.719167+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair Gardens_2026-12-18_22-02_-12.8"
+    },
+    {
+      "hotel_name": "Constantinou Bros Athena Royal Beach",
+      "duration_bucket": "",
+      "old_price": 5059.0,
+      "new_price": 4479.0,
+      "price_change": -580.0,
+      "price_change_pct": -11.46471634710417,
+      "timestamp": "2026-12-18 22:02:40.885764+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T22:02:55.719176+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Constantinou Bros Athena Royal Beach_2026-12-18_22-02_-11.5"
+    },
+    {
+      "hotel_name": "Frangiorgio",
+      "duration_bucket": "",
+      "old_price": 3935.0,
+      "new_price": 4299.0,
+      "price_change": 364.0,
+      "price_change_pct": 9.250317662007623,
+      "timestamp": "2026-12-18 22:02:40.885764+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:02:55.719183+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Frangiorgio_2026-12-18_22-02_+9.3"
+    },
+    {
+      "hotel_name": "Mayfair",
+      "duration_bucket": "",
+      "old_price": 5859.0,
+      "new_price": 5009.0,
+      "price_change": -850.0,
+      "price_change_pct": -14.507595152756442,
+      "timestamp": "2026-12-18 22:02:40.885764+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T22:02:55.719190+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair_2026-12-18_22-02_-14.5"
+    },
+    {
+      "hotel_name": "M Boutique Hotel (ex. Daphne)",
+      "duration_bucket": "",
+      "old_price": 5975.0,
+      "new_price": 5975.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-18 22:02:40.885764+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T22:02:55.719206+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "M Boutique Hotel (ex. Daphne)_2026-12-18_22-02_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T11:30:54.142105+00:00",
+    "last_processed_run": "2026-12-18T22:02:40.885764+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 3929.0,
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 5039.0,
+        "history_max": 5209.0,
         "premium_peak": null
       },
       "Lordos Beach": {
@@ -287,7 +365,7 @@
         "premium_peak": null
       },
       "Golden Bay Beach (Larnaka)": {
-        "history_max": 5389.0,
+        "history_max": 5409.0,
         "premium_peak": null
       },
       "M Boutique Hotel (ex. Daphne)": {
@@ -319,7 +397,7 @@
         "premium_peak": null
       },
       "Sveltos": {
-        "history_max": 3024.0,
+        "history_max": 3049.0,
         "premium_peak": null
       },
       "Sun Hall": {
@@ -347,7 +425,7 @@
         "premium_peak": null
       },
       "Protaras Plaza": {
-        "history_max": 2812.0,
+        "history_max": 2859.0,
         "premium_peak": null
       },
       "Poseidonia Beach": {
@@ -367,7 +445,7 @@
         "premium_peak": null
       },
       "NYX Limassol by Leonardo": {
-        "history_max": 5841.0,
+        "history_max": 5945.0,
         "premium_peak": null
       },
       "Riverside Garden Resort": {
@@ -379,7 +457,7 @@
         "premium_peak": null
       },
       "Lebay Beach": {
-        "history_max": 3463.0,
+        "history_max": 3470.0,
         "premium_peak": null
       },
       "Bare Hill Holiday Village": {
@@ -399,7 +477,7 @@
         "premium_peak": null
       },
       "Capital Coast Resort & Spa": {
-        "history_max": 3270.0,
+        "history_max": 3429.0,
         "premium_peak": null
       },
       "Arkin Palm Beach": {
@@ -451,15 +529,19 @@
         "premium_peak": null
       },
       "Crystallo": {
-        "history_max": 2614.0,
+        "history_max": 2635.0,
         "premium_peak": null
       },
       "Dionysos Central": {
-        "history_max": 3059.0,
+        "history_max": 3079.0,
         "premium_peak": null
       },
       "Dome (Girne)": {
         "history_max": 5999.0,
+        "premium_peak": null
+      },
+      "Denizkizi": {
+        "history_max": 4439.0,
         "premium_peak": null
       }
     }

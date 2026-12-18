@@ -806,10 +806,114 @@
       "created_at": "2026-12-18T11:30:08.311412+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Innvista Belek (ex. Vera Verde)_2026-12-18_11-29_-8.7"
+    },
+    {
+      "hotel_name": "Liberty Lara (Ex Lara Beach)",
+      "duration_bucket": "",
+      "old_price": 7998.0,
+      "new_price": 8652.0,
+      "price_change": 654.0,
+      "price_change_pct": 8.177044261065266,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:02:14.769865+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Liberty Lara (Ex Lara Beach)_2026-12-18_22-00_+8.2"
+    },
+    {
+      "hotel_name": "Orange Palace",
+      "duration_bucket": "",
+      "old_price": 8105.0,
+      "new_price": 9245.0,
+      "price_change": 1140.0,
+      "price_change_pct": 14.06539173349784,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:02:14.769897+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange Palace_2026-12-18_22-00_+14.1"
+    },
+    {
+      "hotel_name": "Innvista Belek (ex. Vera Verde)",
+      "duration_bucket": "",
+      "old_price": 7391.0,
+      "new_price": 8204.0,
+      "price_change": 813.0,
+      "price_change_pct": 10.99986470031119,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:02:14.769912+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Innvista Belek (ex. Vera Verde)_2026-12-18_22-00_+11.0"
+    },
+    {
+      "hotel_name": "Limak Lara De Luxe",
+      "duration_bucket": "",
+      "old_price": 8243.0,
+      "new_price": 8931.0,
+      "price_change": 688.0,
+      "price_change_pct": 8.346475797646487,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:02:14.769921+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Lara De Luxe_2026-12-18_22-00_+8.3"
+    },
+    {
+      "hotel_name": "Limak Atlantis",
+      "duration_bucket": "",
+      "old_price": 7500.0,
+      "new_price": 8151.0,
+      "price_change": 651.0,
+      "price_change_pct": 8.68,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:02:14.769928+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Atlantis_2026-12-18_22-00_+8.7"
+    },
+    {
+      "hotel_name": "Grand Seker",
+      "duration_bucket": "",
+      "old_price": 8781.0,
+      "new_price": 10490.0,
+      "price_change": 1709.0,
+      "price_change_pct": 19.462475800022776,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T22:02:14.769960+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Seker_2026-12-18_22-00_zone_out_+19.5"
+    },
+    {
+      "hotel_name": "Seaden Quality Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 9708.0,
+      "new_price": 10059.0,
+      "price_change": 351.0,
+      "price_change_pct": 3.6155747836835603,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T22:02:14.769967+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seaden Quality Resort & Spa_2026-12-18_22-00_zone_out_+3.6"
+    },
+    {
+      "hotel_name": "Seher Sun Palace Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 8426.0,
+      "new_price": 12359.0,
+      "price_change": 3933.0,
+      "price_change_pct": 46.676952290529314,
+      "timestamp": "2026-12-18 22:00:53.720046+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T22:02:14.769977+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seher Sun Palace Resort & Spa_2026-12-18_22-00_zone_out_+46.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T11:29:04.222790+00:00",
+    "last_processed_run": "2026-12-18T22:00:53.720046+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 15738.0,
@@ -920,8 +1024,8 @@
         "premium_peak": 10482.0
       },
       "Seashell Resort & Spa": {
-        "history_max": 14787.0,
-        "premium_peak": 14787.0
+        "history_max": 15206.0,
+        "premium_peak": 15206.0
       },
       "Rixos Downtown (Antalya)": {
         "history_max": 18044.0,
@@ -932,8 +1036,8 @@
         "premium_peak": null
       },
       "Seher Sun Palace Resort & Spa": {
-        "history_max": 8832.0,
-        "premium_peak": null
+        "history_max": 12359.0,
+        "premium_peak": 12359.0
       },
       "Side Crown Palace (Side)": {
         "history_max": 8544.0,
@@ -1036,8 +1140,8 @@
         "premium_peak": null
       },
       "Alba Queen": {
-        "history_max": 14429.0,
-        "premium_peak": 14429.0
+        "history_max": 14920.0,
+        "premium_peak": 14920.0
       },
       "Voyage Belek Golf & Spa": {
         "history_max": 19059.0,

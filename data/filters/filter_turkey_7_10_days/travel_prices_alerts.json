@@ -1365,10 +1365,75 @@
       "created_at": "2026-12-18T11:29:31.148129+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Gloria Verde Resort_2026-12-18_11-28_zone_out_+13.6"
+    },
+    {
+      "hotel_name": "Grand Seker",
+      "duration_bucket": "",
+      "old_price": 6697.0,
+      "new_price": 8366.0,
+      "price_change": 1669.0,
+      "price_change_pct": 24.921606689562488,
+      "timestamp": "2026-12-18 22:00:49.534181+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T22:01:27.942675+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Seker_2026-12-18_22-00_+24.9"
+    },
+    {
+      "hotel_name": "Alba Queen",
+      "duration_bucket": "",
+      "old_price": 7105.0,
+      "new_price": 4944.0,
+      "price_change": -2161.0,
+      "price_change_pct": -30.415200562983813,
+      "timestamp": "2026-12-18 22:00:49.534181+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T22:01:27.942721+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Alba Queen_2026-12-18_22-00_-30.4"
+    },
+    {
+      "hotel_name": "Port Side Resort",
+      "duration_bucket": "",
+      "old_price": 8441.0,
+      "new_price": 8441.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-18 22:00:49.534181+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T22:01:27.942748+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Port Side Resort_2026-12-18_22-00_zone_out_gone"
+    },
+    {
+      "hotel_name": "Seashell Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 9627.0,
+      "new_price": 12305.0,
+      "price_change": 2678.0,
+      "price_change_pct": 27.817596343616913,
+      "timestamp": "2026-12-18 22:00:49.534181+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T22:01:27.942757+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seashell Resort & Spa_2026-12-18_22-00_zone_out_+27.8"
+    },
+    {
+      "hotel_name": "Gloria Verde Resort",
+      "duration_bucket": "",
+      "old_price": 10311.0,
+      "new_price": 8890.0,
+      "price_change": -1421.0,
+      "price_change_pct": -13.781398506449424,
+      "timestamp": "2026-12-18 22:00:49.534181+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-18T22:01:27.942782+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gloria Verde Resort_2026-12-18_22-00_comeback_13.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T11:28:21.098720+00:00",
+    "last_processed_run": "2026-12-18T22:00:49.534181+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10338.0,
@@ -1671,8 +1736,8 @@
         "premium_peak": null
       },
       "Seashell Resort & Spa": {
-        "history_max": 9627.0,
-        "premium_peak": null
+        "history_max": 12305.0,
+        "premium_peak": 12305.0
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
         "history_max": 9245.0,
@@ -1687,7 +1752,7 @@
         "premium_peak": 10324.0
       },
       "Grand Seker": {
-        "history_max": 6697.0,
+        "history_max": 8366.0,
         "premium_peak": null
       },
       "Rixos Premium (Belek)": {
@@ -1911,8 +1976,8 @@
         "premium_peak": 17247.0
       },
       "Delphin Imperial Lara": {
-        "history_max": 10827.0,
-        "premium_peak": 10827.0
+        "history_max": 14562.0,
+        "premium_peak": 14562.0
       },
       "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)": {
         "history_max": 9261.0,
