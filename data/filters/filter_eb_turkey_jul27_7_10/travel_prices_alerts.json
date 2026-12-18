@@ -351,13 +351,91 @@
       "created_at": "2026-12-17T14:30:34.206262+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Diamond Excellence Resort & Spa_2026-12-17_14-29_zone_out_+8.1"
+    },
+    {
+      "hotel_name": "Cenger Beach Resort (Side)",
+      "duration_bucket": "",
+      "old_price": 9107.0,
+      "new_price": 7924.0,
+      "price_change": -1183.0,
+      "price_change_pct": -12.99000768639508,
+      "timestamp": "2026-12-18 11:25:33.970342+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T11:27:06.547598+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cenger Beach Resort (Side)_2026-12-18_11-25_-13.0"
+    },
+    {
+      "hotel_name": "Cenger Blue Collection",
+      "duration_bucket": "",
+      "old_price": 9915.0,
+      "new_price": 8945.0,
+      "price_change": -970.0,
+      "price_change_pct": -9.78315683308119,
+      "timestamp": "2026-12-18 11:25:33.970342+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-18T11:27:06.547650+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cenger Blue Collection_2026-12-18_11-25_-9.8"
+    },
+    {
+      "hotel_name": "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)",
+      "duration_bucket": "",
+      "old_price": 10014.0,
+      "new_price": 11229.0,
+      "price_change": 1215.0,
+      "price_change_pct": 12.13301378070701,
+      "timestamp": "2026-12-18 11:25:33.970342+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-18T11:27:06.547666+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)_2026-12-18_11-25_+12.1"
+    },
+    {
+      "hotel_name": "Green Garden Resort",
+      "duration_bucket": "",
+      "old_price": 11342.0,
+      "new_price": 12205.0,
+      "price_change": 863.0,
+      "price_change_pct": 7.6088873214600605,
+      "timestamp": "2026-12-18 11:25:33.970342+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T11:27:06.547727+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Green Garden Resort_2026-12-18_11-25_zone_out_+7.6"
+    },
+    {
+      "hotel_name": "Sealight Resort (ex Otium Sealight Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 11233.0,
+      "new_price": 11233.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-18 11:25:33.970342+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-18T11:27:06.547752+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sealight Resort (ex Otium Sealight Beach Resort)_2026-12-18_11-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Starlight Resort & Convention Center (Side)",
+      "duration_bucket": "",
+      "old_price": 12163.0,
+      "new_price": 9890.0,
+      "price_change": -2273.0,
+      "price_change_pct": -18.687823727698756,
+      "timestamp": "2026-12-18 11:25:33.970342+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-18T11:27:06.547798+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Starlight Resort & Convention Center (Side)_2026-12-18_11-25_comeback_18.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-17T14:29:02.022416+00:00",
+    "last_processed_run": "2026-12-18T11:25:33.970342+00:00",
     "premium_state": {
       "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)": {
-        "history_max": 11153.0,
+        "history_max": 11229.0,
         "premium_peak": null
       },
       "Holiday Park Resort (Okurcalar)": {
@@ -421,8 +499,8 @@
         "premium_peak": null
       },
       "Green Garden Resort": {
-        "history_max": 12097.0,
-        "premium_peak": 12097.0
+        "history_max": 12205.0,
+        "premium_peak": 12205.0
       },
       "Green Bay Resort": {
         "history_max": 11403.0,
@@ -525,8 +603,8 @@
         "premium_peak": null
       },
       "Sherwood Dreams Resort": {
-        "history_max": 12057.0,
-        "premium_peak": 12057.0
+        "history_max": 12264.0,
+        "premium_peak": 12264.0
       },
       "Side Premium by OZ Hotels": {
         "history_max": 10985.0,
@@ -857,7 +935,7 @@
         "premium_peak": null
       },
       "Palm Wings Beach Resort & SPA (Kusadasi)": {
-        "history_max": 11096.0,
+        "history_max": 11205.0,
         "premium_peak": null
       },
       "Drita Resort & Spa": {
@@ -1169,7 +1247,7 @@
         "premium_peak": null
       },
       "Calido Sol (Alanya)": {
-        "history_max": 9611.0,
+        "history_max": 9769.0,
         "premium_peak": null
       },
       "The X Belek": {
@@ -1445,7 +1523,7 @@
         "premium_peak": 12206.0
       },
       "Diamond Premium": {
-        "history_max": 10936.0,
+        "history_max": 11045.0,
         "premium_peak": null
       },
       "Sultan of Dreams": {
@@ -1505,7 +1583,7 @@
         "premium_peak": null
       },
       "Daima Biz (Kemer)": {
-        "history_max": 9255.0,
+        "history_max": 9476.0,
         "premium_peak": null
       },
       "Club Atlantis Resort": {
@@ -1595,6 +1673,14 @@
       "Port Side Resort": {
         "history_max": 12313.0,
         "premium_peak": 12313.0
+      },
+      "World Of Sunrise": {
+        "history_max": 9890.0,
+        "premium_peak": null
+      },
+      "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
+        "history_max": 11846.0,
+        "premium_peak": null
       }
     }
   }
