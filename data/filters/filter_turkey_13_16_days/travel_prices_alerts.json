@@ -429,10 +429,75 @@
       "created_at": "2026-12-19T06:22:12.147612+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sural Resort_2026-12-19_06-21_comeback_11.2"
+    },
+    {
+      "hotel_name": "Trendy Aspendos Beach",
+      "duration_bucket": "",
+      "old_price": 9685.0,
+      "new_price": 8896.0,
+      "price_change": -789.0,
+      "price_change_pct": -8.146618482188952,
+      "timestamp": "2026-12-19 12:03:59.287125+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T12:04:37.988891+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Trendy Aspendos Beach_2026-12-19_12-03_-8.1"
+    },
+    {
+      "hotel_name": "Side Royal Palace",
+      "duration_bucket": "",
+      "old_price": 9811.0,
+      "new_price": 9022.0,
+      "price_change": -789.0,
+      "price_change_pct": -8.041993680562634,
+      "timestamp": "2026-12-19 12:03:59.287125+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T12:04:37.988931+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Palace_2026-12-19_12-03_-8.0"
+    },
+    {
+      "hotel_name": "Side Royal Style (ex. Side Royal Luxury)",
+      "duration_bucket": "",
+      "old_price": 9697.0,
+      "new_price": 8908.0,
+      "price_change": -789.0,
+      "price_change_pct": -8.136537073321644,
+      "timestamp": "2026-12-19 12:03:59.287125+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T12:04:37.988946+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Style (ex. Side Royal Luxury)_2026-12-19_12-03_-8.1"
+    },
+    {
+      "hotel_name": "Sural Resort",
+      "duration_bucket": "",
+      "old_price": 9274.0,
+      "new_price": 10449.0,
+      "price_change": 1175.0,
+      "price_change_pct": 12.669829631227087,
+      "timestamp": "2026-12-19 12:03:59.287125+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T12:04:37.988968+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sural Resort_2026-12-19_12-03_zone_out_+12.7"
+    },
+    {
+      "hotel_name": "Liberty Lara (Ex Lara Beach)",
+      "duration_bucket": "",
+      "old_price": 14338.0,
+      "new_price": 9593.0,
+      "price_change": -4745.0,
+      "price_change_pct": -33.09387641233087,
+      "timestamp": "2026-12-19 12:03:59.287125+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T12:04:37.989000+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Liberty Lara (Ex Lara Beach)_2026-12-19_12-03_comeback_33.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T06:21:32.629511+00:00",
+    "last_processed_run": "2026-12-19T12:03:59.287125+00:00",
     "premium_state": {
       "Adalya Elite Lara": {
         "history_max": 15949.0,
@@ -827,8 +892,8 @@
         "premium_peak": 14514.0
       },
       "Ozcelik": {
-        "history_max": 17108.0,
-        "premium_peak": 17108.0
+        "history_max": 17405.0,
+        "premium_peak": 17405.0
       }
     }
   }

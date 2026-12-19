@@ -1456,10 +1456,49 @@
       "created_at": "2026-12-19T06:17:33.260625+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Red Sea Makadi Palace_2026-12-19_06-16_zone_out_gone"
+    },
+    {
+      "hotel_name": "Seagull Beach Resort (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 5369.0,
+      "new_price": 4859.0,
+      "price_change": -510.0,
+      "price_change_pct": -9.498975600670516,
+      "timestamp": "2026-12-19 12:01:24.743354+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T12:02:45.157604+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seagull Beach Resort (Hurghada)_2026-12-19_12-01_-9.5"
+    },
+    {
+      "hotel_name": "Dive Inn Resort",
+      "duration_bucket": "",
+      "old_price": 6587.0,
+      "new_price": 6038.0,
+      "price_change": -549.0,
+      "price_change_pct": -8.33459845149537,
+      "timestamp": "2026-12-19 12:01:24.743354+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T12:02:45.157667+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dive Inn Resort_2026-12-19_12-01_-8.3"
+    },
+    {
+      "hotel_name": "Marina Sharm (ex. Helnan Marina)",
+      "duration_bucket": "",
+      "old_price": 8169.0,
+      "new_price": 8169.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 12:01:24.743354+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T12:02:45.157710+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marina Sharm (ex. Helnan Marina)_2026-12-19_12-01_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T06:16:18.650438+00:00",
+    "last_processed_run": "2026-12-19T12:01:24.743354+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 4994.0,
@@ -1634,7 +1673,7 @@
         "premium_peak": null
       },
       "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
-        "history_max": 7829.0,
+        "history_max": 7849.0,
         "premium_peak": null
       },
       "Pickalbatros Oasis Port Ghalib (ex. Red Sea Port Ghalib Resort)": {
@@ -2702,7 +2741,7 @@
         "premium_peak": null
       },
       "Reef Oasis Suakin Resort": {
-        "history_max": 6035.0,
+        "history_max": 6047.0,
         "premium_peak": null
       }
     }
