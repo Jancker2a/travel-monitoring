@@ -4862,13 +4862,91 @@
       "created_at": "2026-12-18T22:02:00.592873+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Regency Plaza Aqua Park Spa_2026-12-18_22-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Novotel Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 14469.0,
+      "new_price": 16017.0,
+      "price_change": 1548.0,
+      "price_change_pct": 10.698735227037114,
+      "timestamp": "2026-12-19 06:22:49.890093+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T06:23:24.666635+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Novotel Marsa Alam_2026-12-19_06-22_+10.7"
+    },
+    {
+      "hotel_name": "Sand Beach",
+      "duration_bucket": "",
+      "old_price": 14937.0,
+      "new_price": 12357.0,
+      "price_change": -2580.0,
+      "price_change_pct": -17.272544687688292,
+      "timestamp": "2026-12-19 06:22:49.890093+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T06:23:24.666675+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sand Beach_2026-12-19_06-22_-17.3"
+    },
+    {
+      "hotel_name": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 13637.0,
+      "new_price": 16541.0,
+      "price_change": 2904.0,
+      "price_change_pct": 21.295006233042457,
+      "timestamp": "2026-12-19 06:22:49.890093+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T06:23:24.666694+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2026-12-19_06-22_+21.3"
+    },
+    {
+      "hotel_name": "JAZ Neo Reef Marsa",
+      "duration_bucket": "",
+      "old_price": 17960.0,
+      "new_price": 19314.0,
+      "price_change": 1354.0,
+      "price_change_pct": 7.538975501113586,
+      "timestamp": "2026-12-19 06:22:49.890093+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T06:23:24.666726+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "JAZ Neo Reef Marsa_2026-12-19_06-22_zone_out_+7.5"
+    },
+    {
+      "hotel_name": "Tropitel Dahab Oasis",
+      "duration_bucket": "",
+      "old_price": 16066.0,
+      "new_price": 16066.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 06:22:49.890093+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T06:23:24.666737+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Tropitel Dahab Oasis_2026-12-19_06-22_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sunrise Aqua Joy",
+      "duration_bucket": "",
+      "old_price": 18173.0,
+      "new_price": 15251.0,
+      "price_change": -2922.0,
+      "price_change_pct": -16.078798217135308,
+      "timestamp": "2026-12-19 06:22:49.890093+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T06:23:24.666772+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Aqua Joy_2026-12-19_06-22_comeback_16.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T22:01:31.591047+00:00",
+    "last_processed_run": "2026-12-19T06:22:49.890093+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
-        "history_max": 13637.0,
+        "history_max": 16541.0,
         "premium_peak": null
       },
       "Royal Brayka Beach Resort (ex Zee Brayka)": {
@@ -4876,8 +4954,8 @@
         "premium_peak": null
       },
       "JAZ Neo Reef Marsa": {
-        "history_max": 18110.0,
-        "premium_peak": 18110.0
+        "history_max": 19314.0,
+        "premium_peak": 19314.0
       },
       "Jaz Aquamarine Resort": {
         "history_max": 18589.0,
@@ -4988,12 +5066,12 @@
         "premium_peak": null
       },
       "Fantazia Resort": {
-        "history_max": 14567.0,
+        "history_max": 14938.0,
         "premium_peak": null
       },
       "Fantazia Royal Resort": {
-        "history_max": 18747.0,
-        "premium_peak": 18747.0
+        "history_max": 19557.0,
+        "premium_peak": 19557.0
       },
       "Flamenco Beach & Resort": {
         "history_max": 19350.0,
@@ -5016,7 +5094,7 @@
         "premium_peak": null
       },
       "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
-        "history_max": 16923.0,
+        "history_max": 17002.0,
         "premium_peak": null
       },
       "Gewan Momento Resort & Aqua Park": {
@@ -5064,8 +5142,8 @@
         "premium_peak": null
       },
       "Hilton Marsa Alam Nubian Resort": {
-        "history_max": 19137.0,
-        "premium_peak": 19137.0
+        "history_max": 19937.0,
+        "premium_peak": 19937.0
       },
       "Sand Beach": {
         "history_max": 14937.0,
@@ -5292,7 +5370,7 @@
         "premium_peak": null
       },
       "Novotel Marsa Alam": {
-        "history_max": 14469.0,
+        "history_max": 16017.0,
         "premium_peak": null
       },
       "Pickalbatros Water Valley Resort Neverland": {
@@ -5544,7 +5622,7 @@
         "premium_peak": 18745.0
       },
       "Sirena Beach Resort & Spa": {
-        "history_max": 16247.0,
+        "history_max": 16982.0,
         "premium_peak": null
       },
       "Eagles Down Town Zahabia Resort": {
@@ -5710,6 +5788,10 @@
       "Regina Resort": {
         "history_max": 13210.0,
         "premium_peak": null
+      },
+      "Sunrise Alma Bay Resort (ex. Grand Seas by Sunrise)": {
+        "history_max": 18093.0,
+        "premium_peak": 18093.0
       }
     }
   }

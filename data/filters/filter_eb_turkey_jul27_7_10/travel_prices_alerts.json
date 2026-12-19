@@ -429,10 +429,62 @@
       "created_at": "2026-12-18T11:27:06.547798+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Starlight Resort & Convention Center (Side)_2026-12-18_11-25_comeback_18.7"
+    },
+    {
+      "hotel_name": "Cenger Blue Collection",
+      "duration_bucket": "",
+      "old_price": 8945.0,
+      "new_price": 9783.0,
+      "price_change": 838.0,
+      "price_change_pct": 9.36836221352711,
+      "timestamp": "2026-12-19 06:19:14.207188+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T06:20:31.589962+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cenger Blue Collection_2026-12-19_06-19_+9.4"
+    },
+    {
+      "hotel_name": "Starlight Resort & Convention Center (Side)",
+      "duration_bucket": "",
+      "old_price": 9890.0,
+      "new_price": 12077.0,
+      "price_change": 2187.0,
+      "price_change_pct": 22.11324570273003,
+      "timestamp": "2026-12-19 06:19:14.207188+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T06:20:31.590080+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Starlight Resort & Convention Center (Side)_2026-12-19_06-19_zone_out_+22.1"
+    },
+    {
+      "hotel_name": "Sueno Beach Side",
+      "duration_bucket": "",
+      "old_price": 11942.0,
+      "new_price": 12287.0,
+      "price_change": 345.0,
+      "price_change_pct": 2.8889633227265112,
+      "timestamp": "2026-12-19 06:19:14.207188+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T06:20:31.590096+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sueno Beach Side_2026-12-19_06-19_zone_out_+2.9"
+    },
+    {
+      "hotel_name": "World Of Sunrise",
+      "duration_bucket": "",
+      "old_price": 9890.0,
+      "new_price": 9890.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 06:19:14.207188+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T06:20:31.590107+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "World Of Sunrise_2026-12-19_06-19_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T11:25:33.970342+00:00",
+    "last_processed_run": "2026-12-19T06:19:14.207188+00:00",
     "premium_state": {
       "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)": {
         "history_max": 11229.0,
@@ -667,7 +719,7 @@
         "premium_peak": null
       },
       "Side Star Park": {
-        "history_max": 11500.0,
+        "history_max": 11702.0,
         "premium_peak": null
       },
       "Eftalia Aqua": {
@@ -955,7 +1007,7 @@
         "premium_peak": 12250.0
       },
       "Seaden Sea World Resort & Spa": {
-        "history_max": 11822.0,
+        "history_max": 11960.0,
         "premium_peak": null
       },
       "Luvimaris Managed by Palmeras Beach": {
@@ -1023,7 +1075,7 @@
         "premium_peak": null
       },
       "Seaden Sea Planet Resort & Spa": {
-        "history_max": 11822.0,
+        "history_max": 11960.0,
         "premium_peak": null
       },
       "M. C. Beach Resort (ex. Otium MC Beach Resort)": {
@@ -1511,8 +1563,8 @@
         "premium_peak": null
       },
       "Sueno Beach Side": {
-        "history_max": 11942.0,
-        "premium_peak": null
+        "history_max": 12287.0,
+        "premium_peak": 12287.0
       },
       "Diamond Excellence Resort & Spa": {
         "history_max": 12296.0,

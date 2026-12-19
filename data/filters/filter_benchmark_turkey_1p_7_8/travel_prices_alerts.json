@@ -1560,10 +1560,49 @@
       "created_at": "2026-12-18T21:59:46.421933+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Gardenia (Alanya)_2026-12-18_21-59_+15.1"
+    },
+    {
+      "hotel_name": "Baia Lara",
+      "duration_bucket": "",
+      "old_price": 4801.0,
+      "new_price": 6333.0,
+      "price_change": 1532.0,
+      "price_change_pct": 31.910018746094565,
+      "timestamp": "2026-12-19 06:17:28.914647+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T06:17:59.481715+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Baia Lara_2026-12-19_06-17_+31.9"
+    },
+    {
+      "hotel_name": "Ducale Lara",
+      "duration_bucket": "",
+      "old_price": 6056.0,
+      "new_price": 4843.0,
+      "price_change": -1213.0,
+      "price_change_pct": -20.02972258916777,
+      "timestamp": "2026-12-19 06:17:28.914647+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T06:17:59.481765+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ducale Lara_2026-12-19_06-17_-20.0"
+    },
+    {
+      "hotel_name": "Titanic Luxury Collection Belek",
+      "duration_bucket": "",
+      "old_price": 10549.0,
+      "new_price": 7822.0,
+      "price_change": -2727.0,
+      "price_change_pct": -25.8507915442222,
+      "timestamp": "2026-12-19 06:17:28.914647+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T06:17:59.481819+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Luxury Collection Belek_2026-12-19_06-17_comeback_25.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T21:59:18.894647+00:00",
+    "last_processed_run": "2026-12-19T06:17:28.914647+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 6282.0,
@@ -1926,7 +1965,7 @@
         "premium_peak": 10976.0
       },
       "Alba Queen": {
-        "history_max": 6144.0,
+        "history_max": 6259.0,
         "premium_peak": null
       },
       "Ela Excellence Resort (ex. Ela Quality Resort)": {
@@ -2006,7 +2045,7 @@
         "premium_peak": null
       },
       "Baia Lara": {
-        "history_max": 4801.0,
+        "history_max": 6333.0,
         "premium_peak": null
       },
       "Bellis Deluxe": {

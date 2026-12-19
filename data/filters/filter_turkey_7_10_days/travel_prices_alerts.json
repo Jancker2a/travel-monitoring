@@ -1430,10 +1430,62 @@
       "created_at": "2026-12-18T22:01:27.942782+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Gloria Verde Resort_2026-12-18_22-00_comeback_13.8"
+    },
+    {
+      "hotel_name": "Seven Seas Life",
+      "duration_bucket": "",
+      "old_price": 7823.0,
+      "new_price": 6899.0,
+      "price_change": -924.0,
+      "price_change_pct": -11.8113255784226,
+      "timestamp": "2026-12-19 06:21:56.868858+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T06:22:49.259761+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Life_2026-12-19_06-21_-11.8"
+    },
+    {
+      "hotel_name": "Grand Seker",
+      "duration_bucket": "",
+      "old_price": 8366.0,
+      "new_price": 6240.0,
+      "price_change": -2126.0,
+      "price_change_pct": -25.412383456849152,
+      "timestamp": "2026-12-19 06:21:56.868858+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T06:22:49.259799+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Seker_2026-12-19_06-21_-25.4"
+    },
+    {
+      "hotel_name": "Xanadu Resort",
+      "duration_bucket": "",
+      "old_price": 6386.0,
+      "new_price": 7484.0,
+      "price_change": 1098.0,
+      "price_change_pct": 17.193861572189164,
+      "timestamp": "2026-12-19 06:21:56.868858+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T06:22:49.259821+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xanadu Resort_2026-12-19_06-21_+17.2"
+    },
+    {
+      "hotel_name": "Beach Club Doganay",
+      "duration_bucket": "",
+      "old_price": 5692.0,
+      "new_price": 5692.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 06:21:56.868858+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T06:22:49.259852+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Club Doganay_2026-12-19_06-21_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-18T22:00:49.534181+00:00",
+    "last_processed_run": "2026-12-19T06:21:56.868858+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10338.0,
@@ -1636,7 +1688,7 @@
         "premium_peak": null
       },
       "Ramada By Wyndham Istanbul Pera": {
-        "history_max": 6020.0,
+        "history_max": 6192.0,
         "premium_peak": null
       },
       "Ramada Plaza Antalya": {
