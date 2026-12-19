@@ -858,10 +858,62 @@
       "created_at": "2026-12-19T12:03:32.026118+00:00",
       "threshold_percent": 8.0,
       "unique_key": "V Grand Beach Resort Sahl Hasheesh_2026-12-19_12-02_comeback_19.5"
+    },
+    {
+      "hotel_name": "Parrotel Beach Resort (ex. Radisson Blu)",
+      "duration_bucket": "",
+      "old_price": 9894.0,
+      "new_price": 10113.0,
+      "price_change": 219.0,
+      "price_change_pct": 2.213462704669497,
+      "timestamp": "2026-12-19 17:03:22.651857+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T17:04:01.610633+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parrotel Beach Resort (ex. Radisson Blu)_2026-12-19_17-03_zone_out_+2.2"
+    },
+    {
+      "hotel_name": "V Grand Beach Resort Sahl Hasheesh",
+      "duration_bucket": "",
+      "old_price": 9788.0,
+      "new_price": 10188.0,
+      "price_change": 400.0,
+      "price_change_pct": 4.086636697997548,
+      "timestamp": "2026-12-19 17:03:22.651857+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T17:04:01.610664+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Grand Beach Resort Sahl Hasheesh_2026-12-19_17-03_zone_out_+4.1"
+    },
+    {
+      "hotel_name": "Serenity Alpha Beach (ex. Serenity Makadi Beach)",
+      "duration_bucket": "",
+      "old_price": 12631.0,
+      "new_price": 9987.0,
+      "price_change": -2644.0,
+      "price_change_pct": -20.932626078695275,
+      "timestamp": "2026-12-19 17:03:22.651857+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T17:04:01.610690+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Alpha Beach (ex. Serenity Makadi Beach)_2026-12-19_17-03_comeback_20.9"
+    },
+    {
+      "hotel_name": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)",
+      "duration_bucket": "",
+      "old_price": 19090.0,
+      "new_price": 9872.0,
+      "price_change": -9218.0,
+      "price_change_pct": -48.28706128863279,
+      "timestamp": "2026-12-19 17:03:22.651857+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T17:04:01.610702+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)_2026-12-19_17-03_comeback_48.3"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T12:02:46.309408+00:00",
+    "last_processed_run": "2026-12-19T17:03:22.651857+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 10626.0,
@@ -1556,12 +1608,12 @@
         "premium_peak": null
       },
       "Amwaj Oyoun Resort & Casino": {
-        "history_max": 8297.0,
+        "history_max": 8299.0,
         "premium_peak": null
       },
       "Baron Palms": {
-        "history_max": 19270.0,
-        "premium_peak": 19270.0
+        "history_max": 19271.0,
+        "premium_peak": 19271.0
       },
       "Savoy (Sharm El Sheikh)": {
         "history_max": 19734.0,
@@ -1576,8 +1628,8 @@
         "premium_peak": 19962.0
       },
       "Sunrise Montemare Resort": {
-        "history_max": 19256.0,
-        "premium_peak": 19256.0
+        "history_max": 19843.0,
+        "premium_peak": 19843.0
       },
       "Naama Bay Promenade Beach Resort": {
         "history_max": 15727.0,

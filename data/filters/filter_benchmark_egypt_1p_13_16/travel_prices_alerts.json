@@ -1495,10 +1495,75 @@
       "created_at": "2026-12-19T12:02:45.157710+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Marina Sharm (ex. Helnan Marina)_2026-12-19_12-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)",
+      "duration_bucket": "",
+      "old_price": 6948.0,
+      "new_price": 6343.0,
+      "price_change": -605.0,
+      "price_change_pct": -8.707541738629821,
+      "timestamp": "2026-12-19 17:02:10.964651+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T17:03:20.281877+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)_2026-12-19_17-02_-8.7"
+    },
+    {
+      "hotel_name": "Gorgonia Beach",
+      "duration_bucket": "",
+      "old_price": 5986.0,
+      "new_price": 6551.0,
+      "price_change": 565.0,
+      "price_change_pct": 9.438690277313732,
+      "timestamp": "2026-12-19 17:02:10.964651+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T17:03:20.281942+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gorgonia Beach_2026-12-19_17-02_+9.4"
+    },
+    {
+      "hotel_name": "Ali Baba Palace",
+      "duration_bucket": "",
+      "old_price": 6464.0,
+      "new_price": 5897.0,
+      "price_change": -567.0,
+      "price_change_pct": -8.771658415841584,
+      "timestamp": "2026-12-19 17:02:10.964651+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T17:03:20.281977+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ali Baba Palace_2026-12-19_17-02_-8.8"
+    },
+    {
+      "hotel_name": "Coral Sea Holiday Resort",
+      "duration_bucket": "",
+      "old_price": 9246.0,
+      "new_price": 9246.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 17:02:10.964651+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T17:03:20.282018+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sea Holiday Resort_2026-12-19_17-02_zone_out_gone"
+    },
+    {
+      "hotel_name": "Pickalbatros Portofino Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 9299.0,
+      "new_price": 9299.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 17:02:10.964651+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T17:03:20.282027+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Portofino Marsa Alam_2026-12-19_17-02_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T12:01:24.743354+00:00",
+    "last_processed_run": "2026-12-19T17:02:10.964651+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 4994.0,
@@ -2585,7 +2650,7 @@
         "premium_peak": null
       },
       "Gorgonia Beach": {
-        "history_max": 6105.0,
+        "history_max": 6551.0,
         "premium_peak": null
       },
       "Albatros Sharm Resort (ex. Beach Albatros)": {

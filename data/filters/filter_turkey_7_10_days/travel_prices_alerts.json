@@ -1586,10 +1586,114 @@
       "created_at": "2026-12-19T12:05:50.692681+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Royal Dragon_2026-12-19_12-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "Liberty Lara (Ex Lara Beach)",
+      "duration_bucket": "",
+      "old_price": 5885.0,
+      "new_price": 7145.0,
+      "price_change": 1260.0,
+      "price_change_pct": 21.41036533559898,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T17:05:27.704417+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Liberty Lara (Ex Lara Beach)_2026-12-19_17-04_+21.4"
+    },
+    {
+      "hotel_name": "Le Bleu Resort",
+      "duration_bucket": "",
+      "old_price": 6481.0,
+      "new_price": 5581.0,
+      "price_change": -900.0,
+      "price_change_pct": -13.886745872550533,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T17:05:27.704442+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Le Bleu Resort_2026-12-19_17-04_-13.9"
+    },
+    {
+      "hotel_name": "Aska Lara Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 5417.0,
+      "new_price": 5905.0,
+      "price_change": 488.0,
+      "price_change_pct": 9.008676389145283,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T17:05:27.704451+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Lara Resort & Spa_2026-12-19_17-04_+9.0"
+    },
+    {
+      "hotel_name": "Pine Bay Holiday Resort",
+      "duration_bucket": "",
+      "old_price": 7611.0,
+      "new_price": 6711.0,
+      "price_change": -900.0,
+      "price_change_pct": -11.824990145841545,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T17:05:27.704457+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pine Bay Holiday Resort_2026-12-19_17-04_-11.8"
+    },
+    {
+      "hotel_name": "Unique Life Style",
+      "duration_bucket": "",
+      "old_price": 9685.0,
+      "new_price": 8785.0,
+      "price_change": -900.0,
+      "price_change_pct": -9.292720702116675,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-19T17:05:27.704463+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Unique Life Style_2026-12-19_17-04_-9.3"
+    },
+    {
+      "hotel_name": "Mardan Palace",
+      "duration_bucket": "",
+      "old_price": 8141.0,
+      "new_price": 8826.0,
+      "price_change": 685.0,
+      "price_change_pct": 8.414199729762927,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T17:05:27.704471+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mardan Palace_2026-12-19_17-04_+8.4"
+    },
+    {
+      "hotel_name": "The Sense Deluxe",
+      "duration_bucket": "",
+      "old_price": 5647.0,
+      "new_price": 6810.0,
+      "price_change": 1163.0,
+      "price_change_pct": 20.595006197981228,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T17:05:27.704476+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Sense Deluxe_2026-12-19_17-04_+20.6"
+    },
+    {
+      "hotel_name": "Gloria Verde Resort",
+      "duration_bucket": "",
+      "old_price": 10311.0,
+      "new_price": 9302.0,
+      "price_change": -1009.0,
+      "price_change_pct": -9.785665793812433,
+      "timestamp": "2026-12-19 17:04:42.593364+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T17:05:27.704504+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gloria Verde Resort_2026-12-19_17-04_comeback_9.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T12:04:18.906410+00:00",
+    "last_processed_run": "2026-12-19T17:04:42.593364+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10338.0,
@@ -1792,7 +1896,7 @@
         "premium_peak": null
       },
       "Ramada By Wyndham Istanbul Pera": {
-        "history_max": 6192.0,
+        "history_max": 6220.0,
         "premium_peak": null
       },
       "Ramada Plaza Antalya": {
@@ -1892,8 +1996,8 @@
         "premium_peak": null
       },
       "Seashell Resort & Spa": {
-        "history_max": 12305.0,
-        "premium_peak": 12305.0
+        "history_max": 13409.0,
+        "premium_peak": 13409.0
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
         "history_max": 9245.0,
@@ -1908,7 +2012,7 @@
         "premium_peak": 10324.0
       },
       "Grand Seker": {
-        "history_max": 8366.0,
+        "history_max": 8462.0,
         "premium_peak": null
       },
       "Rixos Premium (Belek)": {

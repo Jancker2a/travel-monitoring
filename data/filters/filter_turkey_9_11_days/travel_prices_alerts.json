@@ -923,10 +923,36 @@
       "created_at": "2026-12-19T12:05:02.399592+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Seker_2026-12-19_12-04_comeback_15.4"
+    },
+    {
+      "hotel_name": "Orange Palace",
+      "duration_bucket": "",
+      "old_price": 8591.0,
+      "new_price": 9305.0,
+      "price_change": 714.0,
+      "price_change_pct": 8.311023163776046,
+      "timestamp": "2026-12-19 17:04:51.189706+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T17:05:27.152039+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange Palace_2026-12-19_17-04_+8.3"
+    },
+    {
+      "hotel_name": "Grand Seker",
+      "duration_bucket": "",
+      "old_price": 8918.0,
+      "new_price": 10638.0,
+      "price_change": 1720.0,
+      "price_change_pct": 19.286835613366225,
+      "timestamp": "2026-12-19 17:04:51.189706+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T17:05:27.152099+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Seker_2026-12-19_17-04_zone_out_+19.3"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T12:04:23.272787+00:00",
+    "last_processed_run": "2026-12-19T17:04:51.189706+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 15738.0,
@@ -997,8 +1023,8 @@
         "premium_peak": 11046.0
       },
       "Grand Seker": {
-        "history_max": 10539.0,
-        "premium_peak": 10539.0
+        "history_max": 10638.0,
+        "premium_peak": 10638.0
       },
       "Gloria Verde Resort": {
         "history_max": 18313.0,
