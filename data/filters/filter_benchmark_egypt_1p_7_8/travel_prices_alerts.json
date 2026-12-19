@@ -6565,10 +6565,49 @@
       "created_at": "2026-12-19T20:18:59.925678+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sirena Beach Resort & Spa_2026-12-19_20-17_zone_out_gone"
+    },
+    {
+      "hotel_name": "Empire Hotel Aqua Park (ex. Triton Empire Hotel Hurghada)",
+      "duration_bucket": "",
+      "old_price": 1862.0,
+      "new_price": 2682.0,
+      "price_change": 820.0,
+      "price_change_pct": 44.038668098818476,
+      "timestamp": "2026-12-19 23:04:38.956582+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-19T23:05:54.404895+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Empire Hotel Aqua Park (ex. Triton Empire Hotel Hurghada)_2026-12-19_23-04_+44.0"
+    },
+    {
+      "hotel_name": "Nubian Village",
+      "duration_bucket": "",
+      "old_price": 4443.0,
+      "new_price": 4443.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 23:04:38.956582+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T23:05:54.405001+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nubian Village_2026-12-19_23-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sunrise Arabian Beach Resort",
+      "duration_bucket": "",
+      "old_price": 6486.0,
+      "new_price": 6486.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 23:04:38.956582+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T23:05:54.405018+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Arabian Beach Resort_2026-12-19_23-04_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T20:17:55.786570+00:00",
+    "last_processed_run": "2026-12-19T23:04:38.956582+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 2999.0,
@@ -6791,7 +6830,7 @@
         "premium_peak": null
       },
       "Empire Hotel Aqua Park (ex. Triton Empire Hotel Hurghada)": {
-        "history_max": 2168.0,
+        "history_max": 2682.0,
         "premium_peak": null
       },
       "Sunny Days Palma De Mirette Resort": {

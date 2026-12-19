@@ -1430,10 +1430,36 @@
       "created_at": "2026-12-19T20:24:09.773338+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Akka Alinda_2026-12-19_20-23_+8.3"
+    },
+    {
+      "hotel_name": "Paloma Oceana Resort (ex Paloma Beach)",
+      "duration_bucket": "",
+      "old_price": 17712.0,
+      "new_price": 17712.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-19 23:08:55.782774+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-19T23:09:14.675153+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Paloma Oceana Resort (ex Paloma Beach)_2026-12-19_23-08_zone_out_gone"
+    },
+    {
+      "hotel_name": "Pine Beach Belek (ex. Maritim Pine Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 18939.0,
+      "new_price": 16351.0,
+      "price_change": -2588.0,
+      "price_change_pct": -13.664924230423992,
+      "timestamp": "2026-12-19 23:08:55.782774+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-19T23:09:14.675185+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pine Beach Belek (ex. Maritim Pine Beach Resort)_2026-12-19_23-08_comeback_13.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T20:23:53.692884+00:00",
+    "last_processed_run": "2026-12-19T23:08:55.782774+00:00",
     "premium_state": {
       "Adalya Elite Lara": {
         "history_max": 19227.0,
@@ -1612,8 +1638,8 @@
         "premium_peak": null
       },
       "Bellis Deluxe": {
-        "history_max": 19256.0,
-        "premium_peak": 19256.0
+        "history_max": 19481.0,
+        "premium_peak": 19481.0
       },
       "Paloma Oceana Resort (ex Paloma Beach)": {
         "history_max": 17712.0,
