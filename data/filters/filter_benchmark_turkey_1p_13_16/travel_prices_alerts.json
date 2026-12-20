@@ -650,10 +650,36 @@
       "created_at": "2026-12-19T20:18:51.206214+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Seker_2026-12-19_20-18_+10.2"
+    },
+    {
+      "hotel_name": "Gardenia (Alanya)",
+      "duration_bucket": "",
+      "old_price": 7845.0,
+      "new_price": 12390.0,
+      "price_change": 4545.0,
+      "price_change_pct": 57.93499043977055,
+      "timestamp": "2026-12-20 01:57:06.610952+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T01:57:39.172173+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gardenia (Alanya)_2026-12-20_01-57_+57.9"
+    },
+    {
+      "hotel_name": "Seashell Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 13154.0,
+      "new_price": 13154.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 01:57:06.610952+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T01:57:39.172232+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seashell Resort & Spa_2026-12-20_01-57_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T23:05:10.426413+00:00",
+    "last_processed_run": "2026-12-20T01:57:06.610952+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10193.0,
@@ -1048,7 +1074,7 @@
         "premium_peak": null
       },
       "Gardenia (Alanya)": {
-        "history_max": 7845.0,
+        "history_max": 12390.0,
         "premium_peak": null
       },
       "Akka Antedon": {

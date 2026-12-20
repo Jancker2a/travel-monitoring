@@ -624,17 +624,43 @@
       "created_at": "2026-12-19T12:04:54.206425+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Acapulco Resort_2026-12-19_12-04_-14.3"
+    },
+    {
+      "hotel_name": "Limak Cyprus Deluxe",
+      "duration_bucket": "",
+      "old_price": 10027.0,
+      "new_price": 12462.0,
+      "price_change": 2435.0,
+      "price_change_pct": 24.284432033509525,
+      "timestamp": "2026-12-20 01:59:59.776897+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T02:00:16.480276+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Cyprus Deluxe_2026-12-20_01-59_+24.3"
+    },
+    {
+      "hotel_name": "Acapulco Resort",
+      "duration_bucket": "",
+      "old_price": 6837.0,
+      "new_price": 7797.0,
+      "price_change": 960.0,
+      "price_change_pct": 14.041246160596755,
+      "timestamp": "2026-12-20 01:59:59.776897+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T02:00:16.480303+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Acapulco Resort_2026-12-20_01-59_+14.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-19T23:07:58.072755+00:00",
+    "last_processed_run": "2026-12-20T01:59:59.776897+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 7977.0,
         "premium_peak": null
       },
       "Limak Cyprus Deluxe": {
-        "history_max": 12189.0,
+        "history_max": 12462.0,
         "premium_peak": null
       },
       "Mayfair Gardens": {
@@ -658,11 +684,11 @@
         "premium_peak": null
       },
       "Navarria": {
-        "history_max": 7380.0,
+        "history_max": 7641.0,
         "premium_peak": null
       },
       "Grand Sapphire Resort (Famagusta)": {
-        "history_max": 8767.0,
+        "history_max": 8867.0,
         "premium_peak": null
       },
       "Grand Resort (Limassol)": {
@@ -678,7 +704,7 @@
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 7471.0,
+        "history_max": 7687.0,
         "premium_peak": null
       },
       "Paphos Gardens Holiday Resort (ex Leptos )": {
@@ -702,11 +728,11 @@
         "premium_peak": 14682.0
       },
       "Avlida": {
-        "history_max": 7427.0,
+        "history_max": 7498.0,
         "premium_peak": null
       },
       "Constantinos The Great Beach": {
-        "history_max": 8287.0,
+        "history_max": 8514.0,
         "premium_peak": null
       },
       "Salamis Bay Conti": {
@@ -714,7 +740,7 @@
         "premium_peak": null
       },
       "Chrysomare": {
-        "history_max": 8737.0,
+        "history_max": 8985.0,
         "premium_peak": null
       },
       "Mayfair": {
@@ -722,7 +748,7 @@
         "premium_peak": null
       },
       "Concorde Aria": {
-        "history_max": 12047.0,
+        "history_max": 12147.0,
         "premium_peak": null
       },
       "Park Beach": {
@@ -730,7 +756,7 @@
         "premium_peak": null
       },
       "Concorde Luxury Resort (Vokolida)": {
-        "history_max": 9047.0,
+        "history_max": 9147.0,
         "premium_peak": null
       }
     }
