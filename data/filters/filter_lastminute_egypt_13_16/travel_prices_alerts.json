@@ -6383,10 +6383,49 @@
       "created_at": "2026-12-20T02:00:53.671075+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Golden Beach Resort (ex Movie Gate)_2026-12-20_02-00_comeback_44.1"
+    },
+    {
+      "hotel_name": "Parrotel Aqua Park Resort (ex. Park Inn)",
+      "duration_bucket": "",
+      "old_price": 11686.0,
+      "new_price": 13116.0,
+      "price_change": 1430.0,
+      "price_change_pct": 12.236864624336812,
+      "timestamp": "2026-12-20 08:08:22.640334+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T08:08:53.799152+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parrotel Aqua Park Resort (ex. Park Inn)_2026-12-20_08-08_+12.2"
+    },
+    {
+      "hotel_name": "Sirena Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 17132.0,
+      "new_price": 14957.0,
+      "price_change": -2175.0,
+      "price_change_pct": -12.695540508989026,
+      "timestamp": "2026-12-20 08:08:22.640334+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-20T08:08:53.799181+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sirena Beach Resort & Spa_2026-12-20_08-08_-12.7"
+    },
+    {
+      "hotel_name": "JAZ Neo Reef Marsa",
+      "duration_bucket": "",
+      "old_price": 19314.0,
+      "new_price": 17157.0,
+      "price_change": -2157.0,
+      "price_change_pct": -11.168064616340478,
+      "timestamp": "2026-12-20 08:08:22.640334+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-20T08:08:53.799219+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "JAZ Neo Reef Marsa_2026-12-20_08-08_comeback_11.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-20T02:00:21.210225+00:00",
+    "last_processed_run": "2026-12-20T08:08:22.640334+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 19098.0,
@@ -6733,8 +6772,8 @@
         "premium_peak": null
       },
       "Red Sea Siva Grand Beach": {
-        "history_max": 16314.0,
-        "premium_peak": null
+        "history_max": 18052.0,
+        "premium_peak": 18052.0
       },
       "Long Beach Resort (ex Hilton Long Beach)": {
         "history_max": 16678.0,
@@ -7165,8 +7204,8 @@
         "premium_peak": 18317.0
       },
       "Albatros Makadi Resort (ex Royal Pharaohs Makadi)": {
-        "history_max": 18162.0,
-        "premium_peak": 18162.0
+        "history_max": 18206.0,
+        "premium_peak": 18206.0
       },
       "True Beach Resort": {
         "history_max": 17466.0,

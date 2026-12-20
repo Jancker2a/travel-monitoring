@@ -26,10 +26,23 @@
       "created_at": "2026-12-18T11:30:27.515783+00:00",
       "threshold_percent": 8.0,
       "unique_key": "NLH Fix_2026-12-18_11-30_zone_out_gone"
+    },
+    {
+      "hotel_name": "Jason Inn",
+      "duration_bucket": "",
+      "old_price": 3997.0,
+      "new_price": 3997.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 08:08:22.936640+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T08:08:33.651065+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jason Inn_2026-12-20_08-08_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-20T02:00:20.267103+00:00",
+    "last_processed_run": "2026-12-20T08:08:22.936640+00:00",
     "premium_state": {
       "NLH Fix": {
         "history_max": 11197.0,
@@ -49,6 +62,14 @@
       },
       "The Alassia Hotel": {
         "history_max": 4738.0,
+        "premium_peak": null
+      },
+      "Acropolis Hill": {
+        "history_max": 4733.0,
+        "premium_peak": null
+      },
+      "Connect Studios and Apartments": {
+        "history_max": 4643.0,
         "premium_peak": null
       }
     }
