@@ -1963,10 +1963,62 @@
       "created_at": "2026-12-20T08:08:19.512958+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Seven Seas Life_2026-12-20_08-07_+18.3"
+    },
+    {
+      "hotel_name": "Ramada By Wyndham Istanbul Pera",
+      "duration_bucket": "",
+      "old_price": 6220.0,
+      "new_price": 7132.0,
+      "price_change": 912.0,
+      "price_change_pct": 14.662379421221866,
+      "timestamp": "2026-12-20 19:25:58.702104+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:26:36.790396+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada By Wyndham Istanbul Pera_2026-12-20_19-25_+14.7"
+    },
+    {
+      "hotel_name": "Seven Seas Life",
+      "duration_bucket": "",
+      "old_price": 9094.0,
+      "new_price": 7549.0,
+      "price_change": -1545.0,
+      "price_change_pct": -16.989223663954256,
+      "timestamp": "2026-12-20 19:25:58.702104+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-20T19:26:36.790426+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Life_2026-12-20_19-25_-17.0"
+    },
+    {
+      "hotel_name": "GLK Premier The Home Suites And Spa",
+      "duration_bucket": "",
+      "old_price": 9999.0,
+      "new_price": 10343.0,
+      "price_change": 344.0,
+      "price_change_pct": 3.4403440344034406,
+      "timestamp": "2026-12-20 19:25:58.702104+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:26:36.790450+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "GLK Premier The Home Suites And Spa_2026-12-20_19-25_zone_out_+3.4"
+    },
+    {
+      "hotel_name": "Bayou Lara",
+      "duration_bucket": "",
+      "old_price": 12759.0,
+      "new_price": 9980.0,
+      "price_change": -2779.0,
+      "price_change_pct": -21.78070381691355,
+      "timestamp": "2026-12-20 19:25:58.702104+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-20T19:26:36.790470+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Bayou Lara_2026-12-20_19-25_comeback_21.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-20T08:07:38.782935+00:00",
+    "last_processed_run": "2026-12-20T19:25:58.702104+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 10338.0,
@@ -2057,24 +2109,24 @@
         "premium_peak": 14329.0
       },
       "Hilton Istanbul Bakirkoy": {
-        "history_max": 11711.0,
-        "premium_peak": 11711.0
+        "history_max": 11846.0,
+        "premium_peak": 11846.0
       },
       "Spice": {
         "history_max": 7426.0,
         "premium_peak": null
       },
       "Hilton Istanbul Bomonti": {
-        "history_max": 11849.0,
-        "premium_peak": 11849.0
+        "history_max": 11984.0,
+        "premium_peak": 11984.0
       },
       "Hilton Istanbul Bosphorus": {
-        "history_max": 14359.0,
-        "premium_peak": 14359.0
+        "history_max": 14476.0,
+        "premium_peak": 14476.0
       },
       "Sofitel Istanbul Taksim": {
-        "history_max": 16277.0,
-        "premium_peak": 16277.0
+        "history_max": 16412.0,
+        "premium_peak": 16412.0
       },
       "Hilton Istanbul Kozyatagi": {
         "history_max": 12199.0,
@@ -2169,7 +2221,7 @@
         "premium_peak": null
       },
       "Ramada By Wyndham Istanbul Pera": {
-        "history_max": 6220.0,
+        "history_max": 7132.0,
         "premium_peak": null
       },
       "Ramada Plaza Antalya": {
@@ -2321,8 +2373,8 @@
         "premium_peak": null
       },
       "Conrad Istanbul Bosphorus": {
-        "history_max": 14499.0,
-        "premium_peak": 14499.0
+        "history_max": 14983.0,
+        "premium_peak": 14983.0
       },
       "Alba Queen": {
         "history_max": 14177.0,
@@ -2345,7 +2397,7 @@
         "premium_peak": null
       },
       "Cher and Spa Istanbul": {
-        "history_max": 8206.0,
+        "history_max": 8367.0,
         "premium_peak": null
       },
       "Grand Okan": {
@@ -2397,8 +2449,8 @@
         "premium_peak": null
       },
       "Barcelo Istanbul": {
-        "history_max": 11392.0,
-        "premium_peak": 11392.0
+        "history_max": 11437.0,
+        "premium_peak": 11437.0
       },
       "Viking Star": {
         "history_max": 7312.0,
@@ -2445,8 +2497,8 @@
         "premium_peak": null
       },
       "GLK Premier The Home Suites And Spa": {
-        "history_max": 10122.0,
-        "premium_peak": 10122.0
+        "history_max": 10343.0,
+        "premium_peak": 10343.0
       },
       "Adalya Elite Lara": {
         "history_max": 7605.0,
@@ -2561,11 +2613,11 @@
         "premium_peak": null
       },
       "Batihan Vadi": {
-        "history_max": 15250.0,
-        "premium_peak": 15250.0
+        "history_max": 15559.0,
+        "premium_peak": 15559.0
       },
       "Ozcelik": {
-        "history_max": 9019.0,
+        "history_max": 9331.0,
         "premium_peak": null
       }
     }

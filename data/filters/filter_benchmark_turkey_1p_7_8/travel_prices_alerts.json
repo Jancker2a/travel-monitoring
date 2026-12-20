@@ -1885,10 +1885,75 @@
       "created_at": "2026-12-20T01:58:54.173229+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Nerton_2026-12-20_01-57_-10.4"
+    },
+    {
+      "hotel_name": "Baia Lara",
+      "duration_bucket": "",
+      "old_price": 7118.0,
+      "new_price": 5907.0,
+      "price_change": -1211.0,
+      "price_change_pct": -17.01320595672942,
+      "timestamp": "2026-12-20 19:21:51.553100+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-20T19:22:20.110372+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Baia Lara_2026-12-20_19-21_-17.0"
+    },
+    {
+      "hotel_name": "Citrus Plaza (ex. Artemis Princess)",
+      "duration_bucket": "",
+      "old_price": 1796.0,
+      "new_price": 1966.0,
+      "price_change": 170.0,
+      "price_change_pct": 9.465478841870825,
+      "timestamp": "2026-12-20 19:21:51.553100+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:22:20.110400+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Citrus Plaza (ex. Artemis Princess)_2026-12-20_19-21_+9.5"
+    },
+    {
+      "hotel_name": "Villa Side Residence",
+      "duration_bucket": "",
+      "old_price": 2520.0,
+      "new_price": 2820.0,
+      "price_change": 300.0,
+      "price_change_pct": 11.904761904761903,
+      "timestamp": "2026-12-20 19:21:51.553100+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:22:20.110411+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Villa Side Residence_2026-12-20_19-21_+11.9"
+    },
+    {
+      "hotel_name": "Alaiye Kleopatra",
+      "duration_bucket": "",
+      "old_price": 1943.0,
+      "new_price": 2100.0,
+      "price_change": 157.0,
+      "price_change_pct": 8.080288214101904,
+      "timestamp": "2026-12-20 19:21:51.553100+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:22:20.110417+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Alaiye Kleopatra_2026-12-20_19-21_+8.1"
+    },
+    {
+      "hotel_name": "Nerton",
+      "duration_bucket": "",
+      "old_price": 2592.0,
+      "new_price": 2892.0,
+      "price_change": 300.0,
+      "price_change_pct": 11.574074074074074,
+      "timestamp": "2026-12-20 19:21:51.553100+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:22:20.110424+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nerton_2026-12-20_19-21_+11.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-20T08:06:18.022313+00:00",
+    "last_processed_run": "2026-12-20T19:21:51.553100+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 6282.0,
@@ -2435,7 +2500,7 @@
         "premium_peak": null
       },
       "Ozcelik": {
-        "history_max": 4778.0,
+        "history_max": 4881.0,
         "premium_peak": null
       }
     }

@@ -611,21 +611,125 @@
       "created_at": "2026-12-20T08:09:19.404910+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Mayfair Gardens_2026-12-20_08-08_+21.8"
+    },
+    {
+      "hotel_name": "Riverside Garden Resort",
+      "duration_bucket": "",
+      "old_price": 2229.0,
+      "new_price": 1979.0,
+      "price_change": -250.0,
+      "price_change_pct": -11.215791834903545,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-20T19:27:31.914696+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Riverside Garden Resort_2026-12-20_19-27_-11.2"
+    },
+    {
+      "hotel_name": "Eleni Resort (ex. Eleni Holiday Village)",
+      "duration_bucket": "",
+      "old_price": 3896.0,
+      "new_price": 4339.0,
+      "price_change": 443.0,
+      "price_change_pct": 11.370636550308008,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:27:31.914718+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Eleni Resort (ex. Eleni Holiday Village)_2026-12-20_19-27_+11.4"
+    },
+    {
+      "hotel_name": "Crystallo",
+      "duration_bucket": "",
+      "old_price": 2595.0,
+      "new_price": 3174.0,
+      "price_change": 579.0,
+      "price_change_pct": 22.3121387283237,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:27:31.914725+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Crystallo_2026-12-20_19-27_+22.3"
+    },
+    {
+      "hotel_name": "Poseidonia Beach",
+      "duration_bucket": "",
+      "old_price": 4533.0,
+      "new_price": 5109.0,
+      "price_change": 576.0,
+      "price_change_pct": 12.706816677696889,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:27:31.914730+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Poseidonia Beach_2026-12-20_19-27_+12.7"
+    },
+    {
+      "hotel_name": "Lebay Beach",
+      "duration_bucket": "",
+      "old_price": 3523.0,
+      "new_price": 3877.0,
+      "price_change": 354.0,
+      "price_change_pct": 10.048254328697134,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:27:31.914756+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lebay Beach_2026-12-20_19-27_+10.0"
+    },
+    {
+      "hotel_name": "Alexander the Great Beach (Paphos)",
+      "duration_bucket": "",
+      "old_price": 5904.0,
+      "new_price": 5904.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:27:31.914772+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Alexander the Great Beach (Paphos)_2026-12-20_19-27_zone_out_gone"
+    },
+    {
+      "hotel_name": "Frangiorgio",
+      "duration_bucket": "",
+      "old_price": 3915.0,
+      "new_price": 3915.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:27:31.914777+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Frangiorgio_2026-12-20_19-27_zone_out_gone"
+    },
+    {
+      "hotel_name": "NYX Limassol by Leonardo",
+      "duration_bucket": "",
+      "old_price": 5898.0,
+      "new_price": 5898.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 19:27:19.229172+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:27:31.914783+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NYX Limassol by Leonardo_2026-12-20_19-27_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-20T08:08:55.687040+00:00",
+    "last_processed_run": "2026-12-20T19:27:19.229172+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 3999.0,
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 5231.0,
+        "history_max": 5489.0,
         "premium_peak": null
       },
       "Lordos Beach": {
-        "history_max": 4505.0,
+        "history_max": 4619.0,
         "premium_peak": null
       },
       "Livadhiotis City": {
@@ -641,7 +745,7 @@
         "premium_peak": null
       },
       "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)": {
-        "history_max": 4641.0,
+        "history_max": 4791.0,
         "premium_peak": null
       },
       "Leonardo Boutique Larnaca": {
@@ -653,7 +757,7 @@
         "premium_peak": null
       },
       "King Evelthon Beach Hotel and Resort": {
-        "history_max": 5414.0,
+        "history_max": 5514.0,
         "premium_peak": null
       },
       "Kapetanios Limassol": {
@@ -669,7 +773,7 @@
         "premium_peak": null
       },
       "Grand Resort (Limassol)": {
-        "history_max": 5711.0,
+        "history_max": 5861.0,
         "premium_peak": null
       },
       "Grand Pasha Casino": {
@@ -677,7 +781,7 @@
         "premium_peak": null
       },
       "Golden Bay Beach (Larnaka)": {
-        "history_max": 5766.0,
+        "history_max": 5904.0,
         "premium_peak": null
       },
       "M Boutique Hotel (ex. Daphne)": {
@@ -697,7 +801,7 @@
         "premium_peak": null
       },
       "Veronica (Paphos)": {
-        "history_max": 2866.0,
+        "history_max": 2906.0,
         "premium_peak": null
       },
       "Theo Sunset Bay Holiday Village (Pafos)": {
@@ -709,7 +813,7 @@
         "premium_peak": null
       },
       "Sveltos": {
-        "history_max": 3099.0,
+        "history_max": 3124.0,
         "premium_peak": null
       },
       "Sun Hall": {
@@ -737,15 +841,15 @@
         "premium_peak": null
       },
       "Protaras Plaza": {
-        "history_max": 2973.0,
+        "history_max": 2975.0,
         "premium_peak": null
       },
       "Poseidonia Beach": {
-        "history_max": 4533.0,
+        "history_max": 5109.0,
         "premium_peak": null
       },
       "Park Beach": {
-        "history_max": 3399.0,
+        "history_max": 3499.0,
         "premium_peak": null
       },
       "Paphos Gardens Holiday Resort (ex Leptos )": {
@@ -753,7 +857,7 @@
         "premium_peak": null
       },
       "Navarria": {
-        "history_max": 2762.0,
+        "history_max": 2799.0,
         "premium_peak": null
       },
       "NYX Limassol by Leonardo": {
@@ -765,11 +869,11 @@
         "premium_peak": null
       },
       "Eleni Resort (ex. Eleni Holiday Village)": {
-        "history_max": 3896.0,
+        "history_max": 4339.0,
         "premium_peak": null
       },
       "Lebay Beach": {
-        "history_max": 3583.0,
+        "history_max": 3877.0,
         "premium_peak": null
       },
       "Bare Hill Holiday Village": {
@@ -777,7 +881,7 @@
         "premium_peak": null
       },
       "Atlantica Oasis": {
-        "history_max": 3543.0,
+        "history_max": 3655.0,
         "premium_peak": null
       },
       "Best Western Plus Larco": {
@@ -785,11 +889,11 @@
         "premium_peak": null
       },
       "Atlantica Miramare Beach": {
-        "history_max": 4065.0,
+        "history_max": 4185.0,
         "premium_peak": null
       },
       "Capital Coast Resort & Spa": {
-        "history_max": 3599.0,
+        "history_max": 3649.0,
         "premium_peak": null
       },
       "Arkin Palm Beach": {
@@ -801,23 +905,23 @@
         "premium_peak": null
       },
       "Aquamare Beach & Spa": {
-        "history_max": 4169.0,
+        "history_max": 4179.0,
         "premium_peak": null
       },
       "Chrysomare": {
-        "history_max": 4849.0,
+        "history_max": 4949.0,
         "premium_peak": null
       },
       "Constantinos The Great Beach": {
-        "history_max": 4157.0,
+        "history_max": 4259.0,
         "premium_peak": null
       },
       "Aphrodite Beach (Polis)": {
-        "history_max": 3629.0,
+        "history_max": 3779.0,
         "premium_peak": null
       },
       "Constantinou Bros Athena Beach (Paphos)": {
-        "history_max": 4779.0,
+        "history_max": 4879.0,
         "premium_peak": null
       },
       "Avlida": {
@@ -837,11 +941,11 @@
         "premium_peak": null
       },
       "Constantinou Bros Athena Royal Beach": {
-        "history_max": 5196.0,
+        "history_max": 5246.0,
         "premium_peak": null
       },
       "Crystallo": {
-        "history_max": 2635.0,
+        "history_max": 3174.0,
         "premium_peak": null
       },
       "Dionysos Central": {

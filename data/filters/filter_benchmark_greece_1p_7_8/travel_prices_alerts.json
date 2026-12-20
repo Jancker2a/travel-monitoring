@@ -338,17 +338,69 @@
       "created_at": "2026-12-19T23:05:05.906788+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Athens Tiare By Mage Hotels_2026-12-19_23-04_zone_out_gone"
+    },
+    {
+      "hotel_name": "Boss Boutique Hotel Athens",
+      "duration_bucket": "",
+      "old_price": 2899.0,
+      "new_price": 3407.0,
+      "price_change": 508.0,
+      "price_change_pct": 17.523283890996897,
+      "timestamp": "2026-12-20 19:21:30.341924+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-20T19:21:39.013731+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Boss Boutique Hotel Athens_2026-12-20_19-21_+17.5"
+    },
+    {
+      "hotel_name": "Casual Kubic Athens",
+      "duration_bucket": "",
+      "old_price": 3539.0,
+      "new_price": 3539.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 19:21:30.341924+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:21:39.013774+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Casual Kubic Athens_2026-12-20_19-21_zone_out_gone"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 3759.0,
+      "new_price": 3759.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 19:21:30.341924+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:21:39.013782+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2026-12-20_19-21_zone_out_gone"
+    },
+    {
+      "hotel_name": "Novus City Hotel",
+      "duration_bucket": "",
+      "old_price": 5399.0,
+      "new_price": 5399.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-20 19:21:30.341924+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-20T19:21:39.013787+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Novus City Hotel_2026-12-20_19-21_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-20T08:05:33.731213+00:00",
+    "last_processed_run": "2026-12-20T19:21:30.341924+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3460.0,
         "premium_peak": null
       },
       "Boss Boutique Hotel Athens": {
-        "history_max": 2979.0,
+        "history_max": 3407.0,
         "premium_peak": null
       },
       "Breeze Boutique Athens": {
@@ -377,6 +429,10 @@
       },
       "Evita Asty Hotel": {
         "history_max": 3809.0,
+        "premium_peak": null
+      },
+      "Hera Hotel": {
+        "history_max": 3744.0,
         "premium_peak": null
       }
     }

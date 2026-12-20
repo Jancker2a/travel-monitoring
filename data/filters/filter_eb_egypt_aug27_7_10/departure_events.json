@@ -1,6 +1,26 @@
 {
   "events": [
     {
+      "event_time": "2026-12-20T19:22:10+0000",
+      "departure_key": "egipt|hurghada|2027-08-26|2027-09-02|7|Warszawa - Modlin|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "egipt",
+      "region": "hurghada",
+      "departure_date": "2027-08-26",
+      "return_date": "2027-09-02",
+      "nights": 7.0,
+      "days_to_departure": 249,
+      "old_min_price": "",
+      "new_min_price": 8363.0,
+      "min_drop_pct": 0.02,
+      "p10_drop_pct": 0.02,
+      "median_drop_pct": -6.87,
+      "hotel_count": 18,
+      "hotel_delta": 2,
+      "hot_score": 0
+    },
+    {
       "event_time": "2026-12-11T15:02:54+0000",
       "departure_key": "egipt|hurghada|2027-08-26|2027-09-02|8|Warszawa - Modlin|",
       "event_type": "mass_price_drop",
