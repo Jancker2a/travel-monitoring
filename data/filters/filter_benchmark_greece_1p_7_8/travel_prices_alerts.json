@@ -26,10 +26,23 @@
       "created_at": "2026-12-21T15:07:30.591042+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Athens One Smart Hotel_2026-12-21_15-07_zone_out_gone"
+    },
+    {
+      "hotel_name": "Breeze Boutique Athens",
+      "duration_bucket": "",
+      "old_price": 3619.0,
+      "new_price": 2811.0,
+      "price_change": -808.0,
+      "price_change_pct": -22.326609560652113,
+      "timestamp": "2026-12-21 22:40:11.441346+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-21T22:40:27.600374+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Breeze Boutique Athens_2026-12-21_22-40_-22.3"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-21T15:07:15.908028+00:00",
+    "last_processed_run": "2026-12-21T22:40:11.441346+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3339.0,
@@ -53,6 +66,10 @@
       },
       "NLH Fix": {
         "history_max": 3289.0,
+        "premium_peak": null
+      },
+      "Evita Asty Hotel": {
+        "history_max": 3939.0,
         "premium_peak": null
       }
     }
