@@ -1,5 +1,107 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Mayfair Gardens",
+      "duration_bucket": "",
+      "old_price": 5759.0,
+      "new_price": 5759.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-21 15:06:58.577035+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-21T15:07:12.198307+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair Gardens_2026-12-21_15-06_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-21T15:06:58.577035+00:00",
+    "premium_state": {
+      "Aquamare Beach & Spa": {
+        "history_max": 4979.0,
+        "premium_peak": null
+      },
+      "Thalassa Boutique & SPA (ex. SENTIDO Thalassa Coral Bay)": {
+        "history_max": 5643.0,
+        "premium_peak": null
+      },
+      "St. Raphael Resort": {
+        "history_max": 8160.0,
+        "premium_peak": 8160.0
+      },
+      "Paphos Gardens Holiday Resort (ex Leptos )": {
+        "history_max": 3819.0,
+        "premium_peak": null
+      },
+      "Olympic Lagoon Resort Paphos": {
+        "history_max": 6011.0,
+        "premium_peak": null
+      },
+      "Mayfair Gardens": {
+        "history_max": 5759.0,
+        "premium_peak": null
+      },
+      "Mayfair": {
+        "history_max": 5959.0,
+        "premium_peak": null
+      },
+      "Louis Phaethon Beach": {
+        "history_max": 3859.0,
+        "premium_peak": null
+      },
+      "Louis Ivi Mare": {
+        "history_max": 6892.0,
+        "premium_peak": null
+      },
+      "Leonardo Plaza Cypria Maris Beach & Spa (ex Cyprotel)": {
+        "history_max": 3639.0,
+        "premium_peak": null
+      },
+      "Theo Sunset Bay Holiday Village (Pafos)": {
+        "history_max": 3461.0,
+        "premium_peak": null
+      },
+      "King Jason Paphos": {
+        "history_max": 7909.0,
+        "premium_peak": null
+      },
+      "King Evelthon Beach Hotel and Resort": {
+        "history_max": 3935.0,
+        "premium_peak": null
+      },
+      "Grand Resort (Limassol)": {
+        "history_max": 7270.0,
+        "premium_peak": null
+      },
+      "Leonardo Cypria Maris (ex. RIU)": {
+        "history_max": 6689.0,
+        "premium_peak": null
+      },
+      "Eleni Resort (ex. Eleni Holiday Village)": {
+        "history_max": 3921.0,
+        "premium_peak": null
+      },
+      "Cypria Maris Beach Hotel & Spa (ex RIU Cypria)": {
+        "history_max": 3854.0,
+        "premium_peak": null
+      },
+      "Avlida": {
+        "history_max": 3228.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Royal Beach": {
+        "history_max": 6452.0,
+        "premium_peak": null
+      },
+      "Chrysomare": {
+        "history_max": 4403.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Beach (Paphos)": {
+        "history_max": 4577.0,
+        "premium_peak": null
+      }
+    }
+  }
 }
