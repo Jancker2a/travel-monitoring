@@ -169,10 +169,62 @@
       "created_at": "2026-12-22T04:02:41.234787+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Resort (Limassol)_2026-12-22_04-02_zone_out_+12.2"
+    },
+    {
+      "hotel_name": "Acapulco Resort",
+      "duration_bucket": "",
+      "old_price": 9667.0,
+      "new_price": 8847.0,
+      "price_change": -820.0,
+      "price_change_pct": -8.482466121857867,
+      "timestamp": "2026-12-22 11:37:31.229962+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T11:37:53.148097+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Acapulco Resort_2026-12-22_11-37_-8.5"
+    },
+    {
+      "hotel_name": "Grand Sapphire Resort (Famagusta)",
+      "duration_bucket": "",
+      "old_price": 10037.0,
+      "new_price": 10997.0,
+      "price_change": 960.0,
+      "price_change_pct": 9.564610939523762,
+      "timestamp": "2026-12-22 11:37:31.229962+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T11:37:53.148141+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Sapphire Resort (Famagusta)_2026-12-22_11-37_+9.6"
+    },
+    {
+      "hotel_name": "Navarria",
+      "duration_bucket": "",
+      "old_price": 10014.0,
+      "new_price": 10014.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 11:37:31.229962+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:37:53.148175+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Navarria_2026-12-22_11-37_zone_out_gone"
+    },
+    {
+      "hotel_name": "Theo Sunset Bay Holiday Village (Pafos)",
+      "duration_bucket": "",
+      "old_price": 10733.0,
+      "new_price": 10733.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 11:37:31.229962+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:37:53.148194+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Theo Sunset Bay Holiday Village (Pafos)_2026-12-22_11-37_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T04:02:25.694973+00:00",
+    "last_processed_run": "2026-12-22T11:37:31.229962+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 9667.0,
@@ -199,7 +251,7 @@
         "premium_peak": null
       },
       "Grand Sapphire Resort (Famagusta)": {
-        "history_max": 10607.0,
+        "history_max": 10997.0,
         "premium_peak": null
       },
       "Grand Resort (Limassol)": {
@@ -231,7 +283,7 @@
         "premium_peak": null
       },
       "Concorde Luxury Resort (Vokolida)": {
-        "history_max": 12447.0,
+        "history_max": 12503.0,
         "premium_peak": null
       },
       "Aquamare Beach & Spa": {
@@ -271,7 +323,7 @@
         "premium_peak": null
       },
       "Mayfair": {
-        "history_max": 9937.0,
+        "history_max": 10319.0,
         "premium_peak": null
       }
     }

@@ -78,10 +78,62 @@
       "created_at": "2026-12-22T04:01:06.415956+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Old Palace Resort_2026-12-22_04-00_comeback_9.7"
+    },
+    {
+      "hotel_name": "Albatros Sea World Resort Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 9827.0,
+      "new_price": 10217.0,
+      "price_change": 390.0,
+      "price_change_pct": 3.9686577795868523,
+      "timestamp": "2026-12-22 11:35:06.098818+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:36:08.083010+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Albatros Sea World Resort Marsa Alam_2026-12-22_11-35_zone_out_+4.0"
+    },
+    {
+      "hotel_name": "Calimera Blend Paradise Resort",
+      "duration_bucket": "",
+      "old_price": 8138.0,
+      "new_price": 10257.0,
+      "price_change": 2119.0,
+      "price_change_pct": 26.038338658146966,
+      "timestamp": "2026-12-22 11:35:06.098818+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:36:08.083037+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Calimera Blend Paradise Resort_2026-12-22_11-35_zone_out_+26.0"
+    },
+    {
+      "hotel_name": "Old Palace Resort",
+      "duration_bucket": "",
+      "old_price": 9622.0,
+      "new_price": 10012.0,
+      "price_change": 390.0,
+      "price_change_pct": 4.053211390563292,
+      "timestamp": "2026-12-22 11:35:06.098818+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:36:08.083048+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Old Palace Resort_2026-12-22_11-35_zone_out_+4.1"
+    },
+    {
+      "hotel_name": "Stella Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 9995.0,
+      "new_price": 10315.0,
+      "price_change": 320.0,
+      "price_change_pct": 3.2016008004002,
+      "timestamp": "2026-12-22 11:35:06.098818+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:36:08.083058+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Beach Resort & Spa_2026-12-22_11-35_zone_out_+3.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T04:00:20.939084+00:00",
+    "last_processed_run": "2026-12-22T11:35:06.098818+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 10184.0,
@@ -140,8 +192,8 @@
         "premium_peak": null
       },
       "Pickalbatros Citadel Sahl Hasheesh (ex. Citadel Azur Resort)": {
-        "history_max": 11214.0,
-        "premium_peak": 11214.0
+        "history_max": 12897.0,
+        "premium_peak": 12897.0
       },
       "Pickalbatros Golf Beach Resort": {
         "history_max": 12097.0,
@@ -160,8 +212,8 @@
         "premium_peak": 10787.0
       },
       "Pickalbatros Oasis Port Ghalib (ex. Red Sea Port Ghalib Resort)": {
-        "history_max": 12057.0,
-        "premium_peak": 12057.0
+        "history_max": 12104.0,
+        "premium_peak": 12104.0
       },
       "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
         "history_max": 13017.0,
@@ -384,20 +436,20 @@
         "premium_peak": 11178.0
       },
       "Titanic Beach Spa & Aqua Park": {
-        "history_max": 10183.0,
-        "premium_peak": 10183.0
+        "history_max": 10324.0,
+        "premium_peak": 10324.0
       },
       "Titanic Palace Resort": {
-        "history_max": 10151.0,
-        "premium_peak": 10151.0
+        "history_max": 10290.0,
+        "premium_peak": 10290.0
       },
       "Titanic Pearl": {
         "history_max": 9377.0,
         "premium_peak": null
       },
       "Titanic Royal": {
-        "history_max": 11371.0,
-        "premium_peak": 11371.0
+        "history_max": 11534.0,
+        "premium_peak": 11534.0
       },
       "Tropitel Sahl Hasheesh": {
         "history_max": 11256.0,
@@ -556,8 +608,8 @@
         "premium_peak": 14866.0
       },
       "Jaz Aquaviva": {
-        "history_max": 11142.0,
-        "premium_peak": 11142.0
+        "history_max": 11837.0,
+        "premium_peak": 11837.0
       },
       "Jaz Aquamarine Resort": {
         "history_max": 10887.0,
@@ -612,8 +664,8 @@
         "premium_peak": 13637.0
       },
       "Calimera Blend Paradise Resort": {
-        "history_max": 8138.0,
-        "premium_peak": null
+        "history_max": 10257.0,
+        "premium_peak": 10257.0
       },
       "Charmillion Garden Aqua Park": {
         "history_max": 10269.0,
@@ -830,6 +882,14 @@
       "Premier Le Reve & Spa": {
         "history_max": 19947.0,
         "premium_peak": 19947.0
+      },
+      "Jaz Elite Riviera": {
+        "history_max": 19657.0,
+        "premium_peak": 19657.0
+      },
+      "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)": {
+        "history_max": 17942.0,
+        "premium_peak": 17942.0
       }
     }
   }

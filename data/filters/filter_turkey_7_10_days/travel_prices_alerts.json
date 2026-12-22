@@ -169,10 +169,36 @@
       "created_at": "2026-12-21T22:44:05.983704+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Unique Life Style_2026-12-21_22-43_zone_out_+23.5"
+    },
+    {
+      "hotel_name": "Seven Seas Life",
+      "duration_bucket": "",
+      "old_price": 8647.0,
+      "new_price": 8647.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 11:37:08.311274+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:38:18.672107+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Life_2026-12-22_11-37_zone_out_gone"
+    },
+    {
+      "hotel_name": "Trendy Perge Resort & Suites",
+      "duration_bucket": "",
+      "old_price": 8064.0,
+      "new_price": 11547.0,
+      "price_change": 3483.0,
+      "price_change_pct": 43.191964285714285,
+      "timestamp": "2026-12-22 11:37:08.311274+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:38:18.672150+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Trendy Perge Resort & Suites_2026-12-22_11-37_zone_out_+43.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T04:02:03.026324+00:00",
+    "last_processed_run": "2026-12-22T11:37:08.311274+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 8147.0,
@@ -411,8 +437,8 @@
         "premium_peak": null
       },
       "Trendy Perge Resort & Suites": {
-        "history_max": 8064.0,
-        "premium_peak": null
+        "history_max": 11547.0,
+        "premium_peak": 11547.0
       },
       "Tusan Beach Resort": {
         "history_max": 6763.0,
@@ -643,7 +669,7 @@
         "premium_peak": null
       },
       "Beach Club Doganay": {
-        "history_max": 5554.0,
+        "history_max": 5702.0,
         "premium_peak": null
       },
       "Cornelia Diamond Golf Resort & SPA": {

@@ -26,10 +26,23 @@
       "created_at": "2026-12-22T03:57:29.306190+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Chrysomare_2026-12-22_03-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Eleni Resort (ex. Eleni Holiday Village)",
+      "duration_bucket": "",
+      "old_price": 3861.0,
+      "new_price": 3448.0,
+      "price_change": -413.0,
+      "price_change_pct": -10.696710696710698,
+      "timestamp": "2026-12-22 11:33:30.293213+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T11:33:45.201168+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Eleni Resort (ex. Eleni Holiday Village)_2026-12-22_11-33_-10.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T03:57:17.838190+00:00",
+    "last_processed_run": "2026-12-22T11:33:30.293213+00:00",
     "premium_state": {
       "Aquamare Beach & Spa": {
         "history_max": 4979.0,
@@ -113,6 +126,10 @@
       },
       "Constantinou Bros Athena Beach (Paphos)": {
         "history_max": 4577.0,
+        "premium_peak": null
+      },
+      "Constantinos The Great Beach": {
+        "history_max": 3897.0,
         "premium_peak": null
       }
     }

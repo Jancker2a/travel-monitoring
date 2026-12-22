@@ -741,10 +741,88 @@
       "created_at": "2026-12-22T04:03:27.004770+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sealife Family Resort_2026-12-22_04-03_comeback_27.5"
+    },
+    {
+      "hotel_name": "Xanadu Resort",
+      "duration_bucket": "",
+      "old_price": 11356.0,
+      "new_price": 13958.0,
+      "price_change": 2602.0,
+      "price_change_pct": 22.91299753434308,
+      "timestamp": "2026-12-22 11:38:38.439098+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T11:39:03.342131+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Xanadu Resort_2026-12-22_11-38_+22.9"
+    },
+    {
+      "hotel_name": "Grand Park Lara",
+      "duration_bucket": "",
+      "old_price": 9623.0,
+      "new_price": 8683.0,
+      "price_change": -940.0,
+      "price_change_pct": -9.768263535280058,
+      "timestamp": "2026-12-22 11:38:38.439098+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T11:39:03.342186+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Park Lara_2026-12-22_11-38_-9.8"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 10181.0,
+      "new_price": 10997.0,
+      "price_change": 816.0,
+      "price_change_pct": 8.014929771142324,
+      "timestamp": "2026-12-22 11:38:38.439098+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T11:39:03.342205+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-22_11-38_+8.0"
+    },
+    {
+      "hotel_name": "Trendy Perge Resort & Suites",
+      "duration_bucket": "",
+      "old_price": 9036.0,
+      "new_price": 9036.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 11:38:38.439098+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T11:39:03.342236+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Trendy Perge Resort & Suites_2026-12-22_11-38_zone_out_gone"
+    },
+    {
+      "hotel_name": "Titanic Deluxe Lara (ex. Titanic Beach Lara)",
+      "duration_bucket": "",
+      "old_price": 16083.0,
+      "new_price": 13769.0,
+      "price_change": -2314.0,
+      "price_change_pct": -14.387862960890383,
+      "timestamp": "2026-12-22 11:38:38.439098+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-22T11:39:03.342270+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Deluxe Lara (ex. Titanic Beach Lara)_2026-12-22_11-38_comeback_14.4"
+    },
+    {
+      "hotel_name": "The Sense Deluxe",
+      "duration_bucket": "",
+      "old_price": 15417.0,
+      "new_price": 13041.0,
+      "price_change": -2376.0,
+      "price_change_pct": -15.411558669001751,
+      "timestamp": "2026-12-22 11:38:38.439098+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-22T11:39:03.342289+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Sense Deluxe_2026-12-22_11-38_comeback_15.4"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T04:03:06.907918+00:00",
+    "last_processed_run": "2026-12-22T11:38:38.439098+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16567.0,
@@ -883,7 +961,7 @@
         "premium_peak": 15019.0
       },
       "Sural Resort": {
-        "history_max": 10830.0,
+        "history_max": 10889.0,
         "premium_peak": null
       },
       "Side Star Resort": {
@@ -899,7 +977,7 @@
         "premium_peak": null
       },
       "Side Royal Palace": {
-        "history_max": 11153.0,
+        "history_max": 11439.0,
         "premium_peak": null
       },
       "Side Prenses": {
@@ -991,7 +1069,7 @@
         "premium_peak": 17817.0
       },
       "Alaiye Kleopatra": {
-        "history_max": 9620.0,
+        "history_max": 9680.0,
         "premium_peak": null
       },
       "Akka Alinda": {
@@ -999,7 +1077,7 @@
         "premium_peak": null
       },
       "Adalya Elite Lara": {
-        "history_max": 12562.0,
+        "history_max": 12847.0,
         "premium_peak": null
       },
       "Diamond De Luxe ( Colakli)": {
@@ -1011,7 +1089,7 @@
         "premium_peak": null
       },
       "Xanadu Resort": {
-        "history_max": 12421.0,
+        "history_max": 13958.0,
         "premium_peak": null
       },
       "Gardenia (Alanya)": {
@@ -1043,7 +1121,7 @@
         "premium_peak": null
       },
       "Side Star Park": {
-        "history_max": 13742.0,
+        "history_max": 13858.0,
         "premium_peak": null
       },
       "Sueno Golf Belek": {
@@ -1095,7 +1173,7 @@
         "premium_peak": 14078.0
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
-        "history_max": 10861.0,
+        "history_max": 10863.0,
         "premium_peak": null
       },
       "Seven Seas Life": {
