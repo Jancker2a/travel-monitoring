@@ -390,10 +390,62 @@
       "created_at": "2026-12-22T11:35:06.099811+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Three Corners Sunny Beach_2026-12-22_11-33_zone_out_gone"
+    },
+    {
+      "hotel_name": "Jaz Sharm Dreams Resort",
+      "duration_bucket": "",
+      "old_price": 7861.0,
+      "new_price": 6929.0,
+      "price_change": -932.0,
+      "price_change_pct": -11.855997964635542,
+      "timestamp": "2026-12-22 19:19:07.763427+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:20:37.691025+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Sharm Dreams Resort_2026-12-22_19-19_-11.9"
+    },
+    {
+      "hotel_name": "Rosetta & Spa",
+      "duration_bucket": "",
+      "old_price": 7306.0,
+      "new_price": 6375.0,
+      "price_change": -931.0,
+      "price_change_pct": -12.742950999178756,
+      "timestamp": "2026-12-22 19:19:07.763427+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:20:37.691076+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rosetta & Spa_2026-12-22_19-19_-12.7"
+    },
+    {
+      "hotel_name": "Sharm Bride Resort Aqua & Spa (ex. Aqua Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 4981.0,
+      "new_price": 4322.0,
+      "price_change": -659.0,
+      "price_change_pct": -13.230275045171652,
+      "timestamp": "2026-12-22 19:19:07.763427+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:20:37.691143+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sharm Bride Resort Aqua & Spa (ex. Aqua Resort & Spa)_2026-12-22_19-19_-13.2"
+    },
+    {
+      "hotel_name": "Pickalbatros Portofino Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 9299.0,
+      "new_price": 9299.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 19:19:07.763427+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T19:20:37.691198+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Portofino Marsa Alam_2026-12-22_19-19_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T11:33:28.754240+00:00",
+    "last_processed_run": "2026-12-22T19:19:07.763427+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 4789.0,
@@ -720,7 +772,7 @@
         "premium_peak": null
       },
       "Naama Bay Hotel & Resort": {
-        "history_max": 8193.0,
+        "history_max": 8235.0,
         "premium_peak": null
       },
       "Shams Safaga": {
@@ -792,7 +844,7 @@
         "premium_peak": null
       },
       "Pickalbatros Dana Beach Resort": {
-        "history_max": 7013.0,
+        "history_max": 7152.0,
         "premium_peak": null
       },
       "Royal Star Beach Resort (ex Three Corners)": {
@@ -960,7 +1012,7 @@
         "premium_peak": null
       },
       "Shams Lodge Resort": {
-        "history_max": 7201.0,
+        "history_max": 7337.0,
         "premium_peak": null
       },
       "Naama Bay Promenade Mountain Resort": {
@@ -1120,7 +1172,7 @@
         "premium_peak": null
       },
       "Three Corners Fayrouz Plaza Beach Resort": {
-        "history_max": 6026.0,
+        "history_max": 6046.0,
         "premium_peak": null
       },
       "Charmillion Club Resort": {
@@ -1380,7 +1432,7 @@
         "premium_peak": null
       },
       "Eagles Paradise Abu Soma Resort": {
-        "history_max": 4141.0,
+        "history_max": 4237.0,
         "premium_peak": null
       },
       "Sunrise Serano Club Resort": {
@@ -1540,7 +1592,7 @@
         "premium_peak": null
       },
       "DoubleTree by Hilton Sharm El Sheikh - Sharm Bay": {
-        "history_max": 6542.0,
+        "history_max": 6639.0,
         "premium_peak": null
       },
       "Aldiana Club Naga Bay": {
@@ -1577,6 +1629,10 @@
       },
       "Pickalbatros Portofino Marsa Alam": {
         "history_max": 9299.0,
+        "premium_peak": null
+      },
+      "Sentido Mamlouk Palace Resort & Spa (ex Sunrise)": {
+        "history_max": 9155.0,
         "premium_peak": null
       }
     }

@@ -195,10 +195,114 @@
       "created_at": "2026-12-22T11:38:18.672150+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Trendy Perge Resort & Suites_2026-12-22_11-37_zone_out_+43.2"
+    },
+    {
+      "hotel_name": "Seher Sun Palace Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 6937.0,
+      "new_price": 7945.0,
+      "price_change": 1008.0,
+      "price_change_pct": 14.530776992936428,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T19:27:27.425831+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seher Sun Palace Resort & Spa_2026-12-22_19-26_+14.5"
+    },
+    {
+      "hotel_name": "Side Royal Palace",
+      "duration_bucket": "",
+      "old_price": 6583.0,
+      "new_price": 5614.0,
+      "price_change": -969.0,
+      "price_change_pct": -14.71973264469087,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:27:27.425885+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Royal Palace_2026-12-22_19-26_-14.7"
+    },
+    {
+      "hotel_name": "Fame Residence Lara (Antalya)",
+      "duration_bucket": "",
+      "old_price": 7333.0,
+      "new_price": 6364.0,
+      "price_change": -969.0,
+      "price_change_pct": -13.214237010773216,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:27:27.425909+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Fame Residence Lara (Antalya)_2026-12-22_19-26_-13.2"
+    },
+    {
+      "hotel_name": "Trendy Aspendos Beach",
+      "duration_bucket": "",
+      "old_price": 6413.0,
+      "new_price": 5444.0,
+      "price_change": -969.0,
+      "price_change_pct": -15.109932948697956,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:27:27.425930+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Trendy Aspendos Beach_2026-12-22_19-26_-15.1"
+    },
+    {
+      "hotel_name": "Le Bleu Resort",
+      "duration_bucket": "",
+      "old_price": 8281.0,
+      "new_price": 6381.0,
+      "price_change": -1900.0,
+      "price_change_pct": -22.944088878154812,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:27:27.425954+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Le Bleu Resort_2026-12-22_19-26_-22.9"
+    },
+    {
+      "hotel_name": "Aydinbey Queens Palace & Spa",
+      "duration_bucket": "",
+      "old_price": 6339.0,
+      "new_price": 5370.0,
+      "price_change": -969.0,
+      "price_change_pct": -15.286322763842877,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:27:27.425974+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aydinbey Queens Palace & Spa_2026-12-22_19-26_-15.3"
+    },
+    {
+      "hotel_name": "Ramada By Wyndham Istanbul Pera",
+      "duration_bucket": "",
+      "old_price": 6198.0,
+      "new_price": 7017.0,
+      "price_change": 819.0,
+      "price_change_pct": 13.213939980638918,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T19:27:27.425997+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada By Wyndham Istanbul Pera_2026-12-22_19-26_+13.2"
+    },
+    {
+      "hotel_name": "Unique Life Style",
+      "duration_bucket": "",
+      "old_price": 11905.0,
+      "new_price": 9585.0,
+      "price_change": -2320.0,
+      "price_change_pct": -19.487610247795047,
+      "timestamp": "2026-12-22 19:26:16.627941+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-22T19:27:27.426060+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Unique Life Style_2026-12-22_19-26_comeback_19.5"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T11:37:08.311274+00:00",
+    "last_processed_run": "2026-12-22T19:26:16.627941+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 8147.0,
@@ -265,7 +369,7 @@
         "premium_peak": null
       },
       "Ramada By Wyndham Istanbul Pera": {
-        "history_max": 6471.0,
+        "history_max": 7017.0,
         "premium_peak": null
       },
       "Ramada Plaza Antalya": {
@@ -289,7 +393,7 @@
         "premium_peak": 10037.0
       },
       "Yenisehir Palas": {
-        "history_max": 8160.0,
+        "history_max": 8313.0,
         "premium_peak": null
       },
       "Megasaray Mount Erciyes": {
@@ -329,8 +433,8 @@
         "premium_peak": null
       },
       "Lasagrada Istanbul": {
-        "history_max": 10380.0,
-        "premium_peak": 10380.0
+        "history_max": 10659.0,
+        "premium_peak": 10659.0
       },
       "Regnum Carya Golf & Spa Resort": {
         "history_max": 18530.0,
@@ -481,8 +585,8 @@
         "premium_peak": null
       },
       "Sofitel Istanbul Taksim": {
-        "history_max": 16412.0,
-        "premium_peak": 16412.0
+        "history_max": 16664.0,
+        "premium_peak": 16664.0
       },
       "Side Star Resort": {
         "history_max": 6755.0,
@@ -529,7 +633,7 @@
         "premium_peak": 10296.0
       },
       "Seher Sun Palace Resort & Spa": {
-        "history_max": 7087.0,
+        "history_max": 7945.0,
         "premium_peak": null
       },
       "Sheraton Istanbul City Center": {
@@ -573,8 +677,8 @@
         "premium_peak": null
       },
       "Hilton Maslak": {
-        "history_max": 14868.0,
-        "premium_peak": 14868.0
+        "history_max": 14918.0,
+        "premium_peak": 14918.0
       },
       "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
         "history_max": 6998.0,
@@ -681,8 +785,8 @@
         "premium_peak": null
       },
       "Conrad Istanbul Bosphorus": {
-        "history_max": 15002.0,
-        "premium_peak": 15002.0
+        "history_max": 15098.0,
+        "premium_peak": 15098.0
       },
       "Castival (ex. La Grande Resort & Spa)": {
         "history_max": 4925.0,
@@ -705,8 +809,8 @@
         "premium_peak": 14177.0
       },
       "GLK Premier The Home Suites And Spa": {
-        "history_max": 10343.0,
-        "premium_peak": 10343.0
+        "history_max": 10622.0,
+        "premium_peak": 10622.0
       },
       "Aydinbey Kings Palace": {
         "history_max": 5132.0,
@@ -749,28 +853,36 @@
         "premium_peak": null
       },
       "Hilton Istanbul Bosphorus": {
-        "history_max": 14476.0,
-        "premium_peak": 14476.0
+        "history_max": 14737.0,
+        "premium_peak": 14737.0
       },
       "Hilton Istanbul Bakirkoy": {
-        "history_max": 11846.0,
-        "premium_peak": 11846.0
+        "history_max": 12119.0,
+        "premium_peak": 12119.0
       },
       "Gloria Serenity Resort": {
-        "history_max": 13371.0,
-        "premium_peak": 13371.0
+        "history_max": 14395.0,
+        "premium_peak": 14395.0
       },
       "Akra Kemer (ex. Kemer Barut Collection)": {
         "history_max": 7368.0,
         "premium_peak": null
       },
       "Hagia Sofia Mansions Curio by Hilton (ex. Yesil Ev)": {
-        "history_max": 13592.0,
-        "premium_peak": 13592.0
+        "history_max": 13857.0,
+        "premium_peak": 13857.0
       },
       "Gloria Verde Resort": {
         "history_max": 9165.0,
         "premium_peak": null
+      },
+      "Rixos Pera Istanbul": {
+        "history_max": 11222.0,
+        "premium_peak": 11222.0
+      },
+      "Rixos Taksim Istanbul": {
+        "history_max": 12870.0,
+        "premium_peak": 12870.0
       }
     }
   }

@@ -351,10 +351,88 @@
       "created_at": "2026-12-22T11:39:20.972439+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Xanadu Resort_2026-12-22_11-38_zone_out_gone"
+    },
+    {
+      "hotel_name": "Porto Bello",
+      "duration_bucket": "",
+      "old_price": 13299.0,
+      "new_price": 9870.0,
+      "price_change": -3429.0,
+      "price_change_pct": -25.78389352582901,
+      "timestamp": "2026-12-22 19:28:01.129869+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:28:26.622838+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Porto Bello_2026-12-22_19-28_-25.8"
+    },
+    {
+      "hotel_name": "Sealife Family Resort",
+      "duration_bucket": "",
+      "old_price": 13636.0,
+      "new_price": 10002.0,
+      "price_change": -3634.0,
+      "price_change_pct": -26.650044001173363,
+      "timestamp": "2026-12-22 19:28:01.129869+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:28:26.622874+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sealife Family Resort_2026-12-22_19-28_-26.7"
+    },
+    {
+      "hotel_name": "Swandor Topkapi Palace (ex WOW)",
+      "duration_bucket": "",
+      "old_price": 13525.0,
+      "new_price": 16752.0,
+      "price_change": 3227.0,
+      "price_change_pct": 23.85951940850277,
+      "timestamp": "2026-12-22 19:28:01.129869+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T19:28:26.622893+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swandor Topkapi Palace (ex WOW)_2026-12-22_19-28_+23.9"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 12406.0,
+      "new_price": 12406.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 19:28:01.129869+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T19:28:26.622920+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-22_19-28_zone_out_gone"
+    },
+    {
+      "hotel_name": "Kaila City (ex. K House)",
+      "duration_bucket": "",
+      "old_price": 14665.0,
+      "new_price": 14665.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 19:28:01.129869+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T19:28:26.622934+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kaila City (ex. K House)_2026-12-22_19-28_zone_out_gone"
+    },
+    {
+      "hotel_name": "Ramada Plaza Antalya",
+      "duration_bucket": "",
+      "old_price": 15084.0,
+      "new_price": 15084.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 19:28:01.129869+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T19:28:26.622946+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Plaza Antalya_2026-12-22_19-28_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T11:38:54.004557+00:00",
+    "last_processed_run": "2026-12-22T19:28:01.129869+00:00",
     "premium_state": {
       "Akka Alinda": {
         "history_max": 19890.0,
@@ -473,7 +551,7 @@
         "premium_peak": null
       },
       "Tusan Beach Resort": {
-        "history_max": 16519.0,
+        "history_max": 16622.0,
         "premium_peak": null
       },
       "Trendy Perge Resort & Suites": {
@@ -493,7 +571,7 @@
         "premium_peak": null
       },
       "Swandor Topkapi Palace (ex WOW)": {
-        "history_max": 13663.0,
+        "history_max": 16752.0,
         "premium_peak": null
       },
       "Susesi Luxury Resort": {
@@ -533,7 +611,7 @@
         "premium_peak": null
       },
       "Korumar Deluxe": {
-        "history_max": 16601.0,
+        "history_max": 16704.0,
         "premium_peak": null
       },
       "Papillon Zeugma Reluxury": {
@@ -541,11 +619,11 @@
         "premium_peak": null
       },
       "Pine Bay Holiday Resort": {
-        "history_max": 18696.0,
-        "premium_peak": 18696.0
+        "history_max": 18798.0,
+        "premium_peak": 18798.0
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
-        "history_max": 15163.0,
+        "history_max": 15794.0,
         "premium_peak": null
       },
       "Voyage Belek Golf & Spa": {
@@ -565,7 +643,7 @@
         "premium_peak": null
       },
       "Royal Wings": {
-        "history_max": 16177.0,
+        "history_max": 16808.0,
         "premium_peak": null
       },
       "Seaden Quality Resort & Spa": {
@@ -587,6 +665,10 @@
       "Xanadu Resort": {
         "history_max": 15721.0,
         "premium_peak": null
+      },
+      "Gloria Verde Resort": {
+        "history_max": 19935.0,
+        "premium_peak": 19935.0
       }
     }
   }

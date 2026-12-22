@@ -1,8 +1,61 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Ozcelik",
+      "duration_bucket": "",
+      "old_price": 14683.0,
+      "new_price": 12982.0,
+      "price_change": -1701.0,
+      "price_change_pct": -11.584825989239256,
+      "timestamp": "2026-12-22 19:22:48.440272+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T19:24:26.604987+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ozcelik_2026-12-22_19-22_-11.6"
+    },
+    {
+      "hotel_name": "Delta by Marriott Bodrum",
+      "duration_bucket": "",
+      "old_price": 15937.0,
+      "new_price": 15937.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 19:22:48.440272+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T19:24:26.605057+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Delta by Marriott Bodrum_2026-12-22_19-22_zone_out_gone"
+    },
+    {
+      "hotel_name": "Dizalya Palm Garden",
+      "duration_bucket": "",
+      "old_price": 15729.0,
+      "new_price": 16029.0,
+      "price_change": 300.0,
+      "price_change_pct": 1.9073049780659928,
+      "timestamp": "2026-12-22 19:22:48.440272+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T19:24:26.605084+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dizalya Palm Garden_2026-12-22_19-22_zone_out_+1.9"
+    },
+    {
+      "hotel_name": "Victory Resort",
+      "duration_bucket": "",
+      "old_price": 18688.0,
+      "new_price": 15015.0,
+      "price_change": -3673.0,
+      "price_change_pct": -19.654323630136986,
+      "timestamp": "2026-12-22 19:22:48.440272+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-22T19:24:26.605130+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Victory Resort_2026-12-22_19-22_comeback_19.7"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2026-12-22T03:59:53.502161+00:00",
+    "last_processed_run": "2026-12-22T19:22:48.440272+00:00",
     "premium_state": {
       "A Good Life Utopia Family Resort (ex. Water Planet & Aquapark)": {
         "history_max": 16288.0,
@@ -77,8 +130,8 @@
         "premium_peak": null
       },
       "Horus Paradise Luxury Resort": {
-        "history_max": 17143.0,
-        "premium_peak": 17143.0
+        "history_max": 17714.0,
+        "premium_peak": 17714.0
       },
       "Grand Seker": {
         "history_max": 15691.0,
@@ -133,7 +186,7 @@
         "premium_peak": 16817.0
       },
       "Seher Resort & Spa": {
-        "history_max": 15241.0,
+        "history_max": 15479.0,
         "premium_peak": null
       },
       "Justiniano Deluxe Resort": {
@@ -145,7 +198,7 @@
         "premium_peak": 18545.0
       },
       "Seher Sun Palace Resort & Spa": {
-        "history_max": 14953.0,
+        "history_max": 15659.0,
         "premium_peak": null
       },
       "Jadore Deluxe": {
@@ -549,8 +602,8 @@
         "premium_peak": 19258.0
       },
       "Zena Resort": {
-        "history_max": 16753.0,
-        "premium_peak": 16753.0
+        "history_max": 16950.0,
+        "premium_peak": 16950.0
       },
       "Lalila Blue Suites": {
         "history_max": 18622.0,
@@ -689,8 +742,8 @@
         "premium_peak": 18869.0
       },
       "Berry Blue": {
-        "history_max": 16829.0,
-        "premium_peak": 16829.0
+        "history_max": 16894.0,
+        "premium_peak": 16894.0
       },
       "Beach Club Doganay": {
         "history_max": 16028.0,
@@ -801,8 +854,8 @@
         "premium_peak": null
       },
       "Catamaran Quality Times (ex. Catamaran Resort)": {
-        "history_max": 16045.0,
-        "premium_peak": 16045.0
+        "history_max": 16670.0,
+        "premium_peak": 16670.0
       },
       "Castival (ex. La Grande Resort & Spa)": {
         "history_max": 14777.0,
@@ -829,8 +882,8 @@
         "premium_peak": null
       },
       "Asteria Family Belek": {
-        "history_max": 18676.0,
-        "premium_peak": 18676.0
+        "history_max": 19596.0,
+        "premium_peak": 19596.0
       },
       "Asteria Ephesus Kusadasi": {
         "history_max": 14757.0,
@@ -993,8 +1046,8 @@
         "premium_peak": 16277.0
       },
       "Club Nena (Side)": {
-        "history_max": 16674.0,
-        "premium_peak": 16674.0
+        "history_max": 16862.0,
+        "premium_peak": 16862.0
       },
       "Perre La Mer Resort & Spa (ex. La Mer)": {
         "history_max": 14301.0,
@@ -1061,8 +1114,8 @@
         "premium_peak": null
       },
       "Dizalya Palm Garden": {
-        "history_max": 15729.0,
-        "premium_peak": null
+        "history_max": 16029.0,
+        "premium_peak": 16029.0
       },
       "Sultan of Side": {
         "history_max": 13975.0,
@@ -1187,6 +1240,34 @@
       "L' Oceanica Beach Resort (Kemer)": {
         "history_max": 16675.0,
         "premium_peak": 16675.0
+      },
+      "The Norm Oriental (ex. Asteria Kemer Resort)": {
+        "history_max": 19872.0,
+        "premium_peak": 19872.0
+      },
+      "Turan Prince": {
+        "history_max": 19904.0,
+        "premium_peak": 19904.0
+      },
+      "Victory Be Mine": {
+        "history_max": 14717.0,
+        "premium_peak": null
+      },
+      "Starlight Resort & Convention Center (Side)": {
+        "history_max": 19719.0,
+        "premium_peak": 19719.0
+      },
+      "Victory Volare": {
+        "history_max": 14717.0,
+        "premium_peak": null
+      },
+      "Porto Bello": {
+        "history_max": 18582.0,
+        "premium_peak": 18582.0
+      },
+      "Barut Goia (ex. Barut Sunwing Side Beach)": {
+        "history_max": 19579.0,
+        "premium_peak": 19579.0
       }
     }
   }
