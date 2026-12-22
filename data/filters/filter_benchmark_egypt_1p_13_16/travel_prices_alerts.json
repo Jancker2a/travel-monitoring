@@ -195,10 +195,75 @@
       "created_at": "2026-12-21T22:41:15.369809+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Steigenberger Alcazar_2026-12-21_22-39_zone_out_gone"
+    },
+    {
+      "hotel_name": "Jasmine Palace",
+      "duration_bucket": "",
+      "old_price": 7799.0,
+      "new_price": 6426.0,
+      "price_change": -1373.0,
+      "price_change_pct": -17.60482113091422,
+      "timestamp": "2026-12-22 03:57:17.695927+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T03:58:24.997432+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jasmine Palace_2026-12-22_03-57_-17.6"
+    },
+    {
+      "hotel_name": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)",
+      "duration_bucket": "",
+      "old_price": 3159.0,
+      "new_price": 4532.0,
+      "price_change": 1373.0,
+      "price_change_pct": 43.463121240899014,
+      "timestamp": "2026-12-22 03:57:17.695927+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T03:58:24.997474+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)_2026-12-22_03-57_+43.5"
+    },
+    {
+      "hotel_name": "Hilton Marsa Alam Nubian Resort",
+      "duration_bucket": "",
+      "old_price": 7080.0,
+      "new_price": 6418.0,
+      "price_change": -662.0,
+      "price_change_pct": -9.350282485875706,
+      "timestamp": "2026-12-22 03:57:17.695927+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T03:58:24.997489+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Hilton Marsa Alam Nubian Resort_2026-12-22_03-57_-9.4"
+    },
+    {
+      "hotel_name": "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)",
+      "duration_bucket": "",
+      "old_price": 7553.0,
+      "new_price": 8391.0,
+      "price_change": 838.0,
+      "price_change_pct": 11.094929167218325,
+      "timestamp": "2026-12-22 03:57:17.695927+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T03:58:24.997506+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Safir Sharm Waterfalls Resort (ex Hilton Waterfalls Resort)_2026-12-22_03-57_+11.1"
+    },
+    {
+      "hotel_name": "V Hotel Sharm",
+      "duration_bucket": "",
+      "old_price": 8968.0,
+      "new_price": 8968.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 03:57:17.695927+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T03:58:24.997568+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Hotel Sharm_2026-12-22_03-57_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-21T22:39:55.854170+00:00",
+    "last_processed_run": "2026-12-22T03:57:17.695927+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 4789.0,
@@ -549,7 +614,7 @@
         "premium_peak": null
       },
       "Pickalbatros Palace Resort": {
-        "history_max": 6647.0,
+        "history_max": 6684.0,
         "premium_peak": null
       },
       "Romance Regency Club": {
@@ -609,7 +674,7 @@
         "premium_peak": null
       },
       "Pickalbatros Citadel Sahl Hasheesh (ex. Citadel Azur Resort)": {
-        "history_max": 8136.0,
+        "history_max": 8148.0,
         "premium_peak": null
       },
       "Rewaya Majestic Resort": {
@@ -697,7 +762,7 @@
         "premium_peak": null
       },
       "Pickalbatros Blu Spa Resort Hurghada": {
-        "history_max": 10904.0,
+        "history_max": 11045.0,
         "premium_peak": null
       },
       "Pickalbatros Aqua Vista Resort": {
@@ -705,7 +770,7 @@
         "premium_peak": null
       },
       "Palace Beach by White Valley Hotels & Resorts": {
-        "history_max": 4117.0,
+        "history_max": 4342.0,
         "premium_peak": null
       },
       "Serenity Sky Arc": {
@@ -1181,7 +1246,7 @@
         "premium_peak": null
       },
       "Albatros Makadi Resort (ex Royal Pharaohs Makadi)": {
-        "history_max": 6546.0,
+        "history_max": 6619.0,
         "premium_peak": null
       },
       "Eagles Paradise Abu Soma Resort": {
@@ -1309,7 +1374,7 @@
         "premium_peak": null
       },
       "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)": {
-        "history_max": 3159.0,
+        "history_max": 4532.0,
         "premium_peak": null
       },
       "Amarina Abu Soma Resort": {
@@ -1374,6 +1439,10 @@
       },
       "Park Regency Resort (ex. Hyatt)": {
         "history_max": 8858.0,
+        "premium_peak": null
+      },
+      "Bella Vista (Hurghada)": {
+        "history_max": 6867.0,
         "premium_peak": null
       }
     }

@@ -104,10 +104,75 @@
       "created_at": "2026-12-21T22:44:00.914262+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Acapulco Resort_2026-12-21_22-43_+10.0"
+    },
+    {
+      "hotel_name": "Park Beach",
+      "duration_bucket": "",
+      "old_price": 7087.0,
+      "new_price": 9547.0,
+      "price_change": 2460.0,
+      "price_change_pct": 34.71144348807676,
+      "timestamp": "2026-12-22 04:02:25.694973+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:41.234703+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Park Beach_2026-12-22_04-02_+34.7"
+    },
+    {
+      "hotel_name": "Louis Phaethon Beach",
+      "duration_bucket": "",
+      "old_price": 7067.0,
+      "new_price": 9614.0,
+      "price_change": 2547.0,
+      "price_change_pct": 36.0407527946795,
+      "timestamp": "2026-12-22 04:02:25.694973+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:41.234737+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Louis Phaethon Beach_2026-12-22_04-02_+36.0"
+    },
+    {
+      "hotel_name": "King Evelthon Beach Hotel and Resort",
+      "duration_bucket": "",
+      "old_price": 8677.0,
+      "new_price": 9830.0,
+      "price_change": 1153.0,
+      "price_change_pct": 13.288002765932927,
+      "timestamp": "2026-12-22 04:02:25.694973+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:41.234756+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "King Evelthon Beach Hotel and Resort_2026-12-22_04-02_+13.3"
+    },
+    {
+      "hotel_name": "Leonardo Cypria Bay (ex Sentido)",
+      "duration_bucket": "",
+      "old_price": 8037.0,
+      "new_price": 10302.0,
+      "price_change": 2265.0,
+      "price_change_pct": 28.182157521463232,
+      "timestamp": "2026-12-22 04:02:25.694973+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:41.234768+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Leonardo Cypria Bay (ex Sentido)_2026-12-22_04-02_+28.2"
+    },
+    {
+      "hotel_name": "Grand Resort (Limassol)",
+      "duration_bucket": "",
+      "old_price": 12727.0,
+      "new_price": 14279.0,
+      "price_change": 1552.0,
+      "price_change_pct": 12.194547026007701,
+      "timestamp": "2026-12-22 04:02:25.694973+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T04:02:41.234787+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Resort (Limassol)_2026-12-22_04-02_zone_out_+12.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-21T22:43:44.255148+00:00",
+    "last_processed_run": "2026-12-22T04:02:25.694973+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 9667.0,
@@ -118,7 +183,7 @@
         "premium_peak": null
       },
       "King Evelthon Beach Hotel and Resort": {
-        "history_max": 8849.0,
+        "history_max": 9830.0,
         "premium_peak": null
       },
       "Mayfair Gardens": {
@@ -126,7 +191,7 @@
         "premium_peak": null
       },
       "Kaya Artemis": {
-        "history_max": 10957.0,
+        "history_max": 11348.0,
         "premium_peak": null
       },
       "Theo Sunset Bay Holiday Village (Pafos)": {
@@ -138,11 +203,11 @@
         "premium_peak": null
       },
       "Grand Resort (Limassol)": {
-        "history_max": 13825.0,
-        "premium_peak": null
+        "history_max": 14279.0,
+        "premium_peak": 14279.0
       },
       "Navarria": {
-        "history_max": 9677.0,
+        "history_max": 10014.0,
         "premium_peak": null
       },
       "Eleni Resort (ex. Eleni Holiday Village)": {
@@ -154,7 +219,7 @@
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 8067.0,
+        "history_max": 9614.0,
         "premium_peak": null
       },
       "Constantinos The Great Beach": {
@@ -190,11 +255,11 @@
         "premium_peak": null
       },
       "Concorde Aria": {
-        "history_max": 13317.0,
+        "history_max": 13677.0,
         "premium_peak": null
       },
       "Park Beach": {
-        "history_max": 8827.0,
+        "history_max": 9547.0,
         "premium_peak": null
       },
       "Chrysomare": {
@@ -203,6 +268,10 @@
       },
       "Limak Cyprus Deluxe": {
         "history_max": 13581.0,
+        "premium_peak": null
+      },
+      "Mayfair": {
+        "history_max": 9937.0,
         "premium_peak": null
       }
     }

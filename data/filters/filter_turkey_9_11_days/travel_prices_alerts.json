@@ -39,10 +39,75 @@
       "created_at": "2026-12-21T22:43:52.925260+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Royal Seginus_2026-12-21_22-43_+12.5"
+    },
+    {
+      "hotel_name": "Innvista Belek (ex. Vera Verde)",
+      "duration_bucket": "",
+      "old_price": 7271.0,
+      "new_price": 7854.0,
+      "price_change": 583.0,
+      "price_change_pct": 8.018154311649017,
+      "timestamp": "2026-12-22 04:02:16.752937+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:47.897463+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Innvista Belek (ex. Vera Verde)_2026-12-22_04-02_+8.0"
+    },
+    {
+      "hotel_name": "Limak Lara De Luxe",
+      "duration_bucket": "",
+      "old_price": 8123.0,
+      "new_price": 8801.0,
+      "price_change": 678.0,
+      "price_change_pct": 8.346669949526037,
+      "timestamp": "2026-12-22 04:02:16.752937+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:47.897508+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Lara De Luxe_2026-12-22_04-02_+8.3"
+    },
+    {
+      "hotel_name": "Limak Limra",
+      "duration_bucket": "",
+      "old_price": 7002.0,
+      "new_price": 7586.0,
+      "price_change": 584.0,
+      "price_change_pct": 8.340474150242787,
+      "timestamp": "2026-12-22 04:02:16.752937+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:47.897525+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Limra_2026-12-22_04-02_+8.3"
+    },
+    {
+      "hotel_name": "Orange Palace",
+      "duration_bucket": "",
+      "old_price": 7985.0,
+      "new_price": 9125.0,
+      "price_change": 1140.0,
+      "price_change_pct": 14.27676894176581,
+      "timestamp": "2026-12-22 04:02:16.752937+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T04:02:47.897545+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange Palace_2026-12-22_04-02_+14.3"
+    },
+    {
+      "hotel_name": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)",
+      "duration_bucket": "",
+      "old_price": 13162.0,
+      "new_price": 8987.0,
+      "price_change": -4175.0,
+      "price_change_pct": -31.72010332776174,
+      "timestamp": "2026-12-22 04:02:16.752937+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-22T04:02:47.897585+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)_2026-12-22_04-02_comeback_31.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-21T22:43:18.572459+00:00",
+    "last_processed_run": "2026-12-22T04:02:16.752937+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 12233.0,
@@ -89,7 +154,7 @@
         "premium_peak": null
       },
       "Limak Atlantis": {
-        "history_max": 7850.0,
+        "history_max": 7970.0,
         "premium_peak": null
       },
       "Side Royal Style (ex. Side Royal Luxury)": {
@@ -97,7 +162,7 @@
         "premium_peak": null
       },
       "Limak Arcadia Sport Resort": {
-        "history_max": 7618.0,
+        "history_max": 7636.0,
         "premium_peak": null
       },
       "Liberty Lara (Ex Lara Beach)": {
@@ -117,11 +182,11 @@
         "premium_peak": null
       },
       "Innvista Belek (ex. Vera Verde)": {
-        "history_max": 7726.0,
+        "history_max": 7854.0,
         "premium_peak": null
       },
       "Limak Lara De Luxe": {
-        "history_max": 8676.0,
+        "history_max": 8801.0,
         "premium_peak": null
       },
       "Grand Seker": {
@@ -205,7 +270,7 @@
         "premium_peak": null
       },
       "Orange Palace": {
-        "history_max": 8511.0,
+        "history_max": 9125.0,
         "premium_peak": null
       },
       "Porto Bello": {
@@ -347,6 +412,10 @@
       "Diamond De Luxe ( Colakli)": {
         "history_max": 9406.0,
         "premium_peak": null
+      },
+      "Titanic Luxury Collection Belek": {
+        "history_max": 15640.0,
+        "premium_peak": 15640.0
       }
     }
   }
