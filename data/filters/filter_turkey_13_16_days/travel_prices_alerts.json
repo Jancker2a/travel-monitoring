@@ -143,10 +143,88 @@
       "created_at": "2026-12-23T06:00:44.815539+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Limak Lara De Luxe_2026-12-23_06-00_comeback_18.3"
+    },
+    {
+      "hotel_name": "Ramada Resort Lara",
+      "duration_bucket": "",
+      "old_price": 8744.0,
+      "new_price": 9875.0,
+      "price_change": 1131.0,
+      "price_change_pct": 12.934583714547118,
+      "timestamp": "2026-12-23 13:49:04.489548+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-23T13:49:42.321958+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Resort Lara_2026-12-23_13-49_+12.9"
+    },
+    {
+      "hotel_name": "Limak Arcadia Sport Resort",
+      "duration_bucket": "",
+      "old_price": 8276.0,
+      "new_price": 9324.0,
+      "price_change": 1048.0,
+      "price_change_pct": 12.66312228129531,
+      "timestamp": "2026-12-23 13:49:04.489548+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-23T13:49:42.321996+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Arcadia Sport Resort_2026-12-23_13-49_+12.7"
+    },
+    {
+      "hotel_name": "Limak Atlantis",
+      "duration_bucket": "",
+      "old_price": 8786.0,
+      "new_price": 9806.0,
+      "price_change": 1020.0,
+      "price_change_pct": 11.609378556794901,
+      "timestamp": "2026-12-23 13:49:04.489548+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-23T13:49:42.322013+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Atlantis_2026-12-23_13-49_+11.6"
+    },
+    {
+      "hotel_name": "Aska Just in Beach",
+      "duration_bucket": "",
+      "old_price": 6681.0,
+      "new_price": 10100.0,
+      "price_change": 3419.0,
+      "price_change_pct": 51.174973806316416,
+      "timestamp": "2026-12-23 13:49:04.489548+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:49:42.322036+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aska Just in Beach_2026-12-23_13-49_zone_out_+51.2"
+    },
+    {
+      "hotel_name": "Beach Club Doganay",
+      "duration_bucket": "",
+      "old_price": 7618.0,
+      "new_price": 7618.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-23 13:49:04.489548+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:49:42.322047+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Club Doganay_2026-12-23_13-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Limak Lara De Luxe",
+      "duration_bucket": "",
+      "old_price": 9489.0,
+      "new_price": 10971.0,
+      "price_change": 1482.0,
+      "price_change_pct": 15.61808409737591,
+      "timestamp": "2026-12-23 13:49:04.489548+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:49:42.322057+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Lara De Luxe_2026-12-23_13-49_zone_out_+15.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-23T06:00:15.861080+00:00",
+    "last_processed_run": "2026-12-23T13:49:04.489548+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16542.0,
@@ -529,8 +607,8 @@
         "premium_peak": 18817.0
       },
       "Aska Just in Beach": {
-        "history_max": 9844.0,
-        "premium_peak": null
+        "history_max": 10100.0,
+        "premium_peak": 10100.0
       },
       "Delphin Be Grand Resort": {
         "history_max": 18931.0,

@@ -507,10 +507,88 @@
       "created_at": "2026-12-23T06:01:56.123035+00:00",
       "threshold_percent": 8.0,
       "unique_key": "MegaSaray Club Belek_2026-12-23_06-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Melas Resort",
+      "duration_bucket": "",
+      "old_price": 16322.0,
+      "new_price": 14658.0,
+      "price_change": -1664.0,
+      "price_change_pct": -10.194829065065555,
+      "timestamp": "2026-12-23 13:50:20.515456+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-23T13:50:41.236319+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Melas Resort_2026-12-23_13-50_-10.2"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 16200.0,
+      "new_price": 12278.0,
+      "price_change": -3922.0,
+      "price_change_pct": -24.209876543209877,
+      "timestamp": "2026-12-23 13:50:20.515456+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-23T13:50:41.236351+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-23_13-50_-24.2"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 12101.0,
+      "new_price": 12101.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-23 13:50:20.515456+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:50:41.236378+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-23_13-50_zone_out_gone"
+    },
+    {
+      "hotel_name": "Korumar Deluxe",
+      "duration_bucket": "",
+      "old_price": 16713.0,
+      "new_price": 18654.0,
+      "price_change": 1941.0,
+      "price_change_pct": 11.613713875426315,
+      "timestamp": "2026-12-23 13:50:20.515456+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:50:41.236387+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Korumar Deluxe_2026-12-23_13-50_zone_out_+11.6"
+    },
+    {
+      "hotel_name": "Sural Resort",
+      "duration_bucket": "",
+      "old_price": 15114.0,
+      "new_price": 15114.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-23 13:50:20.515456+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:50:41.236395+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sural Resort_2026-12-23_13-50_zone_out_gone"
+    },
+    {
+      "hotel_name": "Tusan Beach Resort",
+      "duration_bucket": "",
+      "old_price": 16631.0,
+      "new_price": 18711.0,
+      "price_change": 2080.0,
+      "price_change_pct": 12.506764475978594,
+      "timestamp": "2026-12-23 13:50:20.515456+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T13:50:41.236402+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Tusan Beach Resort_2026-12-23_13-50_zone_out_+12.5"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-23T06:01:41.826897+00:00",
+    "last_processed_run": "2026-12-23T13:50:20.515456+00:00",
     "premium_state": {
       "Akka Alinda": {
         "history_max": 19890.0,
@@ -629,8 +707,8 @@
         "premium_peak": null
       },
       "Tusan Beach Resort": {
-        "history_max": 16631.0,
-        "premium_peak": null
+        "history_max": 18711.0,
+        "premium_peak": 18711.0
       },
       "Trendy Perge Resort & Suites": {
         "history_max": 12637.0,
@@ -689,8 +767,8 @@
         "premium_peak": null
       },
       "Korumar Deluxe": {
-        "history_max": 16713.0,
-        "premium_peak": null
+        "history_max": 18654.0,
+        "premium_peak": 18654.0
       },
       "Papillon Zeugma Reluxury": {
         "history_max": 16035.0,
@@ -737,7 +815,7 @@
         "premium_peak": null
       },
       "Fame Residence Lara (Antalya)": {
-        "history_max": 17461.0,
+        "history_max": 17471.0,
         "premium_peak": null
       },
       "Xanadu Resort": {
