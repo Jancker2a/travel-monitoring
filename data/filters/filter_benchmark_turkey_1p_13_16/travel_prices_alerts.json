@@ -260,10 +260,62 @@
       "created_at": "2026-12-22T19:20:23.022297+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Side Prenses_2026-12-22_19-19_zone_out_gone"
+    },
+    {
+      "hotel_name": "Citrus Plaza (ex. Artemis Princess)",
+      "duration_bucket": "",
+      "old_price": 3184.0,
+      "new_price": 2894.0,
+      "price_change": -290.0,
+      "price_change_pct": -9.108040201005025,
+      "timestamp": "2026-12-23 05:58:43.437974+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-23T05:59:07.339915+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Citrus Plaza (ex. Artemis Princess)_2026-12-23_05-58_-9.1"
+    },
+    {
+      "hotel_name": "Sirene Belek",
+      "duration_bucket": "",
+      "old_price": 12631.0,
+      "new_price": 11554.0,
+      "price_change": -1077.0,
+      "price_change_pct": -8.5266408043702,
+      "timestamp": "2026-12-23 05:58:43.437974+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-23T05:59:07.339945+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sirene Belek_2026-12-23_05-58_-8.5"
+    },
+    {
+      "hotel_name": "Titanic Luxury Collection Belek",
+      "duration_bucket": "",
+      "old_price": 14227.0,
+      "new_price": 10530.0,
+      "price_change": -3697.0,
+      "price_change_pct": -25.985801644759967,
+      "timestamp": "2026-12-23 05:58:43.437974+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-23T05:59:07.339955+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titanic Luxury Collection Belek_2026-12-23_05-58_-26.0"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 7181.0,
+      "new_price": 5598.0,
+      "price_change": -1583.0,
+      "price_change_pct": -22.044283525971313,
+      "timestamp": "2026-12-23 05:58:43.437974+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-23T05:59:07.339966+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-23_05-58_-22.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T23:54:33.077736+00:00",
+    "last_processed_run": "2026-12-23T05:58:43.437974+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 9343.0,
@@ -740,6 +792,14 @@
       "Rixos Premium (Belek)": {
         "history_max": 18059.0,
         "premium_peak": 18059.0
+      },
+      "Regnum The Crown": {
+        "history_max": 19996.0,
+        "premium_peak": 19996.0
+      },
+      "Cullinan Belek": {
+        "history_max": 19492.0,
+        "premium_peak": 19492.0
       }
     }
   }

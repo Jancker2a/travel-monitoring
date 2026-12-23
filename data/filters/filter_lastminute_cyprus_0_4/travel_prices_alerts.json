@@ -403,10 +403,49 @@
       "created_at": "2026-12-22T23:56:59.886840+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Aquamare Beach & Spa_2026-12-22_23-56_comeback_10.0"
+    },
+    {
+      "hotel_name": "Concorde Aria",
+      "duration_bucket": "",
+      "old_price": 13217.0,
+      "new_price": 13217.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-23 06:00:48.539318+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T06:01:03.045184+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde Aria_2026-12-23_06-00_zone_out_gone"
+    },
+    {
+      "hotel_name": "Concorde Luxury Resort (Vokolida)",
+      "duration_bucket": "",
+      "old_price": 12777.0,
+      "new_price": 14276.0,
+      "price_change": 1499.0,
+      "price_change_pct": 11.732018470689521,
+      "timestamp": "2026-12-23 06:00:48.539318+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T06:01:03.045208+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde Luxury Resort (Vokolida)_2026-12-23_06-00_zone_out_+11.7"
+    },
+    {
+      "hotel_name": "Grand Sapphire Resort (Famagusta)",
+      "duration_bucket": "",
+      "old_price": 12597.0,
+      "new_price": 12597.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-23 06:00:48.539318+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-23T06:01:03.045219+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Sapphire Resort (Famagusta)_2026-12-23_06-00_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T23:56:43.700668+00:00",
+    "last_processed_run": "2026-12-23T06:00:48.539318+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 9667.0,
@@ -425,7 +464,7 @@
         "premium_peak": null
       },
       "Kaya Artemis": {
-        "history_max": 11348.0,
+        "history_max": 11637.0,
         "premium_peak": null
       },
       "Theo Sunset Bay Holiday Village (Pafos)": {
@@ -465,8 +504,8 @@
         "premium_peak": null
       },
       "Concorde Luxury Resort (Vokolida)": {
-        "history_max": 12777.0,
-        "premium_peak": null
+        "history_max": 14276.0,
+        "premium_peak": 14276.0
       },
       "Aquamare Beach & Spa": {
         "history_max": 14232.0,
@@ -485,7 +524,7 @@
         "premium_peak": null
       },
       "Chamada Prestige (ex. Malpas Hotel & Casino)": {
-        "history_max": 12977.0,
+        "history_max": 13157.0,
         "premium_peak": null
       },
       "Concorde Aria": {
@@ -507,6 +546,10 @@
       "Mayfair": {
         "history_max": 10447.0,
         "premium_peak": null
+      },
+      "Olympic Lagoon Resort Paphos": {
+        "history_max": 14734.0,
+        "premium_peak": 14734.0
       }
     }
   }
