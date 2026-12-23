@@ -351,10 +351,62 @@
       "created_at": "2026-12-22T19:27:00.736990+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Resort (Limassol)_2026-12-22_19-26_zone_out_+7.4"
+    },
+    {
+      "hotel_name": "Grand Sapphire Resort (Famagusta)",
+      "duration_bucket": "",
+      "old_price": 11237.0,
+      "new_price": 12597.0,
+      "price_change": 1360.0,
+      "price_change_pct": 12.102874432677762,
+      "timestamp": "2026-12-22 23:56:43.700668+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T23:56:59.886761+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Sapphire Resort (Famagusta)_2026-12-22_23-56_+12.1"
+    },
+    {
+      "hotel_name": "Mayfair",
+      "duration_bucket": "",
+      "old_price": 10447.0,
+      "new_price": 9061.0,
+      "price_change": -1386.0,
+      "price_change_pct": -13.266966593280369,
+      "timestamp": "2026-12-22 23:56:43.700668+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T23:56:59.886797+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair_2026-12-22_23-56_-13.3"
+    },
+    {
+      "hotel_name": "Limak Cyprus Deluxe",
+      "duration_bucket": "",
+      "old_price": 13581.0,
+      "new_price": 14594.0,
+      "price_change": 1013.0,
+      "price_change_pct": 7.458950003681614,
+      "timestamp": "2026-12-22 23:56:43.700668+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T23:56:59.886816+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Cyprus Deluxe_2026-12-22_23-56_zone_out_+7.5"
+    },
+    {
+      "hotel_name": "Aquamare Beach & Spa",
+      "duration_bucket": "",
+      "old_price": 14232.0,
+      "new_price": 12803.0,
+      "price_change": -1429.0,
+      "price_change_pct": -10.040753232152895,
+      "timestamp": "2026-12-22 23:56:43.700668+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-22T23:56:59.886840+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aquamare Beach & Spa_2026-12-22_23-56_comeback_10.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T19:26:43.628883+00:00",
+    "last_processed_run": "2026-12-22T23:56:43.700668+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 9667.0,
@@ -381,7 +433,7 @@
         "premium_peak": null
       },
       "Grand Sapphire Resort (Famagusta)": {
-        "history_max": 11237.0,
+        "history_max": 12597.0,
         "premium_peak": null
       },
       "Grand Resort (Limassol)": {
@@ -413,7 +465,7 @@
         "premium_peak": null
       },
       "Concorde Luxury Resort (Vokolida)": {
-        "history_max": 12503.0,
+        "history_max": 12777.0,
         "premium_peak": null
       },
       "Aquamare Beach & Spa": {
@@ -449,8 +501,8 @@
         "premium_peak": null
       },
       "Limak Cyprus Deluxe": {
-        "history_max": 13581.0,
-        "premium_peak": null
+        "history_max": 14594.0,
+        "premium_peak": 14594.0
       },
       "Mayfair": {
         "history_max": 10447.0,

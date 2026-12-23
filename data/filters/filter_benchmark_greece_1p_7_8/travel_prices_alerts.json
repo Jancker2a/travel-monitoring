@@ -78,10 +78,36 @@
       "created_at": "2026-12-22T19:19:47.731745+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Athens Tiare By Mage Hotels_2026-12-22_19-19_-21.2"
+    },
+    {
+      "hotel_name": "Athens Tiare By Mage Hotels",
+      "duration_bucket": "",
+      "old_price": 3231.0,
+      "new_price": 3949.0,
+      "price_change": 718.0,
+      "price_change_pct": 22.22222222222222,
+      "timestamp": "2026-12-22 23:54:17.934267+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T23:54:29.528071+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens Tiare By Mage Hotels_2026-12-22_23-54_+22.2"
+    },
+    {
+      "hotel_name": "Athens One Smart Hotel",
+      "duration_bucket": "",
+      "old_price": 3508.0,
+      "new_price": 3508.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 23:54:17.934267+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T23:54:29.528100+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens One Smart Hotel_2026-12-22_23-54_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T19:19:32.010538+00:00",
+    "last_processed_run": "2026-12-22T23:54:17.934267+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3508.0,
@@ -109,6 +135,10 @@
       },
       "Evita Asty Hotel": {
         "history_max": 3939.0,
+        "premium_peak": null
+      },
+      "Evita Asty": {
+        "history_max": 2236.0,
         "premium_peak": null
       }
     }

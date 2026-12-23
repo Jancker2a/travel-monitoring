@@ -1326,10 +1326,75 @@
       "created_at": "2026-12-22T19:27:57.572796+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sunny Days El Palacio Resort & SPA_2026-12-22_19-27_comeback_29.6"
+    },
+    {
+      "hotel_name": "Rewaya Majestic Resort",
+      "duration_bucket": "",
+      "old_price": 12747.0,
+      "new_price": 13947.0,
+      "price_change": 1200.0,
+      "price_change_pct": 9.413979759943517,
+      "timestamp": "2026-12-22 23:57:15.426326+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-22T23:57:48.817854+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Majestic Resort_2026-12-22_23-57_+9.4"
+    },
+    {
+      "hotel_name": "Empire Beach Aqua Park (ex. Triton Empire Beach Resort Hurghada)",
+      "duration_bucket": "",
+      "old_price": 14598.0,
+      "new_price": 12075.0,
+      "price_change": -2523.0,
+      "price_change_pct": -17.283189478010684,
+      "timestamp": "2026-12-22 23:57:15.426326+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T23:57:48.817906+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Empire Beach Aqua Park (ex. Triton Empire Beach Resort Hurghada)_2026-12-22_23-57_-17.3"
+    },
+    {
+      "hotel_name": "El Faraana Heights",
+      "duration_bucket": "",
+      "old_price": 10977.0,
+      "new_price": 10977.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 23:57:15.426326+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T23:57:48.817931+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Faraana Heights_2026-12-22_23-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Protels Beach Club & SPA",
+      "duration_bucket": "",
+      "old_price": 13126.0,
+      "new_price": 13126.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 23:57:15.426326+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T23:57:48.817939+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Protels Beach Club & SPA_2026-12-22_23-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sharm Holiday",
+      "duration_bucket": "",
+      "old_price": 10855.0,
+      "new_price": 10855.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 23:57:15.426326+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T23:57:48.817946+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sharm Holiday_2026-12-22_23-57_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T19:27:13.508266+00:00",
+    "last_processed_run": "2026-12-22T23:57:15.426326+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 19190.0,
@@ -1348,7 +1413,7 @@
         "premium_peak": 18733.0
       },
       "Marlin Inn Azur Resort": {
-        "history_max": 15659.0,
+        "history_max": 15809.0,
         "premium_peak": null
       },
       "Mercure Hurghada": {
@@ -1420,7 +1485,7 @@
         "premium_peak": null
       },
       "Giftun Azur Resort": {
-        "history_max": 15140.0,
+        "history_max": 16040.0,
         "premium_peak": null
       },
       "Golden Beach Resort (ex Movie Gate)": {
@@ -1604,8 +1669,8 @@
         "premium_peak": 18941.0
       },
       "Pickalbatros Royal Moderna": {
-        "history_max": 18861.0,
-        "premium_peak": 18861.0
+        "history_max": 18967.0,
+        "premium_peak": 18967.0
       },
       "Protels Beach Club & SPA": {
         "history_max": 13126.0,
@@ -1636,7 +1701,7 @@
         "premium_peak": null
       },
       "Rewaya Majestic Resort": {
-        "history_max": 12747.0,
+        "history_max": 13947.0,
         "premium_peak": null
       },
       "Rohanou Beach Resort El Quseir": {
@@ -1664,7 +1729,7 @@
         "premium_peak": null
       },
       "Flow Spectrum": {
-        "history_max": 15358.0,
+        "history_max": 16228.0,
         "premium_peak": null
       },
       "Amarina Jannah Heights Resort & Aqua Park": {
@@ -1804,7 +1869,7 @@
         "premium_peak": null
       },
       "Elysees Hurghada (ex. Elysees Dream Beach)": {
-        "history_max": 16534.0,
+        "history_max": 16684.0,
         "premium_peak": null
       },
       "Albatros Makadi Resort (ex Royal Pharaohs Makadi)": {
@@ -1942,6 +2007,14 @@
       "Albatros Sea World Resort Marsa Alam": {
         "history_max": 18487.0,
         "premium_peak": 18487.0
+      },
+      "Jaz Mirabel Beach": {
+        "history_max": 19818.0,
+        "premium_peak": 19818.0
+      },
+      "Blend Elphistone Resort": {
+        "history_max": 13482.0,
+        "premium_peak": null
       }
     }
   }

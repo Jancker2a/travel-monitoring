@@ -429,10 +429,75 @@
       "created_at": "2026-12-22T19:25:20.556543+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sirena Beach Resort & Spa_2026-12-22_19-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)",
+      "duration_bucket": "",
+      "old_price": 10545.0,
+      "new_price": 8602.0,
+      "price_change": -1943.0,
+      "price_change_pct": -18.4257942152679,
+      "timestamp": "2026-12-22 23:55:50.234855+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T23:56:05.609043+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)_2026-12-22_23-55_-18.4"
+    },
+    {
+      "hotel_name": "V Grand Beach Resort Sahl Hasheesh",
+      "duration_bucket": "",
+      "old_price": 10447.0,
+      "new_price": 9527.0,
+      "price_change": -920.0,
+      "price_change_pct": -8.806355891643534,
+      "timestamp": "2026-12-22 23:55:50.234855+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T23:56:05.609074+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Grand Beach Resort Sahl Hasheesh_2026-12-22_23-55_-8.8"
+    },
+    {
+      "hotel_name": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 9861.0,
+      "new_price": 7447.0,
+      "price_change": -2414.0,
+      "price_change_pct": -24.480275834093906,
+      "timestamp": "2026-12-22 23:55:50.234855+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T23:56:05.609084+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2026-12-22_23-55_-24.5"
+    },
+    {
+      "hotel_name": "Serenity Alma Heights (ex. Serenity Fun City)",
+      "duration_bucket": "",
+      "old_price": 10271.0,
+      "new_price": 9425.0,
+      "price_change": -846.0,
+      "price_change_pct": -8.236783175932235,
+      "timestamp": "2026-12-22 23:55:50.234855+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-22T23:56:05.609093+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Alma Heights (ex. Serenity Fun City)_2026-12-22_23-55_-8.2"
+    },
+    {
+      "hotel_name": "Pickalbatros Laguna Club Resort",
+      "duration_bucket": "",
+      "old_price": 10737.0,
+      "new_price": 10737.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-22 23:55:50.234855+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-22T23:56:05.609105+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Laguna Club Resort_2026-12-22_23-55_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-22T19:25:03.043707+00:00",
+    "last_processed_run": "2026-12-22T23:55:50.234855+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9861.0,
@@ -560,6 +625,10 @@
       },
       "Dreams Beach Sharm Resort (Sharm El Sheikh)": {
         "history_max": 10967.0,
+        "premium_peak": null
+      },
+      "Hilton Plaza (Hurghada)": {
+        "history_max": 10759.0,
         "premium_peak": null
       }
     }
