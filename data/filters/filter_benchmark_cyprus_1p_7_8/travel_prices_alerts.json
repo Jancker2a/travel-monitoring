@@ -52,10 +52,23 @@
       "created_at": "2026-12-23T05:58:24.712477+00:00",
       "threshold_percent": 8.0,
       "unique_key": "King Jason Paphos_2026-12-23_05-58_zone_out_+3.6"
+    },
+    {
+      "hotel_name": "Mayfair",
+      "duration_bucket": "",
+      "old_price": 5969.0,
+      "new_price": 6789.0,
+      "price_change": 820.0,
+      "price_change_pct": 13.737644496565588,
+      "timestamp": "2026-12-24 20:01:27.377049+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-24T20:01:50.497380+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair_2026-12-24_20-01_+13.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-24T00:20:34.665266+00:00",
+    "last_processed_run": "2026-12-24T20:01:27.377049+00:00",
     "premium_state": {
       "Aquamare Beach & Spa": {
         "history_max": 4979.0,
@@ -82,7 +95,7 @@
         "premium_peak": null
       },
       "Mayfair": {
-        "history_max": 6009.0,
+        "history_max": 6789.0,
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
@@ -159,6 +172,14 @@
       },
       "Grand Sapphire Resort (Famagusta)": {
         "history_max": 5219.0,
+        "premium_peak": null
+      },
+      "Concorde Luxury Resort (Vokolida)": {
+        "history_max": 10541.0,
+        "premium_peak": 10541.0
+      },
+      "Kaya Artemis": {
+        "history_max": 7155.0,
         "premium_peak": null
       }
     }

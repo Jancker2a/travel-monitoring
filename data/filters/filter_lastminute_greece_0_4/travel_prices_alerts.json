@@ -156,10 +156,23 @@
       "created_at": "2026-12-24T00:25:14.217878+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Titania Hotel_2026-12-24_00-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Parnon Hotel",
+      "duration_bucket": "",
+      "old_price": 6861.0,
+      "new_price": 5137.0,
+      "price_change": -1724.0,
+      "price_change_pct": -25.127532429674975,
+      "timestamp": "2026-12-24 20:07:45.981888+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-24T20:08:01.930675+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parnon Hotel_2026-12-24_20-07_-25.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-24T00:25:00.403451+00:00",
+    "last_processed_run": "2026-12-24T20:07:45.981888+00:00",
     "premium_state": {
       "NLH Fix": {
         "history_max": 13887.0,
@@ -174,7 +187,7 @@
         "premium_peak": null
       },
       "Connect Studios and Apartments": {
-        "history_max": 6854.0,
+        "history_max": 6855.0,
         "premium_peak": null
       },
       "Parnon Hotel": {

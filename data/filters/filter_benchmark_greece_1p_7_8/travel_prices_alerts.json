@@ -117,10 +117,62 @@
       "created_at": "2026-12-23T13:44:12.319581+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Evita Asty_2026-12-23_13-43_zone_out_gone"
+    },
+    {
+      "hotel_name": "NLH Fix",
+      "duration_bucket": "",
+      "old_price": 3189.0,
+      "new_price": 2899.0,
+      "price_change": -290.0,
+      "price_change_pct": -9.09375979931013,
+      "timestamp": "2026-12-24 20:01:52.885545+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-24T20:02:05.429592+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NLH Fix_2026-12-24_20-01_-9.1"
+    },
+    {
+      "hotel_name": "Athens Tiare By Mage Hotels",
+      "duration_bucket": "",
+      "old_price": 3899.0,
+      "new_price": 3137.0,
+      "price_change": -762.0,
+      "price_change_pct": -19.543472685303925,
+      "timestamp": "2026-12-24 20:01:52.885545+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-24T20:02:05.429620+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens Tiare By Mage Hotels_2026-12-24_20-01_-19.5"
+    },
+    {
+      "hotel_name": "Breeze Boutique Athens",
+      "duration_bucket": "",
+      "old_price": 3619.0,
+      "new_price": 3619.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-24 20:01:52.885545+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-24T20:02:05.429637+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Breeze Boutique Athens_2026-12-24_20-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 3939.0,
+      "new_price": 3939.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-24 20:01:52.885545+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-24T20:02:05.429648+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2026-12-24_20-01_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-24T00:21:07.831986+00:00",
+    "last_processed_run": "2026-12-24T20:01:52.885545+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3508.0,
@@ -152,6 +204,10 @@
       },
       "Evita Asty": {
         "history_max": 2236.0,
+        "premium_peak": null
+      },
+      "Titania Hotel": {
+        "history_max": 3484.0,
         "premium_peak": null
       }
     }
