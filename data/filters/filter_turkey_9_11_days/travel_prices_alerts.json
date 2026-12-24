@@ -156,10 +156,36 @@
       "created_at": "2026-12-22T19:27:11.159914+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Seher Sun Palace Resort & Spa_2026-12-22_19-26_+11.3"
+    },
+    {
+      "hotel_name": "Royal Seginus",
+      "duration_bucket": "",
+      "old_price": 9945.0,
+      "new_price": 8729.0,
+      "price_change": -1216.0,
+      "price_change_pct": -12.227249874308697,
+      "timestamp": "2026-12-24 00:23:52.295376+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-24T00:24:35.733462+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Seginus_2026-12-24_00-23_-12.2"
+    },
+    {
+      "hotel_name": "Ramada Plaza Antalya",
+      "duration_bucket": "",
+      "old_price": 9742.0,
+      "new_price": 10042.0,
+      "price_change": 300.0,
+      "price_change_pct": 3.079449804968179,
+      "timestamp": "2026-12-24 00:23:52.295376+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-24T00:24:35.733517+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Ramada Plaza Antalya_2026-12-24_00-23_zone_out_+3.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-23T13:49:15.660676+00:00",
+    "last_processed_run": "2026-12-24T00:23:52.295376+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 12271.0,
@@ -174,7 +200,7 @@
         "premium_peak": null
       },
       "Side Moon Palace": {
-        "history_max": 7056.0,
+        "history_max": 7063.0,
         "premium_peak": null
       },
       "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
@@ -218,7 +244,7 @@
         "premium_peak": null
       },
       "Liberty Lara (Ex Lara Beach)": {
-        "history_max": 8711.0,
+        "history_max": 8854.0,
         "premium_peak": null
       },
       "Side Star Elegance": {
@@ -226,7 +252,7 @@
         "premium_peak": 10852.0
       },
       "Kamelya Selin": {
-        "history_max": 8223.0,
+        "history_max": 8233.0,
         "premium_peak": null
       },
       "Side Star Resort": {
@@ -278,7 +304,7 @@
         "premium_peak": 13714.0
       },
       "Ramada Resort Lara": {
-        "history_max": 7857.0,
+        "history_max": 7920.0,
         "premium_peak": null
       },
       "Sealife Family Resort": {
@@ -290,15 +316,15 @@
         "premium_peak": 12457.0
       },
       "Ramada Plaza Antalya": {
-        "history_max": 9892.0,
-        "premium_peak": null
+        "history_max": 10042.0,
+        "premium_peak": 10042.0
       },
       "Seashell Resort & Spa": {
         "history_max": 18130.0,
         "premium_peak": 18130.0
       },
       "Port River & Spa": {
-        "history_max": 6738.0,
+        "history_max": 6745.0,
         "premium_peak": null
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
@@ -310,8 +336,8 @@
         "premium_peak": null
       },
       "Papillon Zeugma Reluxury": {
-        "history_max": 13934.0,
-        "premium_peak": 13934.0
+        "history_max": 14084.0,
+        "premium_peak": 14084.0
       },
       "Paloma Oceana Resort (ex Paloma Beach)": {
         "history_max": 8948.0,
@@ -362,7 +388,7 @@
         "premium_peak": null
       },
       "Castival (ex. La Grande Resort & Spa)": {
-        "history_max": 5266.0,
+        "history_max": 5269.0,
         "premium_peak": null
       },
       "Gloria Verde Resort": {
@@ -398,7 +424,7 @@
         "premium_peak": null
       },
       "Viking Star": {
-        "history_max": 7637.0,
+        "history_max": 7787.0,
         "premium_peak": null
       },
       "Aydinbey Queens Palace & Spa": {
@@ -406,8 +432,8 @@
         "premium_peak": null
       },
       "Voyage Belek Golf & Spa": {
-        "history_max": 13112.0,
-        "premium_peak": 13112.0
+        "history_max": 13133.0,
+        "premium_peak": 13133.0
       },
       "Cornelia Diamond Golf Resort & SPA": {
         "history_max": 17900.0,
@@ -430,8 +456,8 @@
         "premium_peak": 15710.0
       },
       "Adalya Elite Lara": {
-        "history_max": 10203.0,
-        "premium_peak": 10203.0
+        "history_max": 10353.0,
+        "premium_peak": 10353.0
       },
       "Voyage Kundu": {
         "history_max": 15305.0,
@@ -446,7 +472,7 @@
         "premium_peak": 13038.0
       },
       "Akka Alinda": {
-        "history_max": 9740.0,
+        "history_max": 9890.0,
         "premium_peak": null
       },
       "Akra Kemer (ex. Kemer Barut Collection)": {
@@ -468,6 +494,10 @@
       "Titanic Luxury Collection Belek": {
         "history_max": 15640.0,
         "premium_peak": 15640.0
+      },
+      "Kempinski The Dome Belek": {
+        "history_max": 19907.0,
+        "premium_peak": 19907.0
       }
     }
   }

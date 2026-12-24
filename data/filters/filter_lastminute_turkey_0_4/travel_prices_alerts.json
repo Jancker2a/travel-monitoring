@@ -1391,17 +1391,121 @@
       "created_at": "2026-12-23T13:50:44.844715+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sural Resort_2026-12-23_13-50_zone_out_gone"
+    },
+    {
+      "hotel_name": "Seven Seas Life",
+      "duration_bucket": "",
+      "old_price": 9485.0,
+      "new_price": 12405.0,
+      "price_change": 2920.0,
+      "price_change_pct": 30.785450711649975,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-24T00:25:50.549088+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Life_2026-12-24_00-25_+30.8"
+    },
+    {
+      "hotel_name": "Grand Park Lara",
+      "duration_bucket": "",
+      "old_price": 8763.0,
+      "new_price": 10413.0,
+      "price_change": 1650.0,
+      "price_change_pct": 18.829168093118795,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-24T00:25:50.549118+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Park Lara_2026-12-24_00-25_+18.8"
+    },
+    {
+      "hotel_name": "Royal Wings",
+      "duration_bucket": "",
+      "old_price": 11692.0,
+      "new_price": 13397.0,
+      "price_change": 1705.0,
+      "price_change_pct": 14.582620595278822,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-24T00:25:50.549130+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Wings_2026-12-24_00-25_+14.6"
+    },
+    {
+      "hotel_name": "Gardenia (Alanya)",
+      "duration_bucket": "",
+      "old_price": 8849.0,
+      "new_price": 9587.0,
+      "price_change": 738.0,
+      "price_change_pct": 8.339925415301163,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-24T00:25:50.549140+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gardenia (Alanya)_2026-12-24_00-25_+8.3"
+    },
+    {
+      "hotel_name": "Side Star Elegance",
+      "duration_bucket": "",
+      "old_price": 13429.0,
+      "new_price": 14077.0,
+      "price_change": 648.0,
+      "price_change_pct": 4.825377913470847,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-24T00:25:50.549158+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Star Elegance_2026-12-24_00-25_zone_out_+4.8"
+    },
+    {
+      "hotel_name": "Side Star Park",
+      "duration_bucket": "",
+      "old_price": 13058.0,
+      "new_price": 14558.0,
+      "price_change": 1500.0,
+      "price_change_pct": 11.487210905192219,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-24T00:25:50.549167+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Star Park_2026-12-24_00-25_zone_out_+11.5"
+    },
+    {
+      "hotel_name": "The Sense Deluxe",
+      "duration_bucket": "",
+      "old_price": 13121.0,
+      "new_price": 13121.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-24T00:25:50.549174+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Sense Deluxe_2026-12-24_00-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 17657.0,
+      "new_price": 12211.0,
+      "price_change": -5446.0,
+      "price_change_pct": -30.84329161239169,
+      "timestamp": "2026-12-24 00:25:18.087856+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-24T00:25:50.549197+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-24_00-25_comeback_30.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-23T13:50:20.850990+00:00",
+    "last_processed_run": "2026-12-24T00:25:18.087856+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16567.0,
         "premium_peak": 16567.0
       },
       "Royal Wings": {
-        "history_max": 12953.0,
+        "history_max": 13397.0,
         "premium_peak": null
       },
       "Royal Taj Mahal": {
@@ -1437,7 +1541,7 @@
         "premium_peak": 15695.0
       },
       "Ozcelik": {
-        "history_max": 12716.0,
+        "history_max": 12726.0,
         "premium_peak": null
       },
       "Miracle Resort": {
@@ -1469,8 +1573,8 @@
         "premium_peak": null
       },
       "Korumar Deluxe": {
-        "history_max": 14331.0,
-        "premium_peak": 14331.0
+        "history_max": 14345.0,
+        "premium_peak": 14345.0
       },
       "Kleopatra Arsi (ex. Kleopatra Inn)": {
         "history_max": 10036.0,
@@ -1505,7 +1609,7 @@
         "premium_peak": null
       },
       "Tusan Beach Resort": {
-        "history_max": 13577.0,
+        "history_max": 13590.0,
         "premium_peak": null
       },
       "Trendy Lara": {
@@ -1541,8 +1645,8 @@
         "premium_peak": null
       },
       "Side Star Elegance": {
-        "history_max": 13964.0,
-        "premium_peak": null
+        "history_max": 14077.0,
+        "premium_peak": 14077.0
       },
       "Side Royal Style (ex. Side Royal Luxury)": {
         "history_max": 11395.0,
@@ -1565,7 +1669,7 @@
         "premium_peak": null
       },
       "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
-        "history_max": 12819.0,
+        "history_max": 12891.0,
         "premium_peak": null
       },
       "Seashell Resort & Spa": {
@@ -1657,7 +1761,7 @@
         "premium_peak": 14129.0
       },
       "Fame Residence Lara (Antalya)": {
-        "history_max": 13291.0,
+        "history_max": 13309.0,
         "premium_peak": null
       },
       "Xanadu Resort": {
@@ -1693,8 +1797,8 @@
         "premium_peak": null
       },
       "Side Star Park": {
-        "history_max": 13858.0,
-        "premium_peak": null
+        "history_max": 14558.0,
+        "premium_peak": 14558.0
       },
       "Sueno Golf Belek": {
         "history_max": 12666.0,
@@ -1745,16 +1849,16 @@
         "premium_peak": 14078.0
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
-        "history_max": 11146.0,
+        "history_max": 11174.0,
         "premium_peak": null
       },
       "Seven Seas Life": {
-        "history_max": 10172.0,
+        "history_max": 12405.0,
         "premium_peak": null
       },
       "Cornelia Diamond Golf Resort & SPA": {
-        "history_max": 17049.0,
-        "premium_peak": 17049.0
+        "history_max": 17205.0,
+        "premium_peak": 17205.0
       },
       "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)": {
         "history_max": 11708.0,
@@ -1779,6 +1883,10 @@
       "Rixos Downtown (Antalya)": {
         "history_max": 16874.0,
         "premium_peak": 16874.0
+      },
+      "Gloria Serenity Resort": {
+        "history_max": 17889.0,
+        "premium_peak": 17889.0
       }
     }
   }
