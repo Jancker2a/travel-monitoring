@@ -1,8 +1,22 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Bella Beach",
+      "duration_bucket": "",
+      "old_price": 11473.0,
+      "new_price": 12013.0,
+      "price_change": 540.0,
+      "price_change_pct": 4.706702693279874,
+      "timestamp": "2026-12-25 13:45:30.864148+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:46:11.360042+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Bella Beach_2026-12-25_13-45_zone_out_+4.7"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2026-12-24T20:03:34.922608+00:00",
+    "last_processed_run": "2026-12-25T13:45:30.864148+00:00",
     "premium_state": {
       "Aeolian Village Beach Resort": {
         "history_max": 11989.0,
@@ -425,8 +439,8 @@
         "premium_peak": 15120.0
       },
       "Apollo Blue": {
-        "history_max": 17330.0,
-        "premium_peak": 17330.0
+        "history_max": 17402.0,
+        "premium_peak": 17402.0
       },
       "Village Heights Resort": {
         "history_max": 16215.0,

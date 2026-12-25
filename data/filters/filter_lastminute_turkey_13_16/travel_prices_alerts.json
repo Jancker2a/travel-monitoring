@@ -884,10 +884,62 @@
       "created_at": "2026-12-25T06:03:56.003434+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Falcon_2026-12-25_06-03_zone_out_gone"
+    },
+    {
+      "hotel_name": "Trendy Aspendos Beach",
+      "duration_bucket": "",
+      "old_price": 16375.0,
+      "new_price": 14885.0,
+      "price_change": -1490.0,
+      "price_change_pct": -9.099236641221374,
+      "timestamp": "2026-12-25 13:51:40.381135+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-25T13:52:05.100826+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Trendy Aspendos Beach_2026-12-25_13-51_-9.1"
+    },
+    {
+      "hotel_name": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)",
+      "duration_bucket": "",
+      "old_price": 17922.0,
+      "new_price": 11589.0,
+      "price_change": -6333.0,
+      "price_change_pct": -35.33645798459993,
+      "timestamp": "2026-12-25 13:51:40.381135+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-25T13:52:05.100852+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Megasaray WestBeach Antalya (ex. Harrington Park Resort)_2026-12-25_13-51_-35.3"
+    },
+    {
+      "hotel_name": "Relax Beach (Alanya)",
+      "duration_bucket": "",
+      "old_price": 7060.0,
+      "new_price": 6395.0,
+      "price_change": -665.0,
+      "price_change_pct": -9.41926345609065,
+      "timestamp": "2026-12-25 13:51:40.381135+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-25T13:52:05.100862+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Relax Beach (Alanya)_2026-12-25_13-51_-9.4"
+    },
+    {
+      "hotel_name": "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)",
+      "duration_bucket": "",
+      "old_price": 17506.0,
+      "new_price": 17506.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 13:51:40.381135+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:52:05.100878+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dobedan Exclusive (ex. Alva Donna Exclusive & SPA)_2026-12-25_13-51_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T06:03:29.827653+00:00",
+    "last_processed_run": "2026-12-25T13:51:40.381135+00:00",
     "premium_state": {
       "Akka Alinda": {
         "history_max": 19890.0,
@@ -1054,7 +1106,7 @@
         "premium_peak": null
       },
       "Melas Resort": {
-        "history_max": 16901.0,
+        "history_max": 17135.0,
         "premium_peak": null
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
@@ -1128,6 +1180,10 @@
       "Sural Resort": {
         "history_max": 15114.0,
         "premium_peak": null
+      },
+      "Titanic Deluxe Lara (ex. Titanic Beach Lara)": {
+        "history_max": 19916.0,
+        "premium_peak": 19916.0
       }
     }
   }

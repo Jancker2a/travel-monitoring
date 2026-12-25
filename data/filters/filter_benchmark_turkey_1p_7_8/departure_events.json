@@ -599,6 +599,26 @@
       "hotel_count": 22,
       "hotel_delta": 0,
       "hot_score": 0
+    },
+    {
+      "event_time": "2026-12-25T13:44:19+0000",
+      "departure_key": "turcja|side|2027-01-09|2027-01-16|7|Warszawa|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "turcja",
+      "region": "side",
+      "departure_date": "2027-01-09",
+      "return_date": "2027-01-16",
+      "nights": 7,
+      "days_to_departure": 15,
+      "old_min_price": "",
+      "new_min_price": 2957.0,
+      "min_drop_pct": -9.21,
+      "p10_drop_pct": -9.12,
+      "median_drop_pct": -8.49,
+      "hotel_count": 10,
+      "hotel_delta": 2,
+      "hot_score": 0
     }
   ]
 }

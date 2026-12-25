@@ -182,10 +182,36 @@
       "created_at": "2026-12-25T00:19:16.744636+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Athens Zafolia Hotel_2026-12-25_00-18_zone_out_gone"
+    },
+    {
+      "hotel_name": "Acropolis Select",
+      "duration_bucket": "",
+      "old_price": 6933.0,
+      "new_price": 7972.0,
+      "price_change": 1039.0,
+      "price_change_pct": 14.986297418145103,
+      "timestamp": "2026-12-25 13:51:06.265339+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T13:51:28.137052+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Acropolis Select_2026-12-25_13-51_+15.0"
+    },
+    {
+      "hotel_name": "The Omnia Collection Pagrati",
+      "duration_bucket": "",
+      "old_price": 7266.0,
+      "new_price": 5230.0,
+      "price_change": -2036.0,
+      "price_change_pct": -28.02091935039912,
+      "timestamp": "2026-12-25 13:51:06.265339+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-25T13:51:28.137087+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Omnia Collection Pagrati_2026-12-25_13-51_-28.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T06:02:57.435695+00:00",
+    "last_processed_run": "2026-12-25T13:51:06.265339+00:00",
     "premium_state": {
       "NLH Fix": {
         "history_max": 13887.0,
@@ -196,7 +222,7 @@
         "premium_peak": null
       },
       "Acropolis Select": {
-        "history_max": 7395.0,
+        "history_max": 7972.0,
         "premium_peak": null
       },
       "Connect Studios and Apartments": {

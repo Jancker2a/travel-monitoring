@@ -390,10 +390,101 @@
       "created_at": "2026-12-25T06:00:45.500278+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Sataya Resort (ex. Labranda Sataya Marsa Alam)_2026-12-25_05-59_comeback_12.1"
+    },
+    {
+      "hotel_name": "Shams Safaga",
+      "duration_bucket": "",
+      "old_price": 8851.0,
+      "new_price": 9604.0,
+      "price_change": 753.0,
+      "price_change_pct": 8.50751327533612,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T13:48:44.423994+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Shams Safaga_2026-12-25_13-47_+8.5"
+    },
+    {
+      "hotel_name": "Regency Plaza Aqua Park Spa",
+      "duration_bucket": "",
+      "old_price": 8371.0,
+      "new_price": 9127.0,
+      "price_change": 756.0,
+      "price_change_pct": 9.031179070600883,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T13:48:44.424036+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Regency Plaza Aqua Park Spa_2026-12-25_13-47_+9.0"
+    },
+    {
+      "hotel_name": "Imperial Shams Abu Soma Resort",
+      "duration_bucket": "",
+      "old_price": 9981.0,
+      "new_price": 10732.0,
+      "price_change": 751.0,
+      "price_change_pct": 7.524296162709147,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:48:44.424067+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Imperial Shams Abu Soma Resort_2026-12-25_13-47_zone_out_+7.5"
+    },
+    {
+      "hotel_name": "Jaz Palmariva Beach",
+      "duration_bucket": "",
+      "old_price": 9979.0,
+      "new_price": 10407.0,
+      "price_change": 428.0,
+      "price_change_pct": 4.289006914520493,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:48:44.424083+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Palmariva Beach_2026-12-25_13-47_zone_out_+4.3"
+    },
+    {
+      "hotel_name": "Pickalbatros Palace Resort",
+      "duration_bucket": "",
+      "old_price": 9867.0,
+      "new_price": 10227.0,
+      "price_change": 360.0,
+      "price_change_pct": 3.6485253876558223,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:48:44.424096+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Palace Resort_2026-12-25_13-47_zone_out_+3.6"
+    },
+    {
+      "hotel_name": "Sataya Resort (ex. Labranda Sataya Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 9810.0,
+      "new_price": 10086.0,
+      "price_change": 276.0,
+      "price_change_pct": 2.8134556574923546,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:48:44.424109+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sataya Resort (ex. Labranda Sataya Marsa Alam)_2026-12-25_13-47_zone_out_+2.8"
+    },
+    {
+      "hotel_name": "V Grand Beach Resort Sahl Hasheesh",
+      "duration_bucket": "",
+      "old_price": 9667.0,
+      "new_price": 10007.0,
+      "price_change": 340.0,
+      "price_change_pct": 3.5171200993069203,
+      "timestamp": "2026-12-25 13:47:36.291221+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:48:44.424123+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Grand Beach Resort Sahl Hasheesh_2026-12-25_13-47_zone_out_+3.5"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T05:59:41.381377+00:00",
+    "last_processed_run": "2026-12-25T13:47:36.291221+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 10184.0,
@@ -448,7 +539,7 @@
         "premium_peak": 16007.0
       },
       "Novotel Marsa Alam": {
-        "history_max": 8365.0,
+        "history_max": 8399.0,
         "premium_peak": null
       },
       "Pickalbatros Citadel Sahl Hasheesh (ex. Citadel Azur Resort)": {
@@ -468,8 +559,8 @@
         "premium_peak": 11407.0
       },
       "Pickalbatros Luxury Suites": {
-        "history_max": 10787.0,
-        "premium_peak": 10787.0
+        "history_max": 10897.0,
+        "premium_peak": 10897.0
       },
       "Pickalbatros Oasis Port Ghalib (ex. Red Sea Port Ghalib Resort)": {
         "history_max": 12177.0,
@@ -480,8 +571,8 @@
         "premium_peak": 13017.0
       },
       "Pickalbatros Palace Resort": {
-        "history_max": 10127.0,
-        "premium_peak": 10127.0
+        "history_max": 10227.0,
+        "premium_peak": 10227.0
       },
       "Pickalbatros Royal Grand Resort Sharm": {
         "history_max": 18623.0,
@@ -504,8 +595,8 @@
         "premium_peak": 10457.0
       },
       "Pickalbatros Dana Beach Resort": {
-        "history_max": 10647.0,
-        "premium_peak": 10647.0
+        "history_max": 10787.0,
+        "premium_peak": 10787.0
       },
       "Pickalbatros Water Valley Resort Neverland": {
         "history_max": 14952.0,
@@ -548,7 +639,7 @@
         "premium_peak": 17933.0
       },
       "Jaz Grand Marsa (ex Resta Grand Resort)": {
-        "history_max": 9257.0,
+        "history_max": 9327.0,
         "premium_peak": null
       },
       "Jaz Lamaya Resort (ex Iberotel)": {
@@ -576,8 +667,8 @@
         "premium_peak": 15177.0
       },
       "Jaz Palmariva Beach": {
-        "history_max": 10125.0,
-        "premium_peak": 10125.0
+        "history_max": 10407.0,
+        "premium_peak": 10407.0
       },
       "Jaz Sharm Dreams Resort": {
         "history_max": 13259.0,
@@ -616,16 +707,16 @@
         "premium_peak": 16197.0
       },
       "Movenpick Waterpark Resort & Spa Soma Bay": {
-        "history_max": 10368.0,
-        "premium_peak": 10368.0
+        "history_max": 10783.0,
+        "premium_peak": 10783.0
       },
       "Naama Bay Hotel & Resort": {
         "history_max": 16447.0,
         "premium_peak": 16447.0
       },
       "Jaz Neo Saraya Palms": {
-        "history_max": 11491.0,
-        "premium_peak": 11491.0
+        "history_max": 12096.0,
+        "premium_peak": 12096.0
       },
       "Pickalbatros White Beach Resort": {
         "history_max": 11027.0,
@@ -636,8 +727,8 @@
         "premium_peak": 12448.0
       },
       "Red Sea Grand Makadi (Makadi Bay)": {
-        "history_max": 11920.0,
-        "premium_peak": 11920.0
+        "history_max": 12324.0,
+        "premium_peak": 12324.0
       },
       "Stella Beach Resort & Spa": {
         "history_max": 10613.0,
@@ -652,8 +743,8 @@
         "premium_peak": null
       },
       "Sunrise Alora Aqua Park Resort": {
-        "history_max": 10479.0,
-        "premium_peak": 10479.0
+        "history_max": 11084.0,
+        "premium_peak": 11084.0
       },
       "Sunrise Anjum Resort": {
         "history_max": 14162.0,
@@ -676,8 +767,8 @@
         "premium_peak": 11951.0
       },
       "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
-        "history_max": 11471.0,
-        "premium_peak": 11471.0
+        "history_max": 11632.0,
+        "premium_peak": 11632.0
       },
       "Swissotel Resort El Quseir": {
         "history_max": 9220.0,
@@ -724,8 +815,8 @@
         "premium_peak": 11457.0
       },
       "V Grand Beach Resort Sahl Hasheesh": {
-        "history_max": 9967.0,
-        "premium_peak": null
+        "history_max": 10007.0,
+        "premium_peak": 10007.0
       },
       "Xanadu Club Makadi Bay": {
         "history_max": 16636.0,
@@ -736,7 +827,7 @@
         "premium_peak": 14898.0
       },
       "Xperience Kiroseiz Parkland": {
-        "history_max": 9823.0,
+        "history_max": 9840.0,
         "premium_peak": null
       },
       "Xperience Kiroseiz Premier": {
@@ -756,12 +847,12 @@
         "premium_peak": 19468.0
       },
       "Sirena Beach Resort & Spa": {
-        "history_max": 9397.0,
+        "history_max": 9467.0,
         "premium_peak": null
       },
       "Red Sea Grand Waterworld Makadi (ex. Sunwing Waterworld Makadi)": {
-        "history_max": 11182.0,
-        "premium_peak": 11182.0
+        "history_max": 11586.0,
+        "premium_peak": 11586.0
       },
       "Reef Oasis Blue Bay Resort": {
         "history_max": 14700.0,
@@ -816,7 +907,7 @@
         "premium_peak": 19830.0
       },
       "Sea Star Beau Rivage": {
-        "history_max": 9144.0,
+        "history_max": 9581.0,
         "premium_peak": null
       },
       "Sentido Naga Bay": {
@@ -832,19 +923,19 @@
         "premium_peak": null
       },
       "Serenity Sky Arc": {
-        "history_max": 12747.0,
-        "premium_peak": 12747.0
+        "history_max": 12987.0,
+        "premium_peak": 12987.0
       },
       "Serry Beach Resort": {
-        "history_max": 18736.0,
-        "premium_peak": 18736.0
+        "history_max": 18966.0,
+        "premium_peak": 18966.0
       },
       "Seven Seas Jolie Bay": {
         "history_max": 12327.0,
         "premium_peak": 12327.0
       },
       "Shams Safaga": {
-        "history_max": 8997.0,
+        "history_max": 9604.0,
         "premium_peak": null
       },
       "Sharm Grand Plaza Resort": {
@@ -872,8 +963,8 @@
         "premium_peak": 12417.0
       },
       "Jaz Aquamarine Resort": {
-        "history_max": 10887.0,
-        "premium_peak": 10887.0
+        "history_max": 10977.0,
+        "premium_peak": 10977.0
       },
       "Naama Waves": {
         "history_max": 13214.0,
@@ -940,8 +1031,8 @@
         "premium_peak": null
       },
       "Golf Villas And Suites Sharm": {
-        "history_max": 11223.0,
-        "premium_peak": 11223.0
+        "history_max": 11373.0,
+        "premium_peak": 11373.0
       },
       "Cooee Prima Life Makadi Bay": {
         "history_max": 17002.0,
@@ -980,7 +1071,7 @@
         "premium_peak": 15870.0
       },
       "Fantazia Resort": {
-        "history_max": 9057.0,
+        "history_max": 9147.0,
         "premium_peak": null
       },
       "Ecotel Dahab Bay View Resort": {
@@ -1032,7 +1123,7 @@
         "premium_peak": null
       },
       "Albatros Makadi Resort (ex Royal Pharaohs Makadi)": {
-        "history_max": 9754.0,
+        "history_max": 9882.0,
         "premium_peak": null
       },
       "Cleopatra Luxury Resort Sharm Adults Only": {
@@ -1056,8 +1147,8 @@
         "premium_peak": 11662.0
       },
       "Imperial Shams Abu Soma Resort": {
-        "history_max": 10127.0,
-        "premium_peak": 10127.0
+        "history_max": 10732.0,
+        "premium_peak": 10732.0
       },
       "Concorde Moreen Beach Resort & Spa": {
         "history_max": 8119.0,

@@ -1183,13 +1183,78 @@
       "created_at": "2026-12-25T06:04:12.272486+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Park Beach_2026-12-25_06-03_+9.3"
+    },
+    {
+      "hotel_name": "Liquid Apartments",
+      "duration_bucket": "",
+      "old_price": 4049.0,
+      "new_price": 3619.0,
+      "price_change": -430.0,
+      "price_change_pct": -10.619906149666585,
+      "timestamp": "2026-12-25 13:51:40.822342+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-25T13:52:02.143762+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Liquid Apartments_2026-12-25_13-51_-10.6"
+    },
+    {
+      "hotel_name": "Acapulco Resort",
+      "duration_bucket": "",
+      "old_price": 4309.0,
+      "new_price": 5139.0,
+      "price_change": 830.0,
+      "price_change_pct": 19.262009747041077,
+      "timestamp": "2026-12-25 13:51:40.822342+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T13:52:02.143809+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Acapulco Resort_2026-12-25_13-51_+19.3"
+    },
+    {
+      "hotel_name": "Cavo Zoe Seaside (ex. Iris Splash Beach)",
+      "duration_bucket": "",
+      "old_price": 4499.0,
+      "new_price": 4879.0,
+      "price_change": 380.0,
+      "price_change_pct": 8.446321404756613,
+      "timestamp": "2026-12-25 13:51:40.822342+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T13:52:02.143827+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cavo Zoe Seaside (ex. Iris Splash Beach)_2026-12-25_13-51_+8.4"
+    },
+    {
+      "hotel_name": "Grand Sapphire City",
+      "duration_bucket": "",
+      "old_price": 5949.0,
+      "new_price": 5949.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 13:51:40.822342+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:52:02.143851+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Sapphire City_2026-12-25_13-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Vuni Palace",
+      "duration_bucket": "",
+      "old_price": 5899.0,
+      "new_price": 5899.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 13:51:40.822342+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T13:52:02.143863+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Vuni Palace_2026-12-25_13-51_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T06:03:59.468420+00:00",
+    "last_processed_run": "2026-12-25T13:51:40.822342+00:00",
     "premium_state": {
       "Acapulco Resort": {
-        "history_max": 4309.0,
+        "history_max": 5139.0,
         "premium_peak": null
       },
       "Eleni Resort (ex. Eleni Holiday Village)": {
@@ -1221,7 +1286,7 @@
         "premium_peak": null
       },
       "Lebay Beach": {
-        "history_max": 4975.0,
+        "history_max": 5175.0,
         "premium_peak": null
       },
       "Leonardo Boutique Larnaca": {
@@ -1233,7 +1298,7 @@
         "premium_peak": null
       },
       "Limanaki Beach": {
-        "history_max": 4829.0,
+        "history_max": 5129.0,
         "premium_peak": null
       },
       "Liquid Apartments": {
@@ -1261,7 +1326,7 @@
         "premium_peak": null
       },
       "Paphos Gardens Holiday Resort (ex Leptos )": {
-        "history_max": 4442.0,
+        "history_max": 4642.0,
         "premium_peak": null
       },
       "Park Beach": {
@@ -1281,7 +1346,7 @@
         "premium_peak": null
       },
       "San Remo (Larnaka)": {
-        "history_max": 3552.0,
+        "history_max": 3752.0,
         "premium_peak": null
       },
       "Sun Hall": {
@@ -1289,7 +1354,7 @@
         "premium_peak": null
       },
       "Sveltos": {
-        "history_max": 3869.0,
+        "history_max": 3931.0,
         "premium_peak": null
       },
       "Thalassa Boutique & SPA (ex. SENTIDO Thalassa Coral Bay)": {
@@ -1321,7 +1386,7 @@
         "premium_peak": null
       },
       "Bare Hill Holiday Village": {
-        "history_max": 3819.0,
+        "history_max": 3949.0,
         "premium_peak": null
       },
       "Capital Coast Resort & Spa": {
@@ -1333,7 +1398,7 @@
         "premium_peak": null
       },
       "Cavo Zoe Seaside (ex. Iris Splash Beach)": {
-        "history_max": 4543.0,
+        "history_max": 4879.0,
         "premium_peak": null
       },
       "Chrysomare": {
@@ -1345,7 +1410,7 @@
         "premium_peak": null
       },
       "Constantinos The Great Beach": {
-        "history_max": 5519.0,
+        "history_max": 5640.0,
         "premium_peak": null
       },
       "Aquamare Beach & Spa": {
@@ -1353,11 +1418,11 @@
         "premium_peak": null
       },
       "Atlantica Oasis": {
-        "history_max": 4766.0,
+        "history_max": 4966.0,
         "premium_peak": null
       },
       "Constantinou Bros Athena Beach (Paphos)": {
-        "history_max": 5559.0,
+        "history_max": 5989.0,
         "premium_peak": null
       },
       "Constantinou Bros Athena Royal Beach": {
@@ -1365,7 +1430,7 @@
         "premium_peak": null
       },
       "Altinkaya Resort": {
-        "history_max": 3759.0,
+        "history_max": 3939.0,
         "premium_peak": null
       },
       "Poseidonia Beach": {
