@@ -338,10 +338,62 @@
       "created_at": "2026-12-25T00:16:52.852814+00:00",
       "threshold_percent": 8.0,
       "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2026-12-25_00-16_+8.8"
+    },
+    {
+      "hotel_name": "Regency Plaza Aqua Park Spa",
+      "duration_bucket": "",
+      "old_price": 9131.0,
+      "new_price": 8371.0,
+      "price_change": -760.0,
+      "price_change_pct": -8.323294272259336,
+      "timestamp": "2026-12-25 05:59:41.381377+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-25T06:00:45.500201+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Regency Plaza Aqua Park Spa_2026-12-25_05-59_-8.3"
+    },
+    {
+      "hotel_name": "Old Palace Resort",
+      "duration_bucket": "",
+      "old_price": 9938.0,
+      "new_price": 10326.0,
+      "price_change": 388.0,
+      "price_change_pct": 3.904206077681626,
+      "timestamp": "2026-12-25 05:59:41.381377+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T06:00:45.500240+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Old Palace Resort_2026-12-25_05-59_zone_out_+3.9"
+    },
+    {
+      "hotel_name": "Parrotel Beach Resort (ex. Radisson Blu)",
+      "duration_bucket": "",
+      "old_price": 9856.0,
+      "new_price": 10264.0,
+      "price_change": 408.0,
+      "price_change_pct": 4.1396103896103895,
+      "timestamp": "2026-12-25 05:59:41.381377+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T06:00:45.500253+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parrotel Beach Resort (ex. Radisson Blu)_2026-12-25_05-59_zone_out_+4.1"
+    },
+    {
+      "hotel_name": "Sataya Resort (ex. Labranda Sataya Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 11158.0,
+      "new_price": 9810.0,
+      "price_change": -1348.0,
+      "price_change_pct": -12.081018103602796,
+      "timestamp": "2026-12-25 05:59:41.381377+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-25T06:00:45.500278+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sataya Resort (ex. Labranda Sataya Marsa Alam)_2026-12-25_05-59_comeback_12.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T00:16:09.894329+00:00",
+    "last_processed_run": "2026-12-25T05:59:41.381377+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 10184.0,
@@ -372,8 +424,8 @@
         "premium_peak": 15213.0
       },
       "Parrotel Beach Resort (ex. Radisson Blu)": {
-        "history_max": 10263.0,
-        "premium_peak": 10263.0
+        "history_max": 10264.0,
+        "premium_peak": 10264.0
       },
       "Parrotel Lagoon Resort": {
         "history_max": 7021.0,
@@ -456,8 +508,8 @@
         "premium_peak": 10647.0
       },
       "Pickalbatros Water Valley Resort Neverland": {
-        "history_max": 14388.0,
-        "premium_peak": 14388.0
+        "history_max": 14952.0,
+        "premium_peak": 14952.0
       },
       "Xperience Sea Breeze Resort": {
         "history_max": 10850.0,
@@ -588,8 +640,8 @@
         "premium_peak": 11920.0
       },
       "Stella Beach Resort & Spa": {
-        "history_max": 10465.0,
-        "premium_peak": 10465.0
+        "history_max": 10613.0,
+        "premium_peak": 10613.0
       },
       "Stella Di Mare Beach & Spa": {
         "history_max": 15956.0,
@@ -624,15 +676,15 @@
         "premium_peak": 11951.0
       },
       "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
-        "history_max": 11347.0,
-        "premium_peak": 11347.0
+        "history_max": 11471.0,
+        "premium_peak": 11471.0
       },
       "Swissotel Resort El Quseir": {
         "history_max": 9220.0,
         "premium_peak": null
       },
       "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)": {
-        "history_max": 6985.0,
+        "history_max": 7105.0,
         "premium_peak": null
       },
       "Steigenberger Aqua Magic": {
@@ -640,8 +692,8 @@
         "premium_peak": 13496.0
       },
       "The V Luxury Resort": {
-        "history_max": 11218.0,
-        "premium_peak": 11218.0
+        "history_max": 11498.0,
+        "premium_peak": 11498.0
       },
       "Titanic Beach Spa & Aqua Park": {
         "history_max": 10324.0,
@@ -784,8 +836,8 @@
         "premium_peak": 12747.0
       },
       "Serry Beach Resort": {
-        "history_max": 18734.0,
-        "premium_peak": 18734.0
+        "history_max": 18736.0,
+        "premium_peak": 18736.0
       },
       "Seven Seas Jolie Bay": {
         "history_max": 12327.0,
@@ -852,7 +904,7 @@
         "premium_peak": 12521.0
       },
       "Amwaj Oyoun Resort & Casino": {
-        "history_max": 8752.0,
+        "history_max": 8940.0,
         "premium_peak": null
       },
       "Fantazia Royal Resort": {
