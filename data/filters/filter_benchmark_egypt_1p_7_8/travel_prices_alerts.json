@@ -2574,10 +2574,88 @@
       "created_at": "2026-12-24T20:02:42.257547+00:00",
       "threshold_percent": 8.0,
       "unique_key": "True Beach Resort_2026-12-24_20-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Fantazia Resort",
+      "duration_bucket": "",
+      "old_price": 3109.0,
+      "new_price": 3538.0,
+      "price_change": 429.0,
+      "price_change_pct": 13.79864908330653,
+      "timestamp": "2026-12-25 00:15:02.329499+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T00:16:07.626608+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Fantazia Resort_2026-12-25_00-15_+13.8"
+    },
+    {
+      "hotel_name": "Cardina Resort by Sunrise",
+      "duration_bucket": "",
+      "old_price": 2342.0,
+      "new_price": 2647.0,
+      "price_change": 305.0,
+      "price_change_pct": 13.023057216054653,
+      "timestamp": "2026-12-25 00:15:02.329499+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T00:16:07.626632+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cardina Resort by Sunrise_2026-12-25_00-15_+13.0"
+    },
+    {
+      "hotel_name": "Caribbean World Soma Bay",
+      "duration_bucket": "",
+      "old_price": 4069.0,
+      "new_price": 4439.0,
+      "price_change": 370.0,
+      "price_change_pct": 9.093143278446792,
+      "timestamp": "2026-12-25 00:15:02.329499+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T00:16:07.626645+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Caribbean World Soma Bay_2026-12-25_00-15_+9.1"
+    },
+    {
+      "hotel_name": "Coral Sea Sensatori (ex Coral Sea Imperial)",
+      "duration_bucket": "",
+      "old_price": 6402.0,
+      "new_price": 6402.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 00:15:02.329499+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T00:16:07.626667+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Coral Sea Sensatori (ex Coral Sea Imperial)_2026-12-25_00-15_zone_out_gone"
+    },
+    {
+      "hotel_name": "Marlin Inn Azur Resort",
+      "duration_bucket": "",
+      "old_price": 3496.0,
+      "new_price": 3496.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 00:15:02.329499+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T00:16:07.626671+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marlin Inn Azur Resort_2026-12-25_00-15_zone_out_gone"
+    },
+    {
+      "hotel_name": "Serenity Sky Arc",
+      "duration_bucket": "",
+      "old_price": 4559.0,
+      "new_price": 4559.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 00:15:02.329499+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T00:16:07.626676+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Sky Arc_2026-12-25_00-15_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-24T20:01:29.512621+00:00",
+    "last_processed_run": "2026-12-25T00:15:02.329499+00:00",
     "premium_state": {
       "Acel Beach Resort (Marsa Alam)": {
         "history_max": 3643.0,
@@ -3176,7 +3254,7 @@
         "premium_peak": null
       },
       "Fantazia Resort": {
-        "history_max": 3109.0,
+        "history_max": 3538.0,
         "premium_peak": null
       },
       "Coral Sea Aqua Club": {
@@ -3697,6 +3775,10 @@
       },
       "Amphoras Blu": {
         "history_max": 3699.0,
+        "premium_peak": null
+      },
+      "Pickalbatros Royal Grand Resort Sharm": {
+        "history_max": 4779.0,
         "premium_peak": null
       }
     }
