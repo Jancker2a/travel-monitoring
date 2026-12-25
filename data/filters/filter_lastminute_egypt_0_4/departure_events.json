@@ -621,6 +621,26 @@
       "hot_score": 54
     },
     {
+      "event_time": "2026-12-25T19:54:38+0000",
+      "departure_key": "egipt|hurghada|2026-12-29|2027-01-05|7|Katowice|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "egipt",
+      "region": "hurghada",
+      "departure_date": "2026-12-29",
+      "return_date": "2027-01-05",
+      "nights": 7.0,
+      "days_to_departure": 4,
+      "old_min_price": "",
+      "new_min_price": 7540.0,
+      "min_drop_pct": -7.37,
+      "p10_drop_pct": -6.88,
+      "median_drop_pct": -5.64,
+      "hotel_count": 33,
+      "hotel_delta": -1,
+      "hot_score": 46
+    },
+    {
       "event_time": "2026-11-27T05:12:43+0000",
       "departure_key": "egipt|marsa-alam|2026-11-28|2026-12-05|8|Katowice|",
       "event_type": "late_price_dump",
@@ -1299,6 +1319,26 @@
       "hotel_count": 23,
       "hotel_delta": 11,
       "hot_score": 66
+    },
+    {
+      "event_time": "2026-12-25T19:54:38+0000",
+      "departure_key": "egipt|sharm-el-sheikh|2026-12-29|2027-01-05|7|Gdańsk|",
+      "event_type": "late_price_dump",
+      "severity": "high",
+      "country": "egipt",
+      "region": "sharm-el-sheikh",
+      "departure_date": "2026-12-29",
+      "return_date": "2027-01-05",
+      "nights": 7.0,
+      "days_to_departure": 4,
+      "old_min_price": "",
+      "new_min_price": 4453.0,
+      "min_drop_pct": -17.05,
+      "p10_drop_pct": -10.29,
+      "median_drop_pct": -0.09,
+      "hotel_count": 34,
+      "hotel_delta": 4,
+      "hot_score": 58
     }
   ]
 }

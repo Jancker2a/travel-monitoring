@@ -1248,17 +1248,43 @@
       "created_at": "2026-12-25T13:52:02.143863+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Vuni Palace_2026-12-25_13-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Eleni Resort (ex. Eleni Holiday Village)",
+      "duration_bucket": "",
+      "old_price": 5179.0,
+      "new_price": 5629.0,
+      "price_change": 450.0,
+      "price_change_pct": 8.688936088047885,
+      "timestamp": "2026-12-25 19:55:15.071938+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-25T19:55:27.107011+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Eleni Resort (ex. Eleni Holiday Village)_2026-12-25_19-55_+8.7"
+    },
+    {
+      "hotel_name": "Mayfair",
+      "duration_bucket": "",
+      "old_price": 5569.0,
+      "new_price": 5569.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-25 19:55:15.071938+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-25T19:55:27.107043+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair_2026-12-25_19-55_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T13:51:40.822342+00:00",
+    "last_processed_run": "2026-12-25T19:55:15.071938+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 5139.0,
         "premium_peak": null
       },
       "Eleni Resort (ex. Eleni Holiday Village)": {
-        "history_max": 5378.0,
+        "history_max": 5629.0,
         "premium_peak": null
       },
       "Golden Bay Beach (Larnaka)": {
@@ -1354,7 +1380,7 @@
         "premium_peak": null
       },
       "Sveltos": {
-        "history_max": 3931.0,
+        "history_max": 4009.0,
         "premium_peak": null
       },
       "Thalassa Boutique & SPA (ex. SENTIDO Thalassa Coral Bay)": {
@@ -1378,11 +1404,11 @@
         "premium_peak": null
       },
       "Avlida": {
-        "history_max": 4707.0,
+        "history_max": 4999.0,
         "premium_peak": null
       },
       "Atlantica Miramare Beach": {
-        "history_max": 5199.0,
+        "history_max": 5456.0,
         "premium_peak": null
       },
       "Bare Hill Holiday Village": {
@@ -1410,7 +1436,7 @@
         "premium_peak": null
       },
       "Constantinos The Great Beach": {
-        "history_max": 5640.0,
+        "history_max": 5659.0,
         "premium_peak": null
       },
       "Aquamare Beach & Spa": {
