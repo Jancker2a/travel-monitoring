@@ -1209,10 +1209,101 @@
       "created_at": "2026-12-26T05:58:16.531861+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Diamond De Luxe ( Colakli)_2026-12-26_05-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Side Star Resort",
+      "duration_bucket": "",
+      "old_price": 6755.0,
+      "new_price": 6155.0,
+      "price_change": -600.0,
+      "price_change_pct": -8.882309400444116,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T13:01:54.445501+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Star Resort_2026-12-26_13-01_-8.9"
+    },
+    {
+      "hotel_name": "Side Star Elegance",
+      "duration_bucket": "",
+      "old_price": 7011.0,
+      "new_price": 6411.0,
+      "price_change": -600.0,
+      "price_change_pct": -8.557980316645272,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T13:01:54.445535+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Side Star Elegance_2026-12-26_13-01_-8.6"
+    },
+    {
+      "hotel_name": "Villa Side Residence",
+      "duration_bucket": "",
+      "old_price": 6648.0,
+      "new_price": 6048.0,
+      "price_change": -600.0,
+      "price_change_pct": -9.025270758122744,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T13:01:54.445544+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Villa Side Residence_2026-12-26_13-01_-9.0"
+    },
+    {
+      "hotel_name": "Beach Club Doganay",
+      "duration_bucket": "",
+      "old_price": 4431.0,
+      "new_price": 4431.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:01:54.445563+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Club Doganay_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "GLK Premier The Home Suites And Spa",
+      "duration_bucket": "",
+      "old_price": 9731.0,
+      "new_price": 10807.0,
+      "price_change": 1076.0,
+      "price_change_pct": 11.057445277977598,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:01:54.445568+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "GLK Premier The Home Suites And Spa_2026-12-26_13-01_zone_out_+11.1"
+    },
+    {
+      "hotel_name": "Gloria Verde Resort",
+      "duration_bucket": "",
+      "old_price": 10400.0,
+      "new_price": 9027.0,
+      "price_change": -1373.0,
+      "price_change_pct": -13.201923076923078,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-26T13:01:54.445587+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Gloria Verde Resort_2026-12-26_13-01_comeback_13.2"
+    },
+    {
+      "hotel_name": "Seven Seas Life",
+      "duration_bucket": "",
+      "old_price": 13324.0,
+      "new_price": 8784.0,
+      "price_change": -4540.0,
+      "price_change_pct": -34.07385169618733,
+      "timestamp": "2026-12-26 13:01:12.978120+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-26T13:01:54.445598+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Life_2026-12-26_13-01_comeback_34.1"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-26T05:57:14.287636+00:00",
+    "last_processed_run": "2026-12-26T13:01:12.978120+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 8284.0,
@@ -1251,8 +1342,8 @@
         "premium_peak": null
       },
       "Ozcelik": {
-        "history_max": 13549.0,
-        "premium_peak": 13549.0
+        "history_max": 13750.0,
+        "premium_peak": 13750.0
       },
       "Paloma Oceana Resort (ex Paloma Beach)": {
         "history_max": 6206.0,
@@ -1263,7 +1354,7 @@
         "premium_peak": null
       },
       "Pine Bay Holiday Resort": {
-        "history_max": 7643.0,
+        "history_max": 7653.0,
         "premium_peak": null
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
@@ -1303,7 +1394,7 @@
         "premium_peak": 10037.0
       },
       "Yenisehir Palas": {
-        "history_max": 8315.0,
+        "history_max": 8442.0,
         "premium_peak": null
       },
       "Megasaray Mount Erciyes": {
@@ -1495,8 +1586,8 @@
         "premium_peak": null
       },
       "Sofitel Istanbul Taksim": {
-        "history_max": 16675.0,
-        "premium_peak": 16675.0
+        "history_max": 16676.0,
+        "premium_peak": 16676.0
       },
       "Side Star Resort": {
         "history_max": 6755.0,
@@ -1535,8 +1626,8 @@
         "premium_peak": null
       },
       "Seashell Resort & Spa": {
-        "history_max": 17111.0,
-        "premium_peak": 17111.0
+        "history_max": 17453.0,
+        "premium_peak": 17453.0
       },
       "Sirene Belek": {
         "history_max": 10433.0,
@@ -1719,8 +1810,8 @@
         "premium_peak": 14177.0
       },
       "GLK Premier The Home Suites And Spa": {
-        "history_max": 10627.0,
-        "premium_peak": 10627.0
+        "history_max": 10807.0,
+        "premium_peak": 10807.0
       },
       "Aydinbey Kings Palace": {
         "history_max": 5269.0,
@@ -1779,8 +1870,8 @@
         "premium_peak": null
       },
       "Hagia Sofia Mansions Curio by Hilton (ex. Yesil Ev)": {
-        "history_max": 14245.0,
-        "premium_peak": 14245.0
+        "history_max": 14741.0,
+        "premium_peak": 14741.0
       },
       "Gloria Verde Resort": {
         "history_max": 10400.0,
@@ -1791,8 +1882,8 @@
         "premium_peak": 11289.0
       },
       "Rixos Taksim Istanbul": {
-        "history_max": 12875.0,
-        "premium_peak": 12875.0
+        "history_max": 12944.0,
+        "premium_peak": 12944.0
       },
       "DoubleTree by Hilton Istanbul - Piyalepasa": {
         "history_max": 13590.0,

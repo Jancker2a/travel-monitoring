@@ -4953,10 +4953,127 @@
       "created_at": "2026-12-26T05:59:00.030673+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Jaz Belvedere_2026-12-26_05-58_comeback_8.0"
+    },
+    {
+      "hotel_name": "Regina Resort",
+      "duration_bucket": "",
+      "old_price": 7678.0,
+      "new_price": 9196.0,
+      "price_change": 1518.0,
+      "price_change_pct": 19.770773638968482,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-26T13:02:14.602463+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Regina Resort_2026-12-26_13-01_+19.8"
+    },
+    {
+      "hotel_name": "Stella Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 12487.0,
+      "new_price": 10804.0,
+      "price_change": -1683.0,
+      "price_change_pct": -13.478017137823336,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T13:02:14.602493+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Beach Resort & Spa_2026-12-26_13-01_-13.5"
+    },
+    {
+      "hotel_name": "Lemon & Soul Makadi Garden (ex Labranda Garden Makadi)",
+      "duration_bucket": "",
+      "old_price": 8669.0,
+      "new_price": 9826.0,
+      "price_change": 1157.0,
+      "price_change_pct": 13.346406736647825,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-26T13:02:14.602504+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lemon & Soul Makadi Garden (ex Labranda Garden Makadi)_2026-12-26_13-01_+13.3"
+    },
+    {
+      "hotel_name": "Akassia Swiss Resort (ex. Calimera Club Akassia Swiss Resort)",
+      "duration_bucket": "",
+      "old_price": 10274.0,
+      "new_price": 10274.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:02:14.602521+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Akassia Swiss Resort (ex. Calimera Club Akassia Swiss Resort)_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Eagles Down Town Zahabia Resort",
+      "duration_bucket": "",
+      "old_price": 7565.0,
+      "new_price": 7565.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:02:14.602526+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Eagles Down Town Zahabia Resort_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Fantazia Royal Resort",
+      "duration_bucket": "",
+      "old_price": 12597.0,
+      "new_price": 12597.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:02:14.602530+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Fantazia Royal Resort_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Naama Bay Hotel & Resort",
+      "duration_bucket": "",
+      "old_price": 17128.0,
+      "new_price": 17128.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:02:14.602539+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Naama Bay Hotel & Resort_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sunrise Aqua Joy",
+      "duration_bucket": "",
+      "old_price": 17370.0,
+      "new_price": 17370.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T13:02:14.602547+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Aqua Joy_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sunny Days El Palacio Resort & SPA",
+      "duration_bucket": "",
+      "old_price": 19296.0,
+      "new_price": 10447.0,
+      "price_change": -8849.0,
+      "price_change_pct": -45.85924543946932,
+      "timestamp": "2026-12-26 13:01:48.374031+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-26T13:02:14.602571+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunny Days El Palacio Resort & SPA_2026-12-26_13-01_comeback_45.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-26T05:58:26.645767+00:00",
+    "last_processed_run": "2026-12-26T13:01:48.374031+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 19190.0,
@@ -5171,7 +5288,7 @@
         "premium_peak": null
       },
       "Swiss Inn Resort Dahab": {
-        "history_max": 16941.0,
+        "history_max": 16943.0,
         "premium_peak": null
       },
       "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
@@ -5399,7 +5516,7 @@
         "premium_peak": null
       },
       "Ecotel Dahab Bay View Resort": {
-        "history_max": 14547.0,
+        "history_max": 14552.0,
         "premium_peak": null
       },
       "Calimera Blend Paradise Resort": {
@@ -5407,7 +5524,7 @@
         "premium_peak": 19038.0
       },
       "Fantazia Resort": {
-        "history_max": 14052.0,
+        "history_max": 16784.0,
         "premium_peak": null
       },
       "Ali Baba Palace": {
@@ -5611,8 +5728,8 @@
         "premium_peak": 18904.0
       },
       "Jaz Solaya Resort (ex Sol Y Mar Solaya)": {
-        "history_max": 19027.0,
-        "premium_peak": 19027.0
+        "history_max": 19607.0,
+        "premium_peak": 19607.0
       },
       "Sunrise Holidays Resort": {
         "history_max": 19947.0,
