@@ -715,10 +715,49 @@
       "created_at": "2026-12-25T13:45:28.659436+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Domina Coral Bay Harem_2026-12-25_13-44_zone_out_gone"
+    },
+    {
+      "hotel_name": "Dreams Beach (Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 11219.0,
+      "new_price": 10266.0,
+      "price_change": -953.0,
+      "price_change_pct": -8.494518228006061,
+      "timestamp": "2026-12-26 05:52:26.733247+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T05:53:22.189591+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dreams Beach (Marsa Alam)_2026-12-26_05-52_-8.5"
+    },
+    {
+      "hotel_name": "Azur One Eleven",
+      "duration_bucket": "",
+      "old_price": 11668.0,
+      "new_price": 10541.0,
+      "price_change": -1127.0,
+      "price_change_pct": -9.65889612615701,
+      "timestamp": "2026-12-26 05:52:26.733247+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T05:53:22.189616+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Azur One Eleven_2026-12-26_05-52_-9.7"
+    },
+    {
+      "hotel_name": "Hilton Plaza (Hurghada)",
+      "duration_bucket": "",
+      "old_price": 12160.0,
+      "new_price": 10254.0,
+      "price_change": -1906.0,
+      "price_change_pct": -15.67434210526316,
+      "timestamp": "2026-12-26 05:52:26.733247+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-26T05:53:22.189655+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Hilton Plaza (Hurghada)_2026-12-26_05-52_comeback_15.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-25T13:44:28.400037+00:00",
+    "last_processed_run": "2026-12-26T05:52:26.733247+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9026.0,
@@ -961,7 +1000,7 @@
         "premium_peak": 17603.0
       },
       "Naama Waves": {
-        "history_max": 9349.0,
+        "history_max": 9722.0,
         "premium_peak": null
       },
       "Pickalbatros Oasis Port Ghalib (ex. Red Sea Port Ghalib Resort)": {
@@ -1129,7 +1168,7 @@
         "premium_peak": 13054.0
       },
       "Parrotel Beach Resort (ex. Radisson Blu)": {
-        "history_max": 8350.0,
+        "history_max": 8360.0,
         "premium_peak": null
       },
       "Sataya Resort (ex. Labranda Sataya Marsa Alam)": {
@@ -1137,8 +1176,8 @@
         "premium_peak": null
       },
       "Sentido Reef Oasis Senses Resort": {
-        "history_max": 13081.0,
-        "premium_peak": 13081.0
+        "history_max": 13246.0,
+        "premium_peak": 13246.0
       },
       "Pearl Resorts Akassia Beach (ex. Sentido Akassia Beach)": {
         "history_max": 10520.0,
@@ -1189,7 +1228,7 @@
         "premium_peak": null
       },
       "Parrotel Lagoon Resort": {
-        "history_max": 6570.0,
+        "history_max": 6578.0,
         "premium_peak": null
       },
       "Jaz Aquamarine Resort": {
@@ -1273,7 +1312,7 @@
         "premium_peak": null
       },
       "Concorde Moreen Beach Resort & Spa": {
-        "history_max": 8268.0,
+        "history_max": 8279.0,
         "premium_peak": null
       },
       "Continental (ex Movenpick Resort)": {
@@ -1477,8 +1516,8 @@
         "premium_peak": null
       },
       "Sunrise Remal Beach": {
-        "history_max": 13623.0,
-        "premium_peak": 13623.0
+        "history_max": 13640.0,
+        "premium_peak": 13640.0
       },
       "Gorgonia Beach": {
         "history_max": 10823.0,
@@ -1517,11 +1556,11 @@
         "premium_peak": 12160.0
       },
       "Invidia Coral Beach Tiran": {
-        "history_max": 9079.0,
+        "history_max": 9090.0,
         "premium_peak": null
       },
       "Hilton Dahab": {
-        "history_max": 11867.0,
+        "history_max": 11882.0,
         "premium_peak": null
       },
       "Ecotel Dahab Bay View Resort": {
@@ -1579,6 +1618,10 @@
       "Baron Palms": {
         "history_max": 19857.0,
         "premium_peak": 19857.0
+      },
+      "Double Tree by Hilton Mangroovy El Gouna Resort": {
+        "history_max": 11536.0,
+        "premium_peak": null
       }
     }
   }

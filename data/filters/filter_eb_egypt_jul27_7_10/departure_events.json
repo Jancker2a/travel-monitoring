@@ -1,6 +1,26 @@
 {
   "events": [
     {
+      "event_time": "2026-12-26T05:52:26+0000",
+      "departure_key": "egipt|dolny-egipt|2027-07-02|2027-07-09|7|Warszawa|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "egipt",
+      "region": "dolny-egipt",
+      "departure_date": "2027-07-02",
+      "return_date": "2027-07-09",
+      "nights": 7,
+      "days_to_departure": 188,
+      "old_min_price": "",
+      "new_min_price": 10541.0,
+      "min_drop_pct": -9.66,
+      "p10_drop_pct": -2.99,
+      "median_drop_pct": 0.0,
+      "hotel_count": 10,
+      "hotel_delta": 0,
+      "hot_score": 0
+    },
+    {
       "event_time": "2026-12-20T19:22:23+0000",
       "departure_key": "egipt|hurghada|2027-07-06|2027-07-13|8|Warszawa - Modlin|",
       "event_type": "mass_price_drop",

@@ -1183,10 +1183,36 @@
       "created_at": "2026-12-26T00:03:47.405907+00:00",
       "threshold_percent": 8.0,
       "unique_key": "GLK Premier The Home Suites And Spa_2026-12-26_00-03_comeback_8.4"
+    },
+    {
+      "hotel_name": "Beach Club Doganay",
+      "duration_bucket": "",
+      "old_price": 6790.0,
+      "new_price": 4431.0,
+      "price_change": -2359.0,
+      "price_change_pct": -34.74226804123711,
+      "timestamp": "2026-12-26 05:57:14.287636+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T05:58:16.531822+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Club Doganay_2026-12-26_05-57_-34.7"
+    },
+    {
+      "hotel_name": "Diamond De Luxe ( Colakli)",
+      "duration_bucket": "",
+      "old_price": 5778.0,
+      "new_price": 5778.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 05:57:14.287636+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T05:58:16.531861+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Diamond De Luxe ( Colakli)_2026-12-26_05-57_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-26T00:03:05.160718+00:00",
+    "last_processed_run": "2026-12-26T05:57:14.287636+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 8284.0,
@@ -1757,8 +1783,8 @@
         "premium_peak": 14245.0
       },
       "Gloria Verde Resort": {
-        "history_max": 10236.0,
-        "premium_peak": 10236.0
+        "history_max": 10400.0,
+        "premium_peak": 10400.0
       },
       "Rixos Pera Istanbul": {
         "history_max": 11289.0,
@@ -1767,6 +1793,10 @@
       "Rixos Taksim Istanbul": {
         "history_max": 12875.0,
         "premium_peak": 12875.0
+      },
+      "DoubleTree by Hilton Istanbul - Piyalepasa": {
+        "history_max": 13590.0,
+        "premium_peak": 13590.0
       }
     }
   }
