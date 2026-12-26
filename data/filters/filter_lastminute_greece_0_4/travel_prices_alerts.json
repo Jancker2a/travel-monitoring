@@ -325,10 +325,36 @@
       "created_at": "2026-12-26T13:02:09.171559+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Arion Athens Hotel_2026-12-26_13-01_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Stanley Hotel",
+      "duration_bucket": "",
+      "old_price": 7515.0,
+      "new_price": 6831.0,
+      "price_change": -684.0,
+      "price_change_pct": -9.10179640718563,
+      "timestamp": "2026-12-26 21:55:26.783143+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-26T21:55:40.566791+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Stanley Hotel_2026-12-26_21-55_-9.1"
+    },
+    {
+      "hotel_name": "Novotel Athens",
+      "duration_bucket": "",
+      "old_price": 6787.0,
+      "new_price": 6787.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-26 21:55:26.783143+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-26T21:55:40.566819+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Novotel Athens_2026-12-26_21-55_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-26T13:01:57.454817+00:00",
+    "last_processed_run": "2026-12-26T21:55:26.783143+00:00",
     "premium_state": {
       "NLH Fix": {
         "history_max": 13887.0,
