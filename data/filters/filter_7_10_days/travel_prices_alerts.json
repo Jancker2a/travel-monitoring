@@ -1859,10 +1859,101 @@
       "created_at": "2026-12-27T01:34:03.060468+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Desert Rose Resort_2026-12-27_01-33_zone_out_gone"
+    },
+    {
+      "hotel_name": "Shams Safaga",
+      "duration_bucket": "",
+      "old_price": 6032.0,
+      "new_price": 5005.0,
+      "price_change": -1027.0,
+      "price_change_pct": -17.025862068965516,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-27T08:52:21.885009+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Shams Safaga_2026-12-27_08-51_-17.0"
+    },
+    {
+      "hotel_name": "Sunrise Alora Aqua Park Resort",
+      "duration_bucket": "",
+      "old_price": 7086.0,
+      "new_price": 5843.0,
+      "price_change": -1243.0,
+      "price_change_pct": -17.541631385831217,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-27T08:52:21.885038+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Alora Aqua Park Resort_2026-12-27_08-51_-17.5"
+    },
+    {
+      "hotel_name": "The Cascades Golf Resort Spa & Thalasso (ex Westin Soma Bay)",
+      "duration_bucket": "",
+      "old_price": 9308.0,
+      "new_price": 8556.0,
+      "price_change": -752.0,
+      "price_change_pct": -8.079071766222604,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-27T08:52:21.885054+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Cascades Golf Resort Spa & Thalasso (ex Westin Soma Bay)_2026-12-27_08-51_-8.1"
+    },
+    {
+      "hotel_name": "Golf Villas And Suites Sharm",
+      "duration_bucket": "",
+      "old_price": 8529.0,
+      "new_price": 6892.0,
+      "price_change": -1637.0,
+      "price_change_pct": -19.193340368155702,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-27T08:52:21.885062+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Golf Villas And Suites Sharm_2026-12-27_08-51_-19.2"
+    },
+    {
+      "hotel_name": "Domina Coral Bay Aquamarine",
+      "duration_bucket": "",
+      "old_price": 7820.0,
+      "new_price": 7820.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T08:52:21.885090+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Domina Coral Bay Aquamarine_2026-12-27_08-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Nubian Island",
+      "duration_bucket": "",
+      "old_price": 6897.0,
+      "new_price": 6897.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T08:52:21.885097+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nubian Island_2026-12-27_08-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Grand Rotana Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 10023.0,
+      "new_price": 8668.0,
+      "price_change": -1355.0,
+      "price_change_pct": -13.518906515015464,
+      "timestamp": "2026-12-27 08:51:15.407510+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-27T08:52:21.885120+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Rotana Resort & Spa_2026-12-27_08-51_comeback_13.5"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-27T01:33:08.201053+00:00",
+    "last_processed_run": "2026-12-27T08:51:15.407510+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 5768.0,
@@ -2013,7 +2104,7 @@
         "premium_peak": null
       },
       "Palm Royale Soma Bay": {
-        "history_max": 8469.0,
+        "history_max": 8612.0,
         "premium_peak": null
       },
       "Nubian Village": {
@@ -2345,8 +2436,8 @@
         "premium_peak": null
       },
       "Savoy (Sharm El Sheikh)": {
-        "history_max": 10228.0,
-        "premium_peak": 10228.0
+        "history_max": 10923.0,
+        "premium_peak": 10923.0
       },
       "Sataya Resort (ex. Labranda Sataya Marsa Alam)": {
         "history_max": 6505.0,

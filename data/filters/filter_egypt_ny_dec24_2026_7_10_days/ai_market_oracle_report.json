@@ -4,12 +4,12 @@
     "market_phase": "Вылет СЕГОДНЯ (27.12)",
     "filter_title": "Египет • НГ 24.12–06.01 • 7–10 дн.",
     "charter_dynamics": "Рейс улетает сегодня (27.12). Туроператоры отдают последние места с максимальными скидками. Подходит только туристам, готовым сразу ехать в аэропорт. Погода (Египет): Теплое море (+23..+26°C), воздух днем +24..+28°C. Ключевой фактор комфорта — закрытая от зимних ветров бухта (Наама Бэй, Рас Ум Сид) и подогреваемый бассейн.",
-    "floor_status": "5 отелей (6.8%) сейчас отдают по минимальной цене за сезон.",
+    "floor_status": "6 отелей (8.1%) сейчас отдают по минимальной цене за сезон.",
     "strategic_directive": "Бронируйте немедленно, если успеваете на рейс: регистрация закроется в ближайшие часы. Для спокойного вылета ближайшая дата — 28.12 (через 1 дн.).",
     "key_anomalies": [
       {
         "type": "floor",
-        "title": "Ценовое дно: 5 отелей (6.8%)",
+        "title": "Ценовое дно: 6 отелей (8.1%)",
         "text": "Зафиксирована самая низкая цена за весь сезон. Цены начинаются от 7,371 zł."
       },
       {
@@ -20,12 +20,12 @@
       {
         "type": "arbitrage",
         "title": "✈️ Разница вылетов: Warszawa vs Warszawa - Modlin",
-        "text": "Вылет из Warszawa в среднем на 1,463 zł дешевле, чем из Warszawa - Modlin"
+        "text": "Вылет из Warszawa в среднем на 1,482 zł дешевле, чем из Warszawa - Modlin"
       },
       {
         "type": "duration",
         "title": "⏳ Выгодная длительность: 10 дн.",
-        "text": "Доплата за отдых 10 дн. вместо 8 дн. составляет 8 zł (4 zł в день)"
+        "text": "Доплата за отдых 10 дн. вместо 8 дн. составляет 72 zł (36 zł в день)"
       }
     ],
     "synthesized_by": "Rule-Based Deterministic Engine (Offline)",
@@ -41,7 +41,7 @@
           "score": 200,
           "badge": "💎 Жемчужина 4.5★",
           "why_buy": "Высокий рейтинг 4.5★ по цене эконом-сегмента, выгодный момент покупки (d-0…d-3), высокий рейтинг 4.5★ (9,168 zł).",
-          "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/aqua-mondo-resort-14/pfbrqZJTN42a2pWUVfK3FBAAoguRz_osIhMSOgy4z2Ag5HLgAAAADXuQQA8bkEAAcADgAqBFdFWlkw-NXB2QZI0EdQQVguYANqCUVudGVyIEFpcmoEMDQwMGoEMDk0NXJCngGTAZQBHwACARYAHAAXBhLWBBWLAxjeAkDbdk_LMkwAS4gfUAAR3LMBHYftDyAaG6nqNA3T9IwJARJjAQxjAQILBiBvyw/?operator=WEZY&adults=2&children=2020-12-10&objectId=217102&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Katowice&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+          "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/aqua-mondo-resort-14/pfbrqZJTN42a2pWUVfK3FBAAoguRz_osIhMSOgy4z2Ag5HLgAAAADXuQQA8bkEAAcADgAqBFdFWlkw5KPD2QZI0EdQQVgnYANqCUVudGVyIEFpcmoEMDQwMGoEMDk0NXJCngGTAZQBHwACARYAHAAXBhLWBBWLAxjeAkDbdk_LMkwAS4gfUAAR3LMBHYftDyAaG6nqNA3T9IwJARJjAQxjAQILsc7UvA/?operator=WEZY&adults=2&children=2020-12-10&objectId=217102&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Katowice&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
         },
         {
           "hotel_name": "Mercure Hurghada",
@@ -146,22 +146,29 @@
       "dupe_suggestion": null
     },
     "Amarina Jannah Resort & Aquapark": {
-      "verdict": "BUY_NOW",
-      "badge_text": "🟢 ПОКУПАТЬ",
-      "rationale": "Цена 12,107 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
-      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
-      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "verdict": "OVERPRICED",
+      "badge_text": "🔴 ДОРОГО",
+      "rationale": "Цена 13,677 zł на 6% выше обычной средней цены этого отеля (12,892 zł).",
+      "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
+      "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
       "booking_window_badge": "🔥 Горящий тур: вылет через 1 дн.!",
       "booking_window_class": "panic",
       "booking_window_tip": "Срочный вылет (1 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
-      "fair_price_badge": "",
-      "fair_price_class": "",
-      "fair_price_tip": "",
+      "fair_price_badge": "⚠️ +24% к премиум 4★",
+      "fair_price_class": "fair-overpriced",
+      "fair_price_tip": "Цена на +24% отличается от сопоставимых отелей сегмента премиум 4★ (10,988 zł) или превышает историческую норму отеля (12,892 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": null
+      "dupe_suggestion": {
+        "hotel_name": "Serenity Alma Heights (ex. Serenity Fun City)",
+        "price": 9425.0,
+        "savings": 4252.0,
+        "savings_pln": 4252.0,
+        "rating": 4.7,
+        "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-fun-city/pQFql5mqwOHtl6SQ_QSZIlAAogTy9oRXlwV1cg02KTxeYbZmHHVjCm54QuAuAPbfe-gAMqBE9SRVgw0cat2QZI0UlQQViiAWACagZENi4yLjFyNZsBFQgXAFgHVgJcCBFEQP4FXZsPTyRT0p0BUgBer09L7UNhAEzljDoggf-XCQ0AAhJjAQIMzgj9vw/?operator=OREX&adults=2&children=2020-12-10&objectId=35935&durationFrom=7&durationTo=10&departureDate=2026-12-30&returnDate=2027-01-07&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=8&nights=8"
+      }
     },
     "Amarina Jannah Resort Aquapark": {
       "verdict": "OVERPRICED",
@@ -527,29 +534,22 @@
       "dupe_suggestion": null
     },
     "NOVOTEL MARSA ALAM": {
-      "verdict": "OVERPRICED",
-      "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,847 zł на 113% выше обычной средней цены этого отеля (6,030 zł).",
-      "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
-      "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 12,357 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
       "booking_window_badge": "",
       "booking_window_class": "in_window",
-      "booking_window_tip": "Период D-1…D-3 исторически благоприятен для покупки, но сейчас отель продаётся по обычной цене (12,847 zł при норме 6,030 zł).",
-      "fair_price_badge": "⚠️ +17% к премиум 4★",
-      "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +17% отличается от сопоставимых отелей сегмента премиум 4★ (10,988 zł) или превышает историческую норму отеля (6,030 zł).",
+      "booking_window_tip": "Период D-1…D-3 исторически благоприятен для покупки, но сейчас отель продаётся по обычной цене (12,357 zł при норме 6,030 zł).",
+      "fair_price_badge": "",
+      "fair_price_class": "",
+      "fair_price_tip": "",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": {
-        "hotel_name": "Serenity Alma Heights (ex. Serenity Fun City)",
-        "price": 9425.0,
-        "savings": 3422.0,
-        "savings_pln": 3422.0,
-        "rating": 4.7,
-        "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-fun-city/pQFql5mqwOHtl6SQ_QSZIlAAogTy9oRXlwV1cg02KTxeYbZmHHVjCm54QuAuAPbfe-gAMqBE9SRVgw0cat2QZI0UlQQViiAWACagZENi4yLjFyNZsBFQgXAFgHVgJcCBFEQP4FXZsPTyRT0p0BUgBer09L7UNhAEzljDoggf-XCQ0AAhJjAQIMzgj9vw/?operator=OREX&adults=2&children=2020-12-10&objectId=35935&durationFrom=7&durationTo=10&departureDate=2026-12-30&returnDate=2027-01-07&departureLocation=Warszawa&catering=all_inclusive&transport=accommodation_flight&duration=8&nights=8"
-      }
+      "dupe_suggestion": null
     },
     "Novotel Marsa Alam": {
       "verdict": "WAIT",
@@ -626,7 +626,7 @@
     "Parrotel Lagoon Resort": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 9,309 zł на 15% выше обычной средней цены этого отеля (8,124 zł).",
+      "rationale": "Цена 9,309 zł на 12% выше обычной средней цены этого отеля (8,292 zł).",
       "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
       "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
       "booking_window_badge": "",
@@ -698,7 +698,7 @@
     "Rewaya Luxury Resort": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,746 zł на 24% выше обычной средней цены этого отеля (10,280 zł).",
+      "rationale": "Цена 12,746 zł на 21% выше обычной средней цены этого отеля (10,558 zł).",
       "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
       "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
       "booking_window_badge": "",
@@ -706,7 +706,7 @@
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-2.",
       "fair_price_badge": "⚠️ +16% к премиум 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +16% отличается от сопоставимых отелей сегмента премиум 4★ (10,988 zł) или превышает историческую норму отеля (10,280 zł).",
+      "fair_price_tip": "Цена на +16% отличается от сопоставимых отелей сегмента премиум 4★ (10,988 zł) или превышает историческую норму отеля (10,558 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -723,7 +723,7 @@
     "Rewaya Majestic Resort": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
-      "rationale": "Цена 12,910 zł на 35% выше обычной средней цены этого отеля (9,594 zł).",
+      "rationale": "Цена 12,910 zł на 29% выше обычной средней цены этого отеля (10,010 zł).",
       "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
       "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
       "booking_window_badge": "",
@@ -731,7 +731,7 @@
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-2.",
       "fair_price_badge": "⚠️ +17% к премиум 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +17% отличается от сопоставимых отелей сегмента премиум 4★ (10,988 zł) или превышает историческую норму отеля (9,594 zł).",
+      "fair_price_tip": "Цена на +17% отличается от сопоставимых отелей сегмента премиум 4★ (10,988 zł) или превышает историческую норму отеля (10,010 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
