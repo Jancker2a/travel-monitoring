@@ -364,10 +364,88 @@
       "created_at": "2026-12-27T01:35:43.193834+00:00",
       "threshold_percent": 8.0,
       "unique_key": "The Stanley Hotel_2026-12-27_01-35_+10.0"
+    },
+    {
+      "hotel_name": "Evripides Hotel",
+      "duration_bucket": "",
+      "old_price": 6273.0,
+      "new_price": 7697.0,
+      "price_change": 1424.0,
+      "price_change_pct": 22.700462298740636,
+      "timestamp": "2026-12-27 16:18:39.203912+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-27T16:19:05.848446+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evripides Hotel_2026-12-27_16-18_+22.7"
+    },
+    {
+      "hotel_name": "Athens Zafolia Hotel",
+      "duration_bucket": "",
+      "old_price": 6554.0,
+      "new_price": 6554.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 16:18:39.203912+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T16:19:05.848492+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens Zafolia Hotel_2026-12-27_16-18_zone_out_gone"
+    },
+    {
+      "hotel_name": "Connect Studios and Apartments",
+      "duration_bucket": "",
+      "old_price": 6252.0,
+      "new_price": 6252.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 16:18:39.203912+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T16:19:05.848520+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Connect Studios and Apartments_2026-12-27_16-18_zone_out_gone"
+    },
+    {
+      "hotel_name": "Parnon Hotel",
+      "duration_bucket": "",
+      "old_price": 6101.0,
+      "new_price": 6101.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 16:18:39.203912+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T16:19:05.848538+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Parnon Hotel_2026-12-27_16-18_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Omnia Collection Pagrati",
+      "duration_bucket": "",
+      "old_price": 6653.0,
+      "new_price": 6653.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 16:18:39.203912+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T16:19:05.848555+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Omnia Collection Pagrati_2026-12-27_16-18_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Stanley Hotel",
+      "duration_bucket": "",
+      "old_price": 7515.0,
+      "new_price": 7515.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 16:18:39.203912+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T16:19:05.848570+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Stanley Hotel_2026-12-27_16-18_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-27T08:55:00.314915+00:00",
+    "last_processed_run": "2026-12-27T16:18:39.203912+00:00",
     "premium_state": {
       "NLH Fix": {
         "history_max": 13887.0,
@@ -418,7 +496,7 @@
         "premium_peak": null
       },
       "Novotel Athens": {
-        "history_max": 6787.0,
+        "history_max": 9336.0,
         "premium_peak": null
       },
       "The Stanley Hotel": {
@@ -426,7 +504,19 @@
         "premium_peak": null
       },
       "Evripides Hotel": {
-        "history_max": 6273.0,
+        "history_max": 7697.0,
+        "premium_peak": null
+      },
+      "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE": {
+        "history_max": 9067.0,
+        "premium_peak": null
+      },
+      "MELIA ATHENS": {
+        "history_max": 7387.0,
+        "premium_peak": null
+      },
+      "ZEUS WYNDHAM GRAND ATHENS": {
+        "history_max": 7927.0,
         "premium_peak": null
       }
     }
