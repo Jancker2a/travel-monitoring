@@ -5967,10 +5967,75 @@
       "created_at": "2026-12-27T16:19:29.940284+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Magic Beach_2026-12-27_16-18_comeback_23.4"
+    },
+    {
+      "hotel_name": "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 9879.0,
+      "new_price": 8779.0,
+      "price_change": -1100.0,
+      "price_change_pct": -11.134730235853832,
+      "timestamp": "2026-12-27 20:46:38.559793+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-27T20:47:13.003382+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Karma Aqua Beach Resort (ex. Nubia Aqua Beach Resort)_2026-12-27_20-46_-11.1"
+    },
+    {
+      "hotel_name": "Beach Albatros Resort",
+      "duration_bucket": "",
+      "old_price": 12035.0,
+      "new_price": 12035.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-27 20:46:38.559793+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T20:47:13.003420+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Beach Albatros Resort_2026-12-27_20-46_zone_out_gone"
+    },
+    {
+      "hotel_name": "The V Luxury Resort",
+      "duration_bucket": "",
+      "old_price": 14659.0,
+      "new_price": 18114.0,
+      "price_change": 3455.0,
+      "price_change_pct": 23.569138413261477,
+      "timestamp": "2026-12-27 20:46:38.559793+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-27T20:47:13.003429+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The V Luxury Resort_2026-12-27_20-46_zone_out_+23.6"
+    },
+    {
+      "hotel_name": "Sunrise Aqua Joy",
+      "duration_bucket": "",
+      "old_price": 18597.0,
+      "new_price": 16987.0,
+      "price_change": -1610.0,
+      "price_change_pct": -8.657310318868634,
+      "timestamp": "2026-12-27 20:46:38.559793+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-27T20:47:13.003448+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunrise Aqua Joy_2026-12-27_20-46_comeback_8.7"
+    },
+    {
+      "hotel_name": "Sataya Resort (ex. Labranda Sataya Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 18705.0,
+      "new_price": 15936.0,
+      "price_change": -2769.0,
+      "price_change_pct": -14.803528468323979,
+      "timestamp": "2026-12-27 20:46:38.559793+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-27T20:47:13.003458+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sataya Resort (ex. Labranda Sataya Marsa Alam)_2026-12-27_20-46_comeback_14.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-27T16:18:37.805442+00:00",
+    "last_processed_run": "2026-12-27T20:46:38.559793+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 19190.0,
@@ -6197,8 +6262,8 @@
         "premium_peak": null
       },
       "The V Luxury Resort": {
-        "history_max": 17694.0,
-        "premium_peak": null
+        "history_max": 18114.0,
+        "premium_peak": 18114.0
       },
       "Time Coral Nuweiba Resort (ex. Hilton Nuweiba Coral Resort)": {
         "history_max": 8487.0,
@@ -6757,7 +6822,7 @@
         "premium_peak": 19567.0
       },
       "Palm Beach Resort (Hurghada)": {
-        "history_max": 15195.0,
+        "history_max": 15627.0,
         "premium_peak": null
       },
       "Palm Royale Soma Bay": {
@@ -6769,7 +6834,7 @@
         "premium_peak": null
       },
       "Gravity Sahl Hasheesh (Ex. Ocean Breeze)": {
-        "history_max": 15472.0,
+        "history_max": 16201.0,
         "premium_peak": null
       },
       "Aurora Cyrene Resort": {
