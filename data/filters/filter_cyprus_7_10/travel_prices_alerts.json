@@ -1,5 +1,183 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Navarria",
+      "duration_bucket": "",
+      "old_price": 3929.0,
+      "new_price": 3479.0,
+      "price_change": -450.0,
+      "price_change_pct": -11.453296004072284,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-28T08:11:00.356929+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Navarria_2026-12-28_08-10_-11.5"
+    },
+    {
+      "hotel_name": "Liquid Apartments",
+      "duration_bucket": "",
+      "old_price": 4079.0,
+      "new_price": 5816.0,
+      "price_change": 1737.0,
+      "price_change_pct": 42.58396665849473,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-28T08:11:00.356954+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Liquid Apartments_2026-12-28_08-10_+42.6"
+    },
+    {
+      "hotel_name": "Altinkaya Resort",
+      "duration_bucket": "",
+      "old_price": 3909.0,
+      "new_price": 3909.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.356967+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Altinkaya Resort_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Avlida",
+      "duration_bucket": "",
+      "old_price": 5119.0,
+      "new_price": 5119.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.356976+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Avlida_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Bare Hill Holiday Village",
+      "duration_bucket": "",
+      "old_price": 3959.0,
+      "new_price": 3959.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.356981+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Bare Hill Holiday Village_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Constantinos The Great Beach",
+      "duration_bucket": "",
+      "old_price": 5839.0,
+      "new_price": 5839.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.356987+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Constantinos The Great Beach_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Eleni Resort (ex. Eleni Holiday Village)",
+      "duration_bucket": "",
+      "old_price": 5779.0,
+      "new_price": 5779.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.356992+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Eleni Resort (ex. Eleni Holiday Village)_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Kapetanios Limassol",
+      "duration_bucket": "",
+      "old_price": 4379.0,
+      "new_price": 4379.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.357000+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kapetanios Limassol_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Park Beach",
+      "duration_bucket": "",
+      "old_price": 4479.0,
+      "new_price": 4479.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:53.070367+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:11:00.357006+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Park Beach_2026-12-28_08-10_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-28T08:10:53.070367+00:00",
+    "premium_state": {
+      "Acapulco Resort": {
+        "history_max": 5389.0,
+        "premium_peak": null
+      },
+      "Protaras Plaza": {
+        "history_max": 4069.0,
+        "premium_peak": null
+      },
+      "Park Beach": {
+        "history_max": 4479.0,
+        "premium_peak": null
+      },
+      "Navarria": {
+        "history_max": 3929.0,
+        "premium_peak": null
+      },
+      "Liquid Apartments": {
+        "history_max": 5816.0,
+        "premium_peak": null
+      },
+      "Kapetanios Limassol": {
+        "history_max": 4379.0,
+        "premium_peak": null
+      },
+      "Sveltos": {
+        "history_max": 4249.0,
+        "premium_peak": null
+      },
+      "Eleni Resort (ex. Eleni Holiday Village)": {
+        "history_max": 5779.0,
+        "premium_peak": null
+      },
+      "Cavo Zoe Seaside (ex. Iris Splash Beach)": {
+        "history_max": 5249.0,
+        "premium_peak": null
+      },
+      "Bare Hill Holiday Village": {
+        "history_max": 3959.0,
+        "premium_peak": null
+      },
+      "Avlida": {
+        "history_max": 5119.0,
+        "premium_peak": null
+      },
+      "Altinkaya Resort": {
+        "history_max": 3909.0,
+        "premium_peak": null
+      },
+      "Constantinos The Great Beach": {
+        "history_max": 5839.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Beach (Paphos)": {
+        "history_max": 5869.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

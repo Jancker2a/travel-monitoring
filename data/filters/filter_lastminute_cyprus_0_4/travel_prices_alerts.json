@@ -1,5 +1,141 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Limak Cyprus Deluxe",
+      "duration_bucket": "",
+      "old_price": 11147.0,
+      "new_price": 12798.0,
+      "price_change": 1651.0,
+      "price_change_pct": 14.811159953350678,
+      "timestamp": "2026-12-28 08:10:09.988281+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-28T08:10:22.247939+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Cyprus Deluxe_2026-12-28_08-10_+14.8"
+    },
+    {
+      "hotel_name": "Mayfair Gardens",
+      "duration_bucket": "",
+      "old_price": 12947.0,
+      "new_price": 12947.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:10:09.988281+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:10:22.247979+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mayfair Gardens_2026-12-28_08-10_zone_out_gone"
+    },
+    {
+      "hotel_name": "Leonardo Cypria Bay (ex Sentido)",
+      "duration_bucket": "",
+      "old_price": 14437.0,
+      "new_price": 10237.0,
+      "price_change": -4200.0,
+      "price_change_pct": -29.0919166031724,
+      "timestamp": "2026-12-28 08:10:09.988281+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-28T08:10:22.248038+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Leonardo Cypria Bay (ex Sentido)_2026-12-28_08-10_comeback_29.1"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-28T08:10:09.988281+00:00",
+    "premium_state": {
+      "Acapulco Resort": {
+        "history_max": 8327.0,
+        "premium_peak": null
+      },
+      "St. Raphael Resort": {
+        "history_max": 15387.0,
+        "premium_peak": 15387.0
+      },
+      "Salamis Bay Conti": {
+        "history_max": 9067.0,
+        "premium_peak": null
+      },
+      "Park Beach": {
+        "history_max": 8987.0,
+        "premium_peak": null
+      },
+      "Paphos Gardens Holiday Resort (ex Leptos )": {
+        "history_max": 9222.0,
+        "premium_peak": null
+      },
+      "Olympic Lagoon Resort Paphos": {
+        "history_max": 12147.0,
+        "premium_peak": null
+      },
+      "Navarria": {
+        "history_max": 8838.0,
+        "premium_peak": null
+      },
+      "Mayfair Gardens": {
+        "history_max": 12947.0,
+        "premium_peak": null
+      },
+      "Louis Phaethon Beach": {
+        "history_max": 8431.0,
+        "premium_peak": null
+      },
+      "Limak Cyprus Deluxe": {
+        "history_max": 12798.0,
+        "premium_peak": null
+      },
+      "Leonardo Cypria Bay (ex Sentido)": {
+        "history_max": 14437.0,
+        "premium_peak": 14437.0
+      },
+      "Theo Sunset Bay Holiday Village (Pafos)": {
+        "history_max": 8897.0,
+        "premium_peak": null
+      },
+      "Kaya Artemis": {
+        "history_max": 12212.0,
+        "premium_peak": null
+      },
+      "Grand Resort (Limassol)": {
+        "history_max": 14772.0,
+        "premium_peak": 14772.0
+      },
+      "Eleni Resort (ex. Eleni Holiday Village)": {
+        "history_max": 8937.0,
+        "premium_peak": null
+      },
+      "King Evelthon Beach Hotel and Resort": {
+        "history_max": 8754.0,
+        "premium_peak": null
+      },
+      "Constantinou Bros Athena Beach (Paphos)": {
+        "history_max": 11247.0,
+        "premium_peak": null
+      },
+      "Constantinos The Great Beach": {
+        "history_max": 8812.0,
+        "premium_peak": null
+      },
+      "Aquamare Beach & Spa": {
+        "history_max": 11857.0,
+        "premium_peak": null
+      },
+      "Concorde Luxury Resort (Vokolida)": {
+        "history_max": 12737.0,
+        "premium_peak": null
+      },
+      "Avlida": {
+        "history_max": 7837.0,
+        "premium_peak": null
+      },
+      "Chrysomare": {
+        "history_max": 10184.0,
+        "premium_peak": null
+      },
+      "Cavo Zoe Seaside (ex. Iris Splash Beach)": {
+        "history_max": 10162.0,
+        "premium_peak": null
+      }
+    }
+  }
 }

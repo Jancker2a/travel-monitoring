@@ -1,5 +1,97 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Amarina Jannah Resort & Aqua Park",
+      "duration_bucket": "",
+      "old_price": 10508.0,
+      "new_price": 10508.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:08:51.765950+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:09:01.357255+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Jannah Resort & Aqua Park_2026-12-28_08-08_zone_out_gone"
+    },
+    {
+      "hotel_name": "DREAMS BEACH RESORT MARSA ALLAM",
+      "duration_bucket": "",
+      "old_price": 10904.0,
+      "new_price": 10904.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:08:51.765950+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:09:01.357281+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "DREAMS BEACH RESORT MARSA ALLAM_2026-12-28_08-08_zone_out_gone"
+    },
+    {
+      "hotel_name": "El Karma Aqua Beach Resort",
+      "duration_bucket": "",
+      "old_price": 10916.0,
+      "new_price": 10916.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 08:08:51.765950+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T08:09:01.357289+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "El Karma Aqua Beach Resort_2026-12-28_08-08_zone_out_gone"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2026-12-28T08:08:51.765950+00:00",
+    "premium_state": {
+      "Amarina Jannah Resort & Aqua Park": {
+        "history_max": 10508.0,
+        "premium_peak": null
+      },
+      "Amarina Queen Resort & Aqua Park": {
+        "history_max": 13619.0,
+        "premium_peak": 13619.0
+      },
+      "DREAMS BEACH RESORT MARSA ALLAM": {
+        "history_max": 10904.0,
+        "premium_peak": null
+      },
+      "El Karma Aqua Beach Resort": {
+        "history_max": 10916.0,
+        "premium_peak": null
+      },
+      "Rewaya Luxury Resort": {
+        "history_max": 13867.0,
+        "premium_peak": 13867.0
+      },
+      "Rewaya Majestic Resort": {
+        "history_max": 13487.0,
+        "premium_peak": 13487.0
+      },
+      "Royal Regency Club": {
+        "history_max": 14597.0,
+        "premium_peak": 14597.0
+      },
+      "Stella Beach Resort & Spa Makadi Bay": {
+        "history_max": 14188.0,
+        "premium_peak": 14188.0
+      },
+      "Novotel Marsa Alam": {
+        "history_max": 16466.0,
+        "premium_peak": 16466.0
+      },
+      "Parrotel Lagoon Resort": {
+        "history_max": 10870.0,
+        "premium_peak": null
+      },
+      "Serenity Alpha Beach": {
+        "history_max": 15204.0,
+        "premium_peak": 15204.0
+      },
+      "Steigenberger Aqua Magic": {
+        "history_max": 16421.0,
+        "premium_peak": 16421.0
+      }
+    }
+  }
 }
