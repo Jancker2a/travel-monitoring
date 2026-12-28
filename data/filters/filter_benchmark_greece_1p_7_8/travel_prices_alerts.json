@@ -1,8 +1,35 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Athens One Smart Hotel",
+      "duration_bucket": "",
+      "old_price": 3460.0,
+      "new_price": 3460.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 19:02:46.606767+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T19:03:05.042521+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens One Smart Hotel_2026-12-28_19-02_zone_out_gone"
+    },
+    {
+      "hotel_name": "Titania Hotel",
+      "duration_bucket": "",
+      "old_price": 3499.0,
+      "new_price": 3499.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-28 19:02:46.606767+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-28T19:03:05.042555+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Titania Hotel_2026-12-28_19-02_zone_out_gone"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2026-12-28T08:05:59.440256+00:00",
+    "last_processed_run": "2026-12-28T19:02:46.606767+00:00",
     "premium_state": {
       "Athens One Smart Hotel": {
         "history_max": 3460.0,
@@ -26,6 +53,14 @@
       },
       "Titania Hotel": {
         "history_max": 3499.0,
+        "premium_peak": null
+      },
+      "Evita Asty Hotel": {
+        "history_max": 3919.0,
+        "premium_peak": null
+      },
+      "Athens Tiare By Mage Hotels": {
+        "history_max": 4029.0,
         "premium_peak": null
       }
     }
