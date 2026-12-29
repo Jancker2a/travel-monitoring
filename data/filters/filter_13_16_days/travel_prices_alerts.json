@@ -286,26 +286,117 @@
       "created_at": "2026-12-28T19:05:19.810998+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Royal Brayka Beach Resort (ex Zee Brayka)_2026-12-28_19-04_comeback_9.6"
+    },
+    {
+      "hotel_name": "Dreams Beach (Marsa Alam)",
+      "duration_bucket": "",
+      "old_price": 8380.0,
+      "new_price": 9732.0,
+      "price_change": 1352.0,
+      "price_change_pct": 16.13365155131265,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T02:31:13.157308+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dreams Beach (Marsa Alam)_2026-12-29_02-30_+16.1"
+    },
+    {
+      "hotel_name": "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)",
+      "duration_bucket": "",
+      "old_price": 7634.0,
+      "new_price": 8957.0,
+      "price_change": 1323.0,
+      "price_change_pct": 17.330364160335343,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T02:31:13.157344+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)_2026-12-29_02-30_+17.3"
+    },
+    {
+      "hotel_name": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)",
+      "duration_bucket": "",
+      "old_price": 6223.0,
+      "new_price": 6783.0,
+      "price_change": 560.0,
+      "price_change_pct": 8.998875140607424,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T02:31:13.157357+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)_2026-12-29_02-30_+9.0"
+    },
+    {
+      "hotel_name": "Charmillion Garden Aqua Park",
+      "duration_bucket": "",
+      "old_price": 9679.0,
+      "new_price": 10132.0,
+      "price_change": 453.0,
+      "price_change_pct": 4.680235561524951,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T02:31:13.157375+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Garden Aqua Park_2026-12-29_02-30_zone_out_+4.7"
+    },
+    {
+      "hotel_name": "Old Palace Resort",
+      "duration_bucket": "",
+      "old_price": 9818.0,
+      "new_price": 10298.0,
+      "price_change": 480.0,
+      "price_change_pct": 4.8889794255449175,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T02:31:13.157382+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Old Palace Resort_2026-12-29_02-30_zone_out_+4.9"
+    },
+    {
+      "hotel_name": "Royal Regency Club",
+      "duration_bucket": "",
+      "old_price": 9871.0,
+      "new_price": 10291.0,
+      "price_change": 420.0,
+      "price_change_pct": 4.254888055921386,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T02:31:13.157389+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Royal Regency Club_2026-12-29_02-30_zone_out_+4.3"
+    },
+    {
+      "hotel_name": "IL Mercato Splash Aqua Park",
+      "duration_bucket": "",
+      "old_price": 12763.0,
+      "new_price": 9545.0,
+      "price_change": -3218.0,
+      "price_change_pct": -25.213507795972735,
+      "timestamp": "2026-12-29 02:30:33.839653+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-29T02:31:13.157411+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "IL Mercato Splash Aqua Park_2026-12-29_02-30_comeback_25.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-28T19:04:01.953036+00:00",
+    "last_processed_run": "2026-12-29T02:30:33.839653+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
-        "history_max": 8105.0,
+        "history_max": 8525.0,
         "premium_peak": null
       },
       "Nubian Island": {
-        "history_max": 10829.0,
-        "premium_peak": 10829.0
+        "history_max": 10979.0,
+        "premium_peak": 10979.0
       },
       "Nubian Village": {
         "history_max": 13699.0,
         "premium_peak": 13699.0
       },
       "Old Palace Resort": {
-        "history_max": 9818.0,
-        "premium_peak": null
+        "history_max": 10298.0,
+        "premium_peak": 10298.0
       },
       "Palm Royale Soma Bay": {
         "history_max": 13182.0,
@@ -508,8 +599,8 @@
         "premium_peak": 17153.0
       },
       "Movenpick Resort & Spa El Gouna": {
-        "history_max": 13347.0,
-        "premium_peak": 13347.0
+        "history_max": 13707.0,
+        "premium_peak": 13707.0
       },
       "Movenpick Resort El Quseir": {
         "history_max": 12337.0,
@@ -520,8 +611,8 @@
         "premium_peak": 15290.0
       },
       "Movenpick Waterpark Resort & Spa Soma Bay": {
-        "history_max": 10065.0,
-        "premium_peak": 10065.0
+        "history_max": 10232.0,
+        "premium_peak": 10232.0
       },
       "Naama Bay Hotel & Resort": {
         "history_max": 10432.0,
@@ -588,8 +679,8 @@
         "premium_peak": 17027.0
       },
       "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
-        "history_max": 11097.0,
-        "premium_peak": 11097.0
+        "history_max": 11320.0,
+        "premium_peak": 11320.0
       },
       "Swissotel Resort El Quseir": {
         "history_max": 8794.0,
@@ -600,7 +691,7 @@
         "premium_peak": 19179.0
       },
       "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)": {
-        "history_max": 6723.0,
+        "history_max": 6783.0,
         "premium_peak": null
       },
       "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)": {
@@ -608,8 +699,8 @@
         "premium_peak": null
       },
       "The V Luxury Resort": {
-        "history_max": 10978.0,
-        "premium_peak": 10978.0
+        "history_max": 11398.0,
+        "premium_peak": 11398.0
       },
       "Titanic Beach Spa & Aqua Park": {
         "history_max": 10657.0,
@@ -664,8 +755,8 @@
         "premium_peak": null
       },
       "Three Corners Fayrouz Plaza Beach Resort": {
-        "history_max": 11254.0,
-        "premium_peak": 11254.0
+        "history_max": 11351.0,
+        "premium_peak": 11351.0
       },
       "Reef Oasis Blue Bay Resort": {
         "history_max": 16647.0,
@@ -692,11 +783,11 @@
         "premium_peak": 14501.0
       },
       "Rewaya Luxury Resort": {
-        "history_max": 7746.0,
+        "history_max": 7927.0,
         "premium_peak": null
       },
       "Rewaya Majestic Resort": {
-        "history_max": 8267.0,
+        "history_max": 8447.0,
         "premium_peak": null
       },
       "Royal Brayka Beach Resort (ex Zee Brayka)": {
@@ -704,8 +795,8 @@
         "premium_peak": 10457.0
       },
       "Royal Regency Club": {
-        "history_max": 10238.0,
-        "premium_peak": 10238.0
+        "history_max": 10291.0,
+        "premium_peak": 10291.0
       },
       "Safir Dahab Resort": {
         "history_max": 16152.0,
@@ -732,8 +823,8 @@
         "premium_peak": 14097.0
       },
       "Stella Beach Resort & Spa": {
-        "history_max": 10073.0,
-        "premium_peak": 10073.0
+        "history_max": 10493.0,
+        "premium_peak": 10493.0
       },
       "Serenity Alma Heights (ex. Serenity Fun City)": {
         "history_max": 10415.0,
@@ -744,8 +835,8 @@
         "premium_peak": 12751.0
       },
       "Serry Beach Resort": {
-        "history_max": 18623.0,
-        "premium_peak": 18623.0
+        "history_max": 18790.0,
+        "premium_peak": 18790.0
       },
       "Seven Seas Jolie Bay": {
         "history_max": 11557.0,
@@ -772,8 +863,8 @@
         "premium_peak": 15287.0
       },
       "Sierra": {
-        "history_max": 14140.0,
-        "premium_peak": 14140.0
+        "history_max": 14560.0,
+        "premium_peak": 14560.0
       },
       "Sirena Beach Resort & Spa": {
         "history_max": 8897.0,
@@ -788,8 +879,8 @@
         "premium_peak": 15897.0
       },
       "Steigenberger Aqua Magic": {
-        "history_max": 13077.0,
-        "premium_peak": 13077.0
+        "history_max": 13257.0,
+        "premium_peak": 13257.0
       },
       "Serenity Alpha Beach (ex. Serenity Makadi Beach)": {
         "history_max": 9367.0,
@@ -828,8 +919,8 @@
         "premium_peak": 11197.0
       },
       "Bellagio Beach Resort & Spa (ex. Panorama Bungalows Hurghada)": {
-        "history_max": 11027.0,
-        "premium_peak": 11027.0
+        "history_max": 11447.0,
+        "premium_peak": 11447.0
       },
       "Fantazia Resort": {
         "history_max": 8577.0,
@@ -844,16 +935,16 @@
         "premium_peak": null
       },
       "Baron Palms": {
-        "history_max": 17668.0,
-        "premium_peak": 17668.0
+        "history_max": 17818.0,
+        "premium_peak": 17818.0
       },
       "Gewan Momento Resort & Aqua Park": {
         "history_max": 10816.0,
         "premium_peak": 10816.0
       },
       "Baron Palace Resort (Sahl Hasheesh)": {
-        "history_max": 18108.0,
-        "premium_peak": 18108.0
+        "history_max": 18266.0,
+        "premium_peak": 18266.0
       },
       "Golf Villas And Suites Sharm": {
         "history_max": 11073.0,
@@ -880,7 +971,7 @@
         "premium_peak": null
       },
       "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
-        "history_max": 8745.0,
+        "history_max": 8805.0,
         "premium_peak": null
       },
       "Gravity Hotel & Aquapark Hurghada (ex. Samra Bay Resort)": {
@@ -944,12 +1035,12 @@
         "premium_peak": 14172.0
       },
       "Charmillion Garden Aqua Park": {
-        "history_max": 9831.0,
-        "premium_peak": null
+        "history_max": 10132.0,
+        "premium_peak": 10132.0
       },
       "Domina Coral Bay Bella Vista": {
-        "history_max": 11675.0,
-        "premium_peak": 11675.0
+        "history_max": 11977.0,
+        "premium_peak": 11977.0
       },
       "Domina Coral Bay Sultan": {
         "history_max": 12766.0,
@@ -996,12 +1087,12 @@
         "premium_peak": 11732.0
       },
       "Amarina Jannah Resort Aquapark": {
-        "history_max": 8380.0,
+        "history_max": 8441.0,
         "premium_peak": null
       },
       "Jaz Aquamarine Resort": {
-        "history_max": 10608.0,
-        "premium_peak": 10608.0
+        "history_max": 10917.0,
+        "premium_peak": 10917.0
       },
       "Amarina Jannah Heights Resort & Aqua Park": {
         "history_max": 9095.0,
@@ -1020,8 +1111,8 @@
         "premium_peak": 10489.0
       },
       "Iberotel Makadi Beach": {
-        "history_max": 14984.0,
-        "premium_peak": 14984.0
+        "history_max": 15277.0,
+        "premium_peak": 15277.0
       },
       "Hilton Marsa Alam Nubian Resort": {
         "history_max": 9397.0,
@@ -1032,8 +1123,8 @@
         "premium_peak": 11802.0
       },
       "Invidia Coral Beach Tiran": {
-        "history_max": 10120.0,
-        "premium_peak": 10120.0
+        "history_max": 10365.0,
+        "premium_peak": 10365.0
       },
       "Imperial Shams Abu Soma Resort": {
         "history_max": 9830.0,
@@ -1052,7 +1143,7 @@
         "premium_peak": 11477.0
       },
       "Amarina Queen Resort": {
-        "history_max": 7745.0,
+        "history_max": 7805.0,
         "premium_peak": null
       }
     }
