@@ -8,23 +8,37 @@
     "strategic_directive": "Бронируйте немедленно, если успеваете на рейс: регистрация закроется в ближайшие часы. Для спокойного вылета ближайшая дата — 30.12 (через 1 дн.).",
     "key_anomalies": [
       {
+        "type": "gem",
+        "title": "💎 Скрытая жемчужина: GEMMA RESORT",
+        "text": "Высокий рейтинг 4.4★ в категории 4★ всего за 10,732 zł (намного дешевле похожих отелей)."
+      },
+      {
         "type": "arbitrage",
-        "title": "✈️ Разница вылетов: Gdańsk vs Warszawa - Modlin",
-        "text": "Вылет из Gdańsk в среднем на 2,873 zł дешевле, чем из Warszawa - Modlin"
+        "title": "✈️ Разница вылетов: Rzeszów vs Warszawa - Modlin",
+        "text": "Вылет из Rzeszów в среднем на 3,455 zł дешевле, чем из Warszawa - Modlin"
       },
       {
         "type": "duration",
         "title": "⏳ Выгодная длительность: 10 дн.",
-        "text": "Доплата за отдых 10 дн. вместо 8 дн. составляет -3,402 zł (-1,701 zł в день)"
+        "text": "Доплата за отдых 10 дн. вместо 8 дн. составляет -26 zł (-13 zł в день)"
       }
     ],
     "synthesized_by": "Rule-Based Deterministic Engine (Offline)",
     "buy_now_recommendation": {
-      "has_worthy_deals": false,
-      "headline": "Срочные вылеты: нет выраженных супер-скидок в 4–5★",
-      "status_badge": "✋ ВЫГОДНЫХ СДЕЛОК НЕТ",
-      "advice": "Ближайший вылет уже через 0 дн., однако среди отелей с высоким подтвержденным рейтингом (4.0+★) глубоких аномальных скидок сейчас нет. Если лететь нужно срочно — выбирайте варианты в таблице ниже, обязательно проверяя отзывы.",
-      "top_picks": []
+      "has_worthy_deals": true,
+      "headline": "Стоит присмотреться к этому варианту:",
+      "status_badge": "🟢 ЕСТЬ ВЫГОДНЫЕ ВАРИАНТЫ",
+      "advice": "Если вы планируете поездку на ближайшее время — это самые удачные предложения по соотношению цена/качество прямо сейчас.",
+      "top_picks": [
+        {
+          "hotel_name": "GEMMA RESORT",
+          "price": 10732.0,
+          "score": 180,
+          "badge": "💎 Жемчужина 4.5★",
+          "why_buy": "Высокий рейтинг 4.5★ по цене эконом-сегмента, выгодный момент покупки (d-0…d-3), хороший рейтинг 4.4★ (10,732 zł).",
+          "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        }
+      ]
     }
   },
   "hotel_dossiers": {
@@ -55,9 +69,52 @@
       "booking_window_badge": "",
       "booking_window_class": "late",
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-1.",
-      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_badge": "⚠️ +25% к комфорт 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента комфорт 4★ (13,743 zł) или превышает историческую норму отеля (5,452 zł).",
+      "fair_price_tip": "Цена на +25% отличается от сопоставимых отелей сегмента комфорт 4★ (10,916 zł) или превышает историческую норму отеля (5,452 zł).",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": {
+        "hotel_name": "GEMMA RESORT",
+        "price": 10732.0,
+        "savings": 2887.0,
+        "savings_pln": 2887.0,
+        "rating": 4.4,
+        "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
+    },
+    "DREAM LAGOON & AQUA PARK RESORT": {
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 8,775 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "booking_window_badge": "🔥 Горящий тур: вылет сегодня!",
+      "booking_window_class": "panic",
+      "booking_window_tip": "Срочный вылет (0 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "fair_price_badge": "🔥 −16% к равным эконом 4★",
+      "fair_price_class": "fair-underpriced",
+      "fair_price_tip": "Цена на 16% ниже медианы равных отелей сегмента эконом 4★ (10,398 zł) и не превышает обычную цену отеля (8,775 zł).",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": null
+    },
+    "DREAMS BEACH RESORT MARSA ALAM": {
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 8,924 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "booking_window_badge": "🔥 Горящий тур: вылет сегодня!",
+      "booking_window_class": "panic",
+      "booking_window_tip": "Срочный вылет (0 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "fair_price_badge": "🔥 −14% к равным эконом 4★",
+      "fair_price_class": "fair-underpriced",
+      "fair_price_tip": "Цена на 14% ниже медианы равных отелей сегмента эконом 4★ (10,398 zł) и не превышает обычную цену отеля (8,924 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -100,6 +157,42 @@
       "flash_drop_tip": "",
       "dupe_suggestion": null
     },
+    "GEMMA RESORT": {
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 10,732 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "booking_window_badge": "🔥 Горящий тур: вылет сегодня!",
+      "booking_window_class": "panic",
+      "booking_window_tip": "Срочный вылет (0 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "fair_price_badge": "",
+      "fair_price_class": "",
+      "fair_price_tip": "",
+      "gem_badge": "💎 Скрытая жемчужина",
+      "gem_tip": "Высокий рейтинг (4.4★, 1200 отз.) при цене в бюджетном сегменте 4★ (10,732 zł).",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": null
+    },
+    "NOVOTEL MARSA ALAM": {
+      "verdict": "OVERPRICED",
+      "badge_text": "🔴 ДОРОГО",
+      "rationale": "Цена 10,288 zł на 71% выше обычной средней цены этого отеля (6,030 zł).",
+      "risk_assessment": "Высокий риск переплаты. Туроператор держит завышенную цену.",
+      "action_advice": "Покупать сейчас крайне невыгодно. Добавьте в Избранное (☆) и ждите снижения.",
+      "booking_window_badge": "",
+      "booking_window_class": "late",
+      "booking_window_tip": "Окно максимальных скидок (D-1…D-3) уже прошло. Текущий день: D-0.",
+      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_class": "fair-overpriced",
+      "fair_price_tip": "Цена на -1% отличается от сопоставимых отелей сегмента эконом 4★ (10,398 zł) или превышает историческую норму отеля (6,030 zł).",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": null
+    },
     "Novotel Marsa Alam": {
       "verdict": "OVERPRICED",
       "badge_text": "🔴 ДОРОГО",
@@ -111,18 +204,18 @@
       "booking_window_tip": "Период D-1…D-3 исторически благоприятен для покупки, но сейчас отель продаётся по обычной цене (16,466 zł при норме 8,647 zł).",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +8% отличается от сопоставимых отелей сегмента премиум 4★ (15,204 zł) или превышает историческую норму отеля (8,647 zł).",
+      "fair_price_tip": "Цена на +13% отличается от сопоставимых отелей сегмента премиум 4★ (14,597 zł) или превышает историческую норму отеля (8,647 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Rewaya Majestic Resort",
-        "price": 13487.0,
-        "savings": 2979.0,
-        "savings_pln": 2979.0,
+        "hotel_name": "GEMMA RESORT",
+        "price": 10732.0,
+        "savings": 5734.0,
+        "savings_pln": 5734.0,
         "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-majestic-resort-10/pdeyRWbZaciJO_DIb9ZRhAAAogL6Xa2guzctrkBz4kyyHBJsWsSq6DELH_jZLDE37SwUYqBEVYSU0w_-zG2QZIr2lQAVgWYAJqA1VBSXIhHBGc_warBK6pS7kERRvSn0AYhuZHAezQ1KsNAhJjAQINS2tQlA/?operator=EXIM&adults=2&children=2020-12-10&objectId=233282&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Warszawa+-+Modlin&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Parrotel Lagoon Resort": {
@@ -136,7 +229,7 @@
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-0.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -0% отличается от сопоставимых отелей сегмента эконом 4★ (10,887 zł) или превышает историческую норму отеля (8,366 zł).",
+      "fair_price_tip": "Цена на -0% отличается от сопоставимых отелей сегмента комфорт 4★ (10,916 zł) или превышает историческую норму отеля (8,366 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
@@ -170,14 +263,21 @@
       "booking_window_badge": "",
       "booking_window_class": "late",
       "booking_window_tip": "Окно максимальных скидок (D-30+) уже прошло. Текущий день: D-0.",
-      "fair_price_badge": "⚠️ Дороже обычного",
+      "fair_price_badge": "⚠️ +24% к комфорт 4★",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -2% отличается от сопоставимых отелей сегмента комфорт 4★ (13,743 zł) или превышает историческую норму отеля (10,212 zł).",
+      "fair_price_tip": "Цена на +24% отличается от сопоставимых отелей сегмента комфорт 4★ (10,916 zł) или превышает историческую норму отеля (10,212 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": null
+      "dupe_suggestion": {
+        "hotel_name": "GEMMA RESORT",
+        "price": 10732.0,
+        "savings": 2755.0,
+        "savings_pln": 2755.0,
+        "rating": 4.4,
+        "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
     },
     "Royal Regency Club": {
       "verdict": "OVERPRICED",
@@ -190,19 +290,37 @@
       "booking_window_tip": "Окно максимальных скидок (D-1…D-3) уже прошло. Текущий день: D-0.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на -4% отличается от сопоставимых отелей сегмента премиум 4★ (15,204 zł) или превышает историческую норму отеля (9,329 zł).",
+      "fair_price_tip": "Цена на +0% отличается от сопоставимых отелей сегмента премиум 4★ (14,597 zł) или превышает историческую норму отеля (9,329 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Rewaya Majestic Resort",
-        "price": 13487.0,
-        "savings": 1110.0,
-        "savings_pln": 1110.0,
+        "hotel_name": "GEMMA RESORT",
+        "price": 10732.0,
+        "savings": 3865.0,
+        "savings_pln": 3865.0,
         "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-majestic-resort-10/pdeyRWbZaciJO_DIb9ZRhAAAogL6Xa2guzctrkBz4kyyHBJsWsSq6DELH_jZLDE37SwUYqBEVYSU0w_-zG2QZIr2lQAVgWYAJqA1VBSXIhHBGc_warBK6pS7kERRvSn0AYhuZHAezQ1KsNAhJjAQINS2tQlA/?operator=EXIM&adults=2&children=2020-12-10&objectId=233282&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Warszawa+-+Modlin&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
+    },
+    "SWISSOTEL RESORT EL QUSEIR": {
+      "verdict": "BUY_NOW",
+      "badge_text": "🟢 ПОКУПАТЬ",
+      "rationale": "Цена 10,581 zł — на самом дне за всё время наблюдений (обычно этот отель дороже). Самый удачный момент для покупки.",
+      "risk_assessment": "Номера в этом отеле популярны, к дате вылета мест может не остаться.",
+      "action_advice": "Если отель нравится — фиксируйте бронь прямо сегодня, дешевле уже вряд ли будет.",
+      "booking_window_badge": "🔥 Горящий тур: вылет сегодня!",
+      "booking_window_class": "panic",
+      "booking_window_tip": "Срочный вылет (0 дн.), туроператор сбрасывает оставшиеся места на рейсе.",
+      "fair_price_badge": "",
+      "fair_price_class": "",
+      "fair_price_tip": "",
+      "gem_badge": "",
+      "gem_tip": "",
+      "flash_drop_badge": "",
+      "flash_drop_tip": "",
+      "dupe_suggestion": null
     },
     "Serenity Alpha Beach": {
       "verdict": "BUY_NOW",
@@ -239,12 +357,12 @@
       "flash_drop_badge": "",
       "flash_drop_tip": "",
       "dupe_suggestion": {
-        "hotel_name": "Rewaya Majestic Resort",
-        "price": 13487.0,
-        "savings": 2934.0,
-        "savings_pln": 2934.0,
+        "hotel_name": "GEMMA RESORT",
+        "price": 10732.0,
+        "savings": 5689.0,
+        "savings_pln": 5689.0,
         "rating": 4.4,
-        "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-majestic-resort-10/pdeyRWbZaciJO_DIb9ZRhAAAogL6Xa2guzctrkBz4kyyHBJsWsSq6DELH_jZLDE37SwUYqBEVYSU0w_-zG2QZIr2lQAVgWYAJqA1VBSXIhHBGc_warBK6pS7kERRvSn0AYhuZHAezQ1KsNAhJjAQINS2tQlA/?operator=EXIM&adults=2&children=2020-12-10&objectId=233282&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Warszawa+-+Modlin&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+        "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
       }
     },
     "Stella Beach Resort & Spa Makadi Bay": {
@@ -258,12 +376,19 @@
       "booking_window_tip": "Историческое окно максимальной выгоды для этого типа отелей наступает за 14–21 день до вылета.",
       "fair_price_badge": "⚠️ Дороже обычного",
       "fair_price_class": "fair-overpriced",
-      "fair_price_tip": "Цена на +3% отличается от сопоставимых отелей сегмента комфорт 4★ (13,743 zł) или превышает историческую норму отеля (12,056 zł).",
+      "fair_price_tip": "Цена на -3% отличается от сопоставимых отелей сегмента премиум 4★ (14,597 zł) или превышает историческую норму отеля (12,056 zł).",
       "gem_badge": "",
       "gem_tip": "",
       "flash_drop_badge": "",
       "flash_drop_tip": "",
-      "dupe_suggestion": null
+      "dupe_suggestion": {
+        "hotel_name": "GEMMA RESORT",
+        "price": 10732.0,
+        "savings": 3456.0,
+        "savings_pln": 3456.0,
+        "rating": 4.4,
+        "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pRUa4FvNrSDfgF9nFImsKuAAogaVPXdyVtXuaEQ6I-siYA8wAAAAC2tgQA0LYEAAcAAQAqBFdFWlkwkKTO2QZI7FNQQVj2__________8BYANqCUVudGVyIEFpcmoEMDAxMHJCngGUAR8AAgEcABYEFwISmwQV7gMYkAMT_AIRkklA8ylMtpYBTwBL0wNQABvCXR3K9A8gGg2d5cEJARJjAQ5jAQIGvOQ-8g/?operator=WEZY&adults=2&children=2020-12-10&objectId=144721&durationFrom=7&durationTo=10&departureDate=2026-12-29&returnDate=2027-01-05&departureLocation=Rzesz%C3%B3w&catering=all_inclusive&transport=accommodation_flight&duration=7&nights=7"
+      }
     }
   }
 }

@@ -273,10 +273,49 @@
       "created_at": "2026-12-29T02:32:31.735440+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Limak Limra_2026-12-29_02-31_+8.4"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 4209.0,
+      "new_price": 4559.0,
+      "price_change": 350.0,
+      "price_change_pct": 8.31551437396056,
+      "timestamp": "2026-12-29 10:58:35.243980+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T10:59:48.055544+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-29_10-58_+8.3"
+    },
+    {
+      "hotel_name": "GLK Premier The Home Suites And Spa",
+      "duration_bucket": "",
+      "old_price": 9750.0,
+      "new_price": 10399.0,
+      "price_change": 649.0,
+      "price_change_pct": 6.656410256410257,
+      "timestamp": "2026-12-29 10:58:35.243980+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:59:48.055593+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "GLK Premier The Home Suites And Spa_2026-12-29_10-58_zone_out_+6.7"
+    },
+    {
+      "hotel_name": "Sueno Deluxe Belek",
+      "duration_bucket": "",
+      "old_price": 9775.0,
+      "new_price": 10215.0,
+      "price_change": 440.0,
+      "price_change_pct": 4.501278772378517,
+      "timestamp": "2026-12-29 10:58:35.243980+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:59:48.055606+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sueno Deluxe Belek_2026-12-29_10-58_zone_out_+4.5"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T02:31:52.359789+00:00",
+    "last_processed_run": "2026-12-29T10:58:35.243980+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 8719.0,
@@ -319,7 +358,7 @@
         "premium_peak": null
       },
       "Pine Bay Holiday Resort": {
-        "history_max": 7361.0,
+        "history_max": 7633.0,
         "premium_peak": null
       },
       "Pine Beach Belek (ex. Maritim Pine Beach Resort)": {
@@ -335,7 +374,7 @@
         "premium_peak": null
       },
       "Ramada By Wyndham Istanbul Pera": {
-        "history_max": 6807.0,
+        "history_max": 6837.0,
         "premium_peak": null
       },
       "Ramada Plaza Antalya": {
@@ -359,11 +398,11 @@
         "premium_peak": 18656.0
       },
       "Mercure Istanbul Bomonti": {
-        "history_max": 8577.0,
+        "history_max": 8757.0,
         "premium_peak": null
       },
       "Renex": {
-        "history_max": 6412.0,
+        "history_max": 6824.0,
         "premium_peak": null
       },
       "Melas Resort": {
@@ -371,7 +410,7 @@
         "premium_peak": null
       },
       "Melas Istanbul": {
-        "history_max": 9437.0,
+        "history_max": 9717.0,
         "premium_peak": null
       },
       "Kaya Palazzo Golf": {
@@ -387,7 +426,7 @@
         "premium_peak": 10934.0
       },
       "Korumar Deluxe": {
-        "history_max": 5995.0,
+        "history_max": 6244.0,
         "premium_peak": null
       },
       "Korumar Ephesus Beach": {
@@ -395,11 +434,11 @@
         "premium_peak": null
       },
       "Lasagrada Istanbul": {
-        "history_max": 10201.0,
-        "premium_peak": 10201.0
+        "history_max": 10551.0,
+        "premium_peak": 10551.0
       },
       "Le Bleu Resort": {
-        "history_max": 6231.0,
+        "history_max": 6481.0,
         "premium_peak": null
       },
       "Legacy Ottoman": {
@@ -447,11 +486,11 @@
         "premium_peak": 11287.0
       },
       "Megasaray WestBeach Antalya (ex. Harrington Park Resort)": {
-        "history_max": 6514.0,
+        "history_max": 6925.0,
         "premium_peak": null
       },
       "Yenisehir Palas": {
-        "history_max": 8000.0,
+        "history_max": 8355.0,
         "premium_peak": null
       },
       "Rixos Downtown (Antalya)": {
@@ -511,11 +550,11 @@
         "premium_peak": 11547.0
       },
       "Tusan Beach Resort": {
-        "history_max": 6465.0,
+        "history_max": 6715.0,
         "premium_peak": null
       },
       "Unique Life Style": {
-        "history_max": 9589.0,
+        "history_max": 9839.0,
         "premium_peak": null
       },
       "Viking Star": {
@@ -543,16 +582,16 @@
         "premium_peak": null
       },
       "Sueno Deluxe Belek": {
-        "history_max": 9775.0,
-        "premium_peak": null
+        "history_max": 10215.0,
+        "premium_peak": 10215.0
       },
       "Spice": {
         "history_max": 6579.0,
         "premium_peak": null
       },
       "Sofitel Istanbul Taksim": {
-        "history_max": 16201.0,
-        "premium_peak": 16201.0
+        "history_max": 16567.0,
+        "premium_peak": 16567.0
       },
       "Sirene Belek": {
         "history_max": 10433.0,
@@ -607,7 +646,7 @@
         "premium_peak": null
       },
       "Side Crown Palace (Side)": {
-        "history_max": 5508.0,
+        "history_max": 5922.0,
         "premium_peak": null
       },
       "Side Moon Palace": {
@@ -639,8 +678,8 @@
         "premium_peak": null
       },
       "Sheraton Istanbul City Center": {
-        "history_max": 10347.0,
-        "premium_peak": 10347.0
+        "history_max": 10657.0,
+        "premium_peak": 10657.0
       },
       "Innvista Belek (ex. Vera Verde)": {
         "history_max": 5202.0,
@@ -695,8 +734,8 @@
         "premium_peak": null
       },
       "GLK Premier The Home Suites And Spa": {
-        "history_max": 9764.0,
-        "premium_peak": null
+        "history_max": 10399.0,
+        "premium_peak": 10399.0
       },
       "Crystal De Luxe Comfort Collection": {
         "history_max": 5538.0,
@@ -735,8 +774,8 @@
         "premium_peak": null
       },
       "Barcelo Istanbul": {
-        "history_max": 11067.0,
-        "premium_peak": 11067.0
+        "history_max": 11447.0,
+        "premium_peak": 11447.0
       },
       "Ela Excellence Resort (ex. Ela Quality Resort)": {
         "history_max": 10504.0,
@@ -747,7 +786,7 @@
         "premium_peak": 10118.0
       },
       "Ducale Lara": {
-        "history_max": 8032.0,
+        "history_max": 8048.0,
         "premium_peak": null
       },
       "Aydinbey Kings Palace": {
@@ -755,16 +794,16 @@
         "premium_peak": null
       },
       "Hagia Sofia Mansions Curio by Hilton (ex. Yesil Ev)": {
-        "history_max": 14267.0,
-        "premium_peak": 14267.0
+        "history_max": 14637.0,
+        "premium_peak": 14637.0
       },
       "Dosso Dossi Down Town": {
         "history_max": 17244.0,
         "premium_peak": 17244.0
       },
       "Hilton Maslak": {
-        "history_max": 12459.0,
-        "premium_peak": 12459.0
+        "history_max": 13088.0,
+        "premium_peak": 13088.0
       },
       "Cornelia Diamond Golf Resort & SPA": {
         "history_max": 12148.0,
@@ -775,15 +814,15 @@
         "premium_peak": null
       },
       "Hilton Istanbul Bosphorus": {
-        "history_max": 14297.0,
-        "premium_peak": 14297.0
+        "history_max": 14635.0,
+        "premium_peak": 14635.0
       },
       "Akka Alinda": {
         "history_max": 5903.0,
         "premium_peak": null
       },
       "Cher and Spa Istanbul": {
-        "history_max": 7712.0,
+        "history_max": 8067.0,
         "premium_peak": null
       },
       "IC Santai Family Resort (Belek)": {
@@ -795,12 +834,12 @@
         "premium_peak": null
       },
       "Conrad Istanbul Bosphorus": {
-        "history_max": 13249.0,
-        "premium_peak": 13249.0
+        "history_max": 13425.0,
+        "premium_peak": 13425.0
       },
       "Hilton Istanbul Bomonti": {
-        "history_max": 12353.0,
-        "premium_peak": 12353.0
+        "history_max": 12371.0,
+        "premium_peak": 12371.0
       },
       "Crowne Plaza Istanbul Old City": {
         "history_max": 8202.0,
@@ -811,20 +850,20 @@
         "premium_peak": null
       },
       "Hilton Istanbul Kozyatagi": {
-        "history_max": 11332.0,
-        "premium_peak": 11332.0
+        "history_max": 11792.0,
+        "premium_peak": 11792.0
       },
       "Charisma Deluxe (Kusadasi)": {
-        "history_max": 6457.0,
+        "history_max": 6707.0,
         "premium_peak": null
       },
       "Hilton Istanbul Bakirkoy": {
-        "history_max": 11668.0,
-        "premium_peak": 11668.0
+        "history_max": 12013.0,
+        "premium_peak": 12013.0
       },
       "Akgun Istanbul": {
-        "history_max": 14277.0,
-        "premium_peak": 14277.0
+        "history_max": 14787.0,
+        "premium_peak": 14787.0
       },
       "Club Sera": {
         "history_max": 6283.0,

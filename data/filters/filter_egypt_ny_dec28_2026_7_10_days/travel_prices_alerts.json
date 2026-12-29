@@ -65,10 +65,114 @@
       "created_at": "2026-12-29T02:31:23.100690+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Titanic Palace Resort_2026-12-29_02-31_zone_out_gone"
+    },
+    {
+      "hotel_name": "AMWAJ BEACH CLUB RESORT & AQUA PARK",
+      "duration_bucket": "",
+      "old_price": 10695.0,
+      "new_price": 10695.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:57:47.851756+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMWAJ BEACH CLUB RESORT & AQUA PARK_2026-12-29_10-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Amc Royal Hotel & Spa",
+      "duration_bucket": "",
+      "old_price": 7600.0,
+      "new_price": 7600.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:57:47.851786+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amc Royal Hotel & Spa_2026-12-29_10-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Rewaya Luxury Resort",
+      "duration_bucket": "",
+      "old_price": 9278.0,
+      "new_price": 9278.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:57:47.851801+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Luxury Resort_2026-12-29_10-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "SERENITY ALMA HEIGHTS (ex. SERENITY FUN CITY MAKADI BAY)",
+      "duration_bucket": "",
+      "old_price": 9051.0,
+      "new_price": 9051.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:57:47.851816+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "SERENITY ALMA HEIGHTS (ex. SERENITY FUN CITY MAKADI BAY)_2026-12-29_10-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "Stella Gardens Resort & Spa Makadi Bay",
+      "duration_bucket": "",
+      "old_price": 8754.0,
+      "new_price": 8754.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:57:47.851827+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Gardens Resort & Spa Makadi Bay_2026-12-29_10-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "ZYA REGINA RESORT & AQUA PARK",
+      "duration_bucket": "",
+      "old_price": 10370.0,
+      "new_price": 10370.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-29T10:57:47.851840+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "ZYA REGINA RESORT & AQUA PARK_2026-12-29_10-57_zone_out_gone"
+    },
+    {
+      "hotel_name": "AMC ROYAL HOTEL & SPA",
+      "duration_bucket": "",
+      "old_price": 11274.0,
+      "new_price": 8269.0,
+      "price_change": -3005.0,
+      "price_change_pct": -26.65424871385489,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-29T10:57:47.851868+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC ROYAL HOTEL & SPA_2026-12-29_10-57_comeback_26.7"
+    },
+    {
+      "hotel_name": "STELLA MAKADI GARDENS RESORT & SPA",
+      "duration_bucket": "",
+      "old_price": 12416.0,
+      "new_price": 9412.0,
+      "price_change": -3004.0,
+      "price_change_pct": -24.19458762886598,
+      "timestamp": "2026-12-29 10:57:37.107186+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-29T10:57:47.851891+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "STELLA MAKADI GARDENS RESORT & SPA_2026-12-29_10-57_comeback_24.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T02:31:14.542455+00:00",
+    "last_processed_run": "2026-12-29T10:57:37.107186+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9772.0,
@@ -144,6 +248,22 @@
       },
       "ZYA REGINA RESORT & AQUA PARK": {
         "history_max": 10370.0,
+        "premium_peak": null
+      },
+      "DREAM LAGOON & AQUA PARK RESORT": {
+        "history_max": 8775.0,
+        "premium_peak": null
+      },
+      "BELLAGIO BEACH RESORT": {
+        "history_max": 12791.0,
+        "premium_peak": 12791.0
+      },
+      "DREAMS BEACH RESORT MARSA ALAM": {
+        "history_max": 8924.0,
+        "premium_peak": null
+      },
+      "EL KARMA AQUA BEACH RESORT": {
+        "history_max": 10653.0,
         "premium_peak": null
       }
     }

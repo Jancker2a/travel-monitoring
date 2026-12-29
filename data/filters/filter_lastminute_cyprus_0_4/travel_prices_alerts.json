@@ -299,10 +299,36 @@
       "created_at": "2026-12-29T02:32:34.793407+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Grand Resort (Limassol)_2026-12-29_02-32_comeback_8.2"
+    },
+    {
+      "hotel_name": "Paphos Gardens Holiday Resort (ex Leptos )",
+      "duration_bucket": "",
+      "old_price": 8711.0,
+      "new_price": 7980.0,
+      "price_change": -731.0,
+      "price_change_pct": -8.391688669498336,
+      "timestamp": "2026-12-29 10:59:24.173442+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-29T10:59:44.391170+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Paphos Gardens Holiday Resort (ex Leptos )_2026-12-29_10-59_-8.4"
+    },
+    {
+      "hotel_name": "Limak Cyprus Deluxe",
+      "duration_bucket": "",
+      "old_price": 9737.0,
+      "new_price": 10731.0,
+      "price_change": 994.0,
+      "price_change_pct": 10.208483105679367,
+      "timestamp": "2026-12-29 10:59:24.173442+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T10:59:44.391223+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Cyprus Deluxe_2026-12-29_10-59_+10.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T02:32:22.069553+00:00",
+    "last_processed_run": "2026-12-29T10:59:24.173442+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 8327.0,
@@ -397,7 +423,7 @@
         "premium_peak": null
       },
       "Grand Sapphire Resort (Famagusta)": {
-        "history_max": 9197.0,
+        "history_max": 9637.0,
         "premium_peak": null
       }
     }
