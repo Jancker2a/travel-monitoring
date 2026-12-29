@@ -845,10 +845,75 @@
       "created_at": "2026-12-29T11:00:51.344115+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Side Prenses_2026-12-29_11-00_zone_out_gone"
+    },
+    {
+      "hotel_name": "Grand Park Lara",
+      "duration_bucket": "",
+      "old_price": 6793.0,
+      "new_price": 5881.0,
+      "price_change": -912.0,
+      "price_change_pct": -13.425585161195347,
+      "timestamp": "2026-12-29 18:59:08.272929+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-29T18:59:38.331887+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Grand Park Lara_2026-12-29_18-59_-13.4"
+    },
+    {
+      "hotel_name": "Pine Beach Belek (ex. Maritim Pine Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 8656.0,
+      "new_price": 9644.0,
+      "price_change": 988.0,
+      "price_change_pct": 11.414048059149723,
+      "timestamp": "2026-12-29 18:59:08.272929+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T18:59:38.331941+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pine Beach Belek (ex. Maritim Pine Beach Resort)_2026-12-29_18-59_+11.4"
+    },
+    {
+      "hotel_name": "Fame Residence Lara (Antalya)",
+      "duration_bucket": "",
+      "old_price": 9001.0,
+      "new_price": 7756.0,
+      "price_change": -1245.0,
+      "price_change_pct": -13.831796467059215,
+      "timestamp": "2026-12-29 18:59:08.272929+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-29T18:59:38.331957+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Fame Residence Lara (Antalya)_2026-12-29_18-59_-13.8"
+    },
+    {
+      "hotel_name": "Castival (ex. La Grande Resort & Spa)",
+      "duration_bucket": "",
+      "old_price": 6125.0,
+      "new_price": 6788.0,
+      "price_change": 663.0,
+      "price_change_pct": 10.824489795918367,
+      "timestamp": "2026-12-29 18:59:08.272929+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-29T18:59:38.331972+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Castival (ex. La Grande Resort & Spa)_2026-12-29_18-59_+10.8"
+    },
+    {
+      "hotel_name": "Kaya Palazzo Golf",
+      "duration_bucket": "",
+      "old_price": 15658.0,
+      "new_price": 12877.0,
+      "price_change": -2781.0,
+      "price_change_pct": -17.760889002426875,
+      "timestamp": "2026-12-29 18:59:08.272929+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-29T18:59:38.332019+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Kaya Palazzo Golf_2026-12-29_18-59_comeback_17.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T11:00:10.963930+00:00",
+    "last_processed_run": "2026-12-29T18:59:08.272929+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 15929.0,
@@ -1179,7 +1244,7 @@
         "premium_peak": null
       },
       "Nerton": {
-        "history_max": 11097.0,
+        "history_max": 11367.0,
         "premium_peak": null
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
