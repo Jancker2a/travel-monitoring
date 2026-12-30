@@ -1066,10 +1066,49 @@
       "created_at": "2026-12-30T00:43:52.981202+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Susesi Luxury Resort_2026-12-30_00-42_zone_out_gone"
+    },
+    {
+      "hotel_name": "Sherwood Exclusive Lara (ex Sherwood Breezes)",
+      "duration_bucket": "",
+      "old_price": 8569.0,
+      "new_price": 7596.0,
+      "price_change": -973.0,
+      "price_change_pct": -11.354883883767068,
+      "timestamp": "2026-12-30 08:01:32.279947+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T08:01:54.020971+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sherwood Exclusive Lara (ex Sherwood Breezes)_2026-12-30_08-01_-11.4"
+    },
+    {
+      "hotel_name": "Bayou Lara",
+      "duration_bucket": "",
+      "old_price": 13460.0,
+      "new_price": 14315.0,
+      "price_change": 855.0,
+      "price_change_pct": 6.352154531946508,
+      "timestamp": "2026-12-30 08:01:32.279947+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T08:01:54.021015+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Bayou Lara_2026-12-30_08-01_zone_out_+6.4"
+    },
+    {
+      "hotel_name": "Nerton",
+      "duration_bucket": "",
+      "old_price": 11367.0,
+      "new_price": 11367.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 08:01:32.279947+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T08:01:54.021024+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nerton_2026-12-30_08-01_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-30T00:42:53.009363+00:00",
+    "last_processed_run": "2026-12-30T08:01:32.279947+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 15929.0,
@@ -1252,8 +1291,8 @@
         "premium_peak": 14657.0
       },
       "Susesi Luxury Resort": {
-        "history_max": 14220.0,
-        "premium_peak": 14220.0
+        "history_max": 14662.0,
+        "premium_peak": 14662.0
       },
       "Diamond De Luxe ( Colakli)": {
         "history_max": 10651.0,
@@ -1312,8 +1351,8 @@
         "premium_peak": null
       },
       "Cornelia Diamond Golf Resort & SPA": {
-        "history_max": 13960.0,
-        "premium_peak": null
+        "history_max": 14709.0,
+        "premium_peak": 14709.0
       },
       "Voyage Belek Golf & Spa": {
         "history_max": 10832.0,

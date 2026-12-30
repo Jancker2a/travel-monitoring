@@ -169,10 +169,36 @@
       "created_at": "2026-12-30T00:40:17.440693+00:00",
       "threshold_percent": 8.0,
       "unique_key": "SWISSOTEL RESORT EL QUSEIR_2026-12-30_00-40_zone_out_gone"
+    },
+    {
+      "hotel_name": "AQUA MONDO ABU SOMA RESORT",
+      "duration_bucket": "",
+      "old_price": 6975.0,
+      "new_price": 7936.0,
+      "price_change": 961.0,
+      "price_change_pct": 13.777777777777779,
+      "timestamp": "2026-12-30 07:59:42.704366+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T07:59:49.980713+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AQUA MONDO ABU SOMA RESORT_2026-12-30_07-59_+13.8"
+    },
+    {
+      "hotel_name": "AMC ROYAL HOTEL & SPA",
+      "duration_bucket": "",
+      "old_price": 6773.0,
+      "new_price": 7367.0,
+      "price_change": 594.0,
+      "price_change_pct": 8.770116639598404,
+      "timestamp": "2026-12-30 07:59:42.704366+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T07:59:49.980738+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC ROYAL HOTEL & SPA_2026-12-30_07-59_+8.8"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-30T00:40:02.226672+00:00",
+    "last_processed_run": "2026-12-30T07:59:42.704366+00:00",
     "premium_state": {
       "Amarina Jannah Resort & Aqua Park": {
         "history_max": 10508.0,
@@ -261,6 +287,14 @@
       "BELLAGIO BEACH RESORT": {
         "history_max": 8250.0,
         "premium_peak": null
+      },
+      "PICKALBATROS LUXURY SUITES": {
+        "history_max": 16157.0,
+        "premium_peak": 16157.0
+      },
+      "PICKALBATROS LAGUNA VISTA": {
+        "history_max": 16437.0,
+        "premium_peak": 16437.0
       }
     }
   }
