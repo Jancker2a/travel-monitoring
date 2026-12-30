@@ -78,13 +78,78 @@
       "created_at": "2026-12-30T00:42:49.093965+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Connect Studios and Apartments_2026-12-30_00-42_zone_out_gone"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 4907.0,
+      "new_price": 6731.0,
+      "price_change": 1824.0,
+      "price_change_pct": 37.1713878133279,
+      "timestamp": "2026-12-30 16:10:43.873863+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T16:10:59.327228+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2026-12-30_16-10_+37.2"
+    },
+    {
+      "hotel_name": "Apollo Hotel Athens",
+      "duration_bucket": "",
+      "old_price": 4354.0,
+      "new_price": 6087.0,
+      "price_change": 1733.0,
+      "price_change_pct": 39.80248047772164,
+      "timestamp": "2026-12-30 16:10:43.873863+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T16:10:59.327274+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Apollo Hotel Athens_2026-12-30_16-10_+39.8"
+    },
+    {
+      "hotel_name": "Acropolis Select",
+      "duration_bucket": "",
+      "old_price": 4524.0,
+      "new_price": 6215.0,
+      "price_change": 1691.0,
+      "price_change_pct": 37.378426171529625,
+      "timestamp": "2026-12-30 16:10:43.873863+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T16:10:59.327300+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Acropolis Select_2026-12-30_16-10_+37.4"
+    },
+    {
+      "hotel_name": "The Athens Mirabello Hotel",
+      "duration_bucket": "",
+      "old_price": 4967.0,
+      "new_price": 6771.0,
+      "price_change": 1804.0,
+      "price_change_pct": 36.31971008657137,
+      "timestamp": "2026-12-30 16:10:43.873863+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T16:10:59.327319+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Athens Mirabello Hotel_2026-12-30_16-10_+36.3"
+    },
+    {
+      "hotel_name": "Athens Tiare By Mage Hotels",
+      "duration_bucket": "",
+      "old_price": 5174.0,
+      "new_price": 5174.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 16:10:43.873863+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T16:10:59.327340+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens Tiare By Mage Hotels_2026-12-30_16-10_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-30T08:01:16.959275+00:00",
+    "last_processed_run": "2026-12-30T16:10:43.873863+00:00",
     "premium_state": {
       "Acropolis Select": {
-        "history_max": 5352.0,
+        "history_max": 6215.0,
         "premium_peak": null
       },
       "Connect Studios and Apartments": {
@@ -100,7 +165,7 @@
         "premium_peak": null
       },
       "The Athens Mirabello Hotel": {
-        "history_max": 5579.0,
+        "history_max": 6771.0,
         "premium_peak": null
       },
       "Athens Zafolia Hotel": {
@@ -108,15 +173,19 @@
         "premium_peak": null
       },
       "Evita Asty Hotel": {
-        "history_max": 5036.0,
+        "history_max": 6731.0,
         "premium_peak": null
       },
       "Apollo Hotel Athens": {
-        "history_max": 4584.0,
+        "history_max": 6087.0,
         "premium_peak": null
       },
       "Athens Tiare By Mage Hotels": {
         "history_max": 5174.0,
+        "premium_peak": null
+      },
+      "The Alassia Hotel": {
+        "history_max": 6974.0,
         "premium_peak": null
       }
     }
