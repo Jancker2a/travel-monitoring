@@ -286,10 +286,62 @@
       "created_at": "2026-12-29T18:56:40.026751+00:00",
       "threshold_percent": 8.0,
       "unique_key": "SUNRISE SERANO CLUB RESORT_2026-12-29_18-56_zone_out_gone"
+    },
+    {
+      "hotel_name": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 9623.0,
+      "new_price": 6773.0,
+      "price_change": -2850.0,
+      "price_change_pct": -29.616543697391666,
+      "timestamp": "2026-12-30 00:40:20.875493+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:36.610729+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2026-12-30_00-40_-29.6"
+    },
+    {
+      "hotel_name": "Seven Seas Jolie Bay",
+      "duration_bucket": "",
+      "old_price": 10192.0,
+      "new_price": 6975.0,
+      "price_change": -3217.0,
+      "price_change_pct": -31.563971742543174,
+      "timestamp": "2026-12-30 00:40:20.875493+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:36.610772+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Seven Seas Jolie Bay_2026-12-30_00-40_-31.6"
+    },
+    {
+      "hotel_name": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)",
+      "duration_bucket": "",
+      "old_price": 10766.0,
+      "new_price": 7915.0,
+      "price_change": -2851.0,
+      "price_change_pct": -26.48151588333643,
+      "timestamp": "2026-12-30 00:40:20.875493+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:36.610795+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)_2026-12-30_00-40_-26.5"
+    },
+    {
+      "hotel_name": "Stella Beach Resort & Spa",
+      "duration_bucket": "",
+      "old_price": 10967.0,
+      "new_price": 8117.0,
+      "price_change": -2850.0,
+      "price_change_pct": -25.98705206528677,
+      "timestamp": "2026-12-30 00:40:20.875493+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:36.610814+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stella Beach Resort & Spa_2026-12-30_00-40_-26.0"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T18:56:26.036266+00:00",
+    "last_processed_run": "2026-12-30T00:40:20.875493+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 9772.0,
@@ -385,6 +437,30 @@
       },
       "Stella Beach Resort & Spa": {
         "history_max": 10967.0,
+        "premium_peak": null
+      },
+      "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
+        "history_max": 8991.0,
+        "premium_peak": null
+      },
+      "Hilton Plaza (Hurghada)": {
+        "history_max": 9334.0,
+        "premium_peak": null
+      },
+      "Jaz Aquaviva": {
+        "history_max": 10934.0,
+        "premium_peak": null
+      },
+      "Jaz Makadi Saraya (ex Iberotel)": {
+        "history_max": 10717.0,
+        "premium_peak": null
+      },
+      "Jaz Palmariva Beach": {
+        "history_max": 8669.0,
+        "premium_peak": null
+      },
+      "Bellagio Beach Resort & Spa (ex. Panorama Bungalows Hurghada)": {
+        "history_max": 8250.0,
         "premium_peak": null
       }
     }

@@ -598,10 +598,75 @@
       "created_at": "2026-12-29T11:01:03.562806+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Mardan Palace_2026-12-29_11-00_zone_out_+4.2"
+    },
+    {
+      "hotel_name": "Crystal De Luxe Comfort Collection",
+      "duration_bucket": "",
+      "old_price": 8622.0,
+      "new_price": 10416.0,
+      "price_change": 1794.0,
+      "price_change_pct": 20.80723729993041,
+      "timestamp": "2026-12-30 00:43:03.893640+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-30T00:43:25.296136+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Crystal De Luxe Comfort Collection_2026-12-30_00-43_+20.8"
+    },
+    {
+      "hotel_name": "Club Sera",
+      "duration_bucket": "",
+      "old_price": 16861.0,
+      "new_price": 14101.0,
+      "price_change": -2760.0,
+      "price_change_pct": -16.369135875689462,
+      "timestamp": "2026-12-30 00:43:03.893640+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:43:25.296161+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Club Sera_2026-12-30_00-43_-16.4"
+    },
+    {
+      "hotel_name": "Orange County Belek",
+      "duration_bucket": "",
+      "old_price": 7450.0,
+      "new_price": 7450.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 00:43:03.893640+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T00:43:25.296182+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange County Belek_2026-12-30_00-43_zone_out_gone"
+    },
+    {
+      "hotel_name": "Orange Palace",
+      "duration_bucket": "",
+      "old_price": 9307.0,
+      "new_price": 9307.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 00:43:03.893640+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T00:43:25.296191+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Orange Palace_2026-12-30_00-43_zone_out_gone"
+    },
+    {
+      "hotel_name": "Pine Beach Belek (ex. Maritim Pine Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 11654.0,
+      "new_price": 11654.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 00:43:03.893640+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T00:43:25.296199+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pine Beach Belek (ex. Maritim Pine Beach Resort)_2026-12-30_00-43_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T18:59:13.129289+00:00",
+    "last_processed_run": "2026-12-30T00:43:03.893640+00:00",
     "premium_state": {
       "Adalya Elite Lara": {
         "history_max": 19622.0,
@@ -828,7 +893,7 @@
         "premium_peak": null
       },
       "Crystal De Luxe Comfort Collection": {
-        "history_max": 8622.0,
+        "history_max": 10416.0,
         "premium_peak": null
       },
       "Concorde Deluxe Resort": {
@@ -848,7 +913,7 @@
         "premium_peak": null
       },
       "Aska Lara Resort & Spa": {
-        "history_max": 8163.0,
+        "history_max": 8190.0,
         "premium_peak": null
       },
       "Alaiye Kleopatra": {
@@ -913,6 +978,10 @@
       },
       "Xanadu Resort": {
         "history_max": 12261.0,
+        "premium_peak": null
+      },
+      "Royal Seginus": {
+        "history_max": 13887.0,
         "premium_peak": null
       }
     }

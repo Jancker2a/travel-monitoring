@@ -78,10 +78,101 @@
       "created_at": "2026-12-29T18:56:21.220159+00:00",
       "threshold_percent": 8.0,
       "unique_key": "DREAMS BEACH RESORT MARSA ALAM_2026-12-29_18-56_zone_out_gone"
+    },
+    {
+      "hotel_name": "AMC ROYAL HOTEL & SPA",
+      "duration_bucket": "",
+      "old_price": 9623.0,
+      "new_price": 6773.0,
+      "price_change": -2850.0,
+      "price_change_pct": -29.616543697391666,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:17.440544+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC ROYAL HOTEL & SPA_2026-12-30_00-40_-29.6"
+    },
+    {
+      "hotel_name": "AQUA MONDO ABU SOMA RESORT",
+      "duration_bucket": "",
+      "old_price": 10192.0,
+      "new_price": 6975.0,
+      "price_change": -3217.0,
+      "price_change_pct": -31.563971742543174,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:17.440604+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AQUA MONDO ABU SOMA RESORT_2026-12-30_00-40_-31.6"
+    },
+    {
+      "hotel_name": "STELLA MAKADI BEACH RESORT & SPA",
+      "duration_bucket": "",
+      "old_price": 10967.0,
+      "new_price": 8117.0,
+      "price_change": -2850.0,
+      "price_change_pct": -25.98705206528677,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:17.440625+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "STELLA MAKADI BEACH RESORT & SPA_2026-12-30_00-40_-26.0"
+    },
+    {
+      "hotel_name": "STELLA MAKADI GARDENS RESORT & SPA",
+      "duration_bucket": "",
+      "old_price": 10766.0,
+      "new_price": 7915.0,
+      "price_change": -2851.0,
+      "price_change_pct": -26.48151588333643,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:40:17.440642+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "STELLA MAKADI GARDENS RESORT & SPA_2026-12-30_00-40_-26.5"
+    },
+    {
+      "hotel_name": "GEMMA RESORT",
+      "duration_bucket": "",
+      "old_price": 10732.0,
+      "new_price": 10732.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T00:40:17.440662+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "GEMMA RESORT_2026-12-30_00-40_zone_out_gone"
+    },
+    {
+      "hotel_name": "NOVOTEL MARSA ALAM",
+      "duration_bucket": "",
+      "old_price": 10288.0,
+      "new_price": 10288.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T00:40:17.440678+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NOVOTEL MARSA ALAM_2026-12-30_00-40_zone_out_gone"
+    },
+    {
+      "hotel_name": "SWISSOTEL RESORT EL QUSEIR",
+      "duration_bucket": "",
+      "old_price": 10581.0,
+      "new_price": 10581.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-30 00:40:02.226672+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-30T00:40:17.440693+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "SWISSOTEL RESORT EL QUSEIR_2026-12-30_00-40_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T18:56:07.504323+00:00",
+    "last_processed_run": "2026-12-30T00:40:02.226672+00:00",
     "premium_state": {
       "Amarina Jannah Resort & Aqua Park": {
         "history_max": 10508.0,
@@ -165,6 +256,10 @@
       },
       "AMC ROYAL HOTEL & SPA": {
         "history_max": 9623.0,
+        "premium_peak": null
+      },
+      "BELLAGIO BEACH RESORT": {
+        "history_max": 8250.0,
         "premium_peak": null
       }
     }

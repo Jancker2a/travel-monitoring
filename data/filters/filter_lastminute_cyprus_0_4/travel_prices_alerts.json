@@ -351,10 +351,114 @@
       "created_at": "2026-12-29T18:58:27.324498+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Constantinou Bros Athena Beach (Paphos)_2026-12-29_18-58_+24.9"
+    },
+    {
+      "hotel_name": "Salamis Bay Conti",
+      "duration_bucket": "",
+      "old_price": 8467.0,
+      "new_price": 7777.0,
+      "price_change": -690.0,
+      "price_change_pct": -8.149285461202314,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613255+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Salamis Bay Conti_2026-12-30_00-41_-8.1"
+    },
+    {
+      "hotel_name": "Limak Cyprus Deluxe",
+      "duration_bucket": "",
+      "old_price": 11331.0,
+      "new_price": 8957.0,
+      "price_change": -2374.0,
+      "price_change_pct": -20.9513723413644,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613290+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Limak Cyprus Deluxe_2026-12-30_00-41_-21.0"
+    },
+    {
+      "hotel_name": "Concorde Luxury Resort (Vokolida)",
+      "duration_bucket": "",
+      "old_price": 11127.0,
+      "new_price": 9977.0,
+      "price_change": -1150.0,
+      "price_change_pct": -10.335220634492675,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613306+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Concorde Luxury Resort (Vokolida)_2026-12-30_00-41_-10.3"
+    },
+    {
+      "hotel_name": "Chrysomare",
+      "duration_bucket": "",
+      "old_price": 9645.0,
+      "new_price": 8693.0,
+      "price_change": -952.0,
+      "price_change_pct": -9.870399170554691,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613324+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Chrysomare_2026-12-30_00-41_-9.9"
+    },
+    {
+      "hotel_name": "Paphos Gardens Holiday Resort (ex Leptos )",
+      "duration_bucket": "",
+      "old_price": 10256.0,
+      "new_price": 8907.0,
+      "price_change": -1349.0,
+      "price_change_pct": -13.15327613104524,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613340+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Paphos Gardens Holiday Resort (ex Leptos )_2026-12-30_00-41_-13.2"
+    },
+    {
+      "hotel_name": "Constantinos The Great Beach",
+      "duration_bucket": "",
+      "old_price": 8715.0,
+      "new_price": 7846.0,
+      "price_change": -869.0,
+      "price_change_pct": -9.971313826735512,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613354+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Constantinos The Great Beach_2026-12-30_00-41_-10.0"
+    },
+    {
+      "hotel_name": "Acapulco Resort",
+      "duration_bucket": "",
+      "old_price": 7827.0,
+      "new_price": 7157.0,
+      "price_change": -670.0,
+      "price_change_pct": -8.560112431327456,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:42:01.613368+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Acapulco Resort_2026-12-30_00-41_-8.6"
+    },
+    {
+      "hotel_name": "St. Raphael Resort",
+      "duration_bucket": "",
+      "old_price": 15387.0,
+      "new_price": 13857.0,
+      "price_change": -1530.0,
+      "price_change_pct": -9.943458763891597,
+      "timestamp": "2026-12-30 00:41:39.483434+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2026-12-30T00:42:01.613402+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "St. Raphael Resort_2026-12-30_00-41_comeback_9.9"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-29T18:58:06.393609+00:00",
+    "last_processed_run": "2026-12-30T00:41:39.483434+00:00",
     "premium_state": {
       "Acapulco Resort": {
         "history_max": 8327.0,
@@ -450,6 +554,14 @@
       },
       "Grand Sapphire Resort (Famagusta)": {
         "history_max": 9637.0,
+        "premium_peak": null
+      },
+      "Chamada Prestige (ex. Malpas Hotel & Casino)": {
+        "history_max": 10837.0,
+        "premium_peak": null
+      },
+      "Concorde Aria": {
+        "history_max": 12017.0,
         "premium_peak": null
       }
     }

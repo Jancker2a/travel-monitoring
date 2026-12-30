@@ -1,8 +1,22 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Aqua Mare Seaside",
+      "duration_bucket": "",
+      "old_price": 7384.0,
+      "new_price": 6768.0,
+      "price_change": -616.0,
+      "price_change_pct": -8.342361863488625,
+      "timestamp": "2026-12-30 00:40:26.385015+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-30T00:41:12.802998+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aqua Mare Seaside_2026-12-30_00-40_-8.3"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2026-12-29T18:57:05.439770+00:00",
+    "last_processed_run": "2026-12-30T00:40:26.385015+00:00",
     "premium_state": {
       "Anatolia Hotel": {
         "history_max": 10647.0,
