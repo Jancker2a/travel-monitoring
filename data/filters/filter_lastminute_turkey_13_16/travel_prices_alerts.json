@@ -1248,10 +1248,36 @@
       "created_at": "2026-12-31T10:54:50.591467+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Nirvana Cosmopolitan (ex Kervansaray Lara)_2026-12-31_10-54_comeback_26.8"
+    },
+    {
+      "hotel_name": "Mardan Palace",
+      "duration_bucket": "",
+      "old_price": 16881.0,
+      "new_price": 16881.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-31 18:49:34.813062+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T18:49:52.316561+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mardan Palace_2026-12-31_18-49_zone_out_gone"
+    },
+    {
+      "hotel_name": "Nirvana Cosmopolitan (ex Kervansaray Lara)",
+      "duration_bucket": "",
+      "old_price": 13448.0,
+      "new_price": 18639.0,
+      "price_change": 5191.0,
+      "price_change_pct": 38.60053539559786,
+      "timestamp": "2026-12-31 18:49:34.813062+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T18:49:52.316604+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Nirvana Cosmopolitan (ex Kervansaray Lara)_2026-12-31_18-49_zone_out_+38.6"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-31T10:54:34.344284+00:00",
+    "last_processed_run": "2026-12-31T18:49:34.813062+00:00",
     "premium_state": {
       "Adalya Elite Lara": {
         "history_max": 19622.0,
@@ -1458,8 +1484,8 @@
         "premium_peak": null
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
-        "history_max": 18364.0,
-        "premium_peak": 18364.0
+        "history_max": 18639.0,
+        "premium_peak": 18639.0
       },
       "IC Santai Family Resort (Belek)": {
         "history_max": 10948.0,
@@ -1494,7 +1520,7 @@
         "premium_peak": null
       },
       "Aydinbey Queens Palace & Spa": {
-        "history_max": 8684.0,
+        "history_max": 9138.0,
         "premium_peak": null
       },
       "Aska Lara Resort & Spa": {

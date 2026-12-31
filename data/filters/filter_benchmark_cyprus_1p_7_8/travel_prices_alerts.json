@@ -78,10 +78,49 @@
       "created_at": "2026-12-29T18:52:02.273938+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Constantinos The Great Beach_2026-12-29_18-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Louis Phaethon Beach",
+      "duration_bucket": "",
+      "old_price": 3789.0,
+      "new_price": 5000.0,
+      "price_change": 1211.0,
+      "price_change_pct": 31.960939561889678,
+      "timestamp": "2026-12-31 18:44:12.405960+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-31T18:44:36.064032+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Louis Phaethon Beach_2026-12-31_18-44_+32.0"
+    },
+    {
+      "hotel_name": "Chrysomare",
+      "duration_bucket": "",
+      "old_price": 4505.0,
+      "new_price": 4505.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-31 18:44:12.405960+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T18:44:36.064082+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Chrysomare_2026-12-31_18-44_zone_out_gone"
+    },
+    {
+      "hotel_name": "Constantinos The Great Beach",
+      "duration_bucket": "",
+      "old_price": 4010.0,
+      "new_price": 4010.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2026-12-31 18:44:12.405960+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T18:44:36.064093+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Constantinos The Great Beach_2026-12-31_18-44_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-31T10:48:00.962425+00:00",
+    "last_processed_run": "2026-12-31T18:44:12.405960+00:00",
     "premium_state": {
       "Aquamare Beach & Spa": {
         "history_max": 5511.0,
@@ -96,7 +135,7 @@
         "premium_peak": 8351.0
       },
       "Paphos Gardens Holiday Resort (ex Leptos )": {
-        "history_max": 3780.0,
+        "history_max": 3800.0,
         "premium_peak": null
       },
       "Olympic Lagoon Resort Paphos": {
@@ -104,7 +143,7 @@
         "premium_peak": null
       },
       "Louis Phaethon Beach": {
-        "history_max": 4025.0,
+        "history_max": 5000.0,
         "premium_peak": null
       },
       "Louis Ivi Mare": {
@@ -120,7 +159,7 @@
         "premium_peak": null
       },
       "Theo Sunset Bay Holiday Village (Pafos)": {
-        "history_max": 3429.0,
+        "history_max": 3441.0,
         "premium_peak": null
       },
       "Kaya Artemis": {
