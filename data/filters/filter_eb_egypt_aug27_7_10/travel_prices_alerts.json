@@ -273,10 +273,75 @@
       "created_at": "2026-12-30T07:57:54.466231+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Jaz Elite Amara_2026-12-30_07-57_comeback_10.0"
+    },
+    {
+      "hotel_name": "Swissotel Resort El Quseir",
+      "duration_bucket": "",
+      "old_price": 10599.0,
+      "new_price": 9437.0,
+      "price_change": -1162.0,
+      "price_change_pct": -10.963298424379659,
+      "timestamp": "2026-12-31 10:49:12.077942+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2026-12-31T10:49:58.299255+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swissotel Resort El Quseir_2026-12-31_10-49_-11.0"
+    },
+    {
+      "hotel_name": "Iberotel Makadi Beach",
+      "duration_bucket": "",
+      "old_price": 10760.0,
+      "new_price": 11988.0,
+      "price_change": 1228.0,
+      "price_change_pct": 11.41263940520446,
+      "timestamp": "2026-12-31 10:49:12.077942+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2026-12-31T10:49:58.299287+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Iberotel Makadi Beach_2026-12-31_10-49_+11.4"
+    },
+    {
+      "hotel_name": "Jaz Elite Amara",
+      "duration_bucket": "",
+      "old_price": 11559.0,
+      "new_price": 15217.0,
+      "price_change": 3658.0,
+      "price_change_pct": 31.646336188251578,
+      "timestamp": "2026-12-31 10:49:12.077942+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T10:49:58.299337+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Elite Amara_2026-12-31_10-49_zone_out_+31.6"
+    },
+    {
+      "hotel_name": "Steigenberger Al Dau Beach",
+      "duration_bucket": "",
+      "old_price": 11906.0,
+      "new_price": 12407.0,
+      "price_change": 501.0,
+      "price_change_pct": 4.207962371913321,
+      "timestamp": "2026-12-31 10:49:12.077942+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T10:49:58.299348+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Al Dau Beach_2026-12-31_10-49_zone_out_+4.2"
+    },
+    {
+      "hotel_name": "Steigenberger Ras Soma",
+      "duration_bucket": "",
+      "old_price": 11403.0,
+      "new_price": 12056.0,
+      "price_change": 653.0,
+      "price_change_pct": 5.726563185126722,
+      "timestamp": "2026-12-31 10:49:12.077942+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2026-12-31T10:49:58.299357+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Steigenberger Ras Soma_2026-12-31_10-49_zone_out_+5.7"
     }
   ],
   "meta": {
-    "last_processed_run": "2026-12-30T07:57:05.415539+00:00",
+    "last_processed_run": "2026-12-31T10:49:12.077942+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 8515.0,
@@ -347,7 +412,7 @@
         "premium_peak": null
       },
       "Pickalbatros Palace Port Ghalib (ex. Red Sea The Palace)": {
-        "history_max": 10317.0,
+        "history_max": 10357.0,
         "premium_peak": null
       },
       "Pickalbatros Palace Resort": {
@@ -367,7 +432,7 @@
         "premium_peak": null
       },
       "Pickalbatros Vita Resort Portofino": {
-        "history_max": 10437.0,
+        "history_max": 10457.0,
         "premium_peak": null
       },
       "Pickalbatros Water Valley Resort Neverland": {
@@ -403,7 +468,7 @@
         "premium_peak": null
       },
       "Pickalbatros Oasis Port Ghalib (ex. Red Sea Port Ghalib Resort)": {
-        "history_max": 10037.0,
+        "history_max": 10217.0,
         "premium_peak": null
       },
       "Retac Qunay Dahab Resort & Spa": {
@@ -419,15 +484,15 @@
         "premium_peak": null
       },
       "Jaz Elite Riviera": {
-        "history_max": 12497.0,
-        "premium_peak": 12497.0
+        "history_max": 12677.0,
+        "premium_peak": 12677.0
       },
       "Jaz Fanara Resort (ex Iberotel Club Fanara)": {
         "history_max": 18163.0,
         "premium_peak": 18163.0
       },
       "Jaz Grand Marsa (ex Resta Grand Resort)": {
-        "history_max": 8525.0,
+        "history_max": 8537.0,
         "premium_peak": null
       },
       "Jaz Lamaya Resort (ex Iberotel)": {
@@ -503,7 +568,7 @@
         "premium_peak": null
       },
       "Marriott Hurghada Beach Resort": {
-        "history_max": 11265.0,
+        "history_max": 11567.0,
         "premium_peak": null
       },
       "Monte Carlo Resort Spa": {
@@ -515,7 +580,7 @@
         "premium_peak": 12923.0
       },
       "Movenpick Resort El Quseir": {
-        "history_max": 10257.0,
+        "history_max": 10437.0,
         "premium_peak": null
       },
       "Movenpick Resort Sharm el Sheikh": {
@@ -535,7 +600,7 @@
         "premium_peak": 16946.0
       },
       "Naama Waves": {
-        "history_max": 10232.0,
+        "history_max": 10477.0,
         "premium_peak": null
       },
       "Jaz Tamerina (ex. Jaz Oriental Club)": {
@@ -587,11 +652,11 @@
         "premium_peak": null
       },
       "Sunrise Tucana Resort": {
-        "history_max": 13632.0,
-        "premium_peak": 13632.0
+        "history_max": 13757.0,
+        "premium_peak": 13757.0
       },
       "Swiss Inn Resort Hurghada (ex. Hilton Hurghada Resort)": {
-        "history_max": 9283.0,
+        "history_max": 9441.0,
         "premium_peak": null
       },
       "Swissotel Resort El Quseir": {
@@ -615,7 +680,7 @@
         "premium_peak": 12124.0
       },
       "Three Corners Fayrouz Plaza Beach Resort": {
-        "history_max": 9369.0,
+        "history_max": 9525.0,
         "premium_peak": null
       },
       "Titanic Palace Resort": {
@@ -659,11 +724,11 @@
         "premium_peak": 13837.0
       },
       "Xanadu Club Makadi Bay": {
-        "history_max": 10663.0,
+        "history_max": 10985.0,
         "premium_peak": null
       },
       "Xanadu Makadi Bay": {
-        "history_max": 11387.0,
+        "history_max": 11634.0,
         "premium_peak": null
       },
       "Xperience Kiroseiz Parkland": {
@@ -687,8 +752,8 @@
         "premium_peak": null
       },
       "Steigenberger Resort Alaya": {
-        "history_max": 18477.0,
-        "premium_peak": 18477.0
+        "history_max": 18597.0,
+        "premium_peak": 18597.0
       },
       "Rixos Premium Seagate": {
         "history_max": 14993.0,
@@ -775,15 +840,15 @@
         "premium_peak": null
       },
       "Sheraton Soma Bay": {
-        "history_max": 12913.0,
-        "premium_peak": 12913.0
+        "history_max": 12927.0,
+        "premium_peak": 12927.0
       },
       "Sierra": {
         "history_max": 9686.0,
         "premium_peak": null
       },
       "Sirena Beach Resort & Spa": {
-        "history_max": 9217.0,
+        "history_max": 9397.0,
         "premium_peak": null
       },
       "Siva Golden Bay Makadi": {
@@ -791,15 +856,15 @@
         "premium_peak": null
       },
       "Steigenberger Al Dau Beach": {
-        "history_max": 12083.0,
-        "premium_peak": 12083.0
+        "history_max": 12407.0,
+        "premium_peak": 12407.0
       },
       "Steigenberger Alcazar": {
         "history_max": 13107.0,
         "premium_peak": 13107.0
       },
       "Steigenberger Aqua Magic": {
-        "history_max": 10110.0,
+        "history_max": 10237.0,
         "premium_peak": null
       },
       "Steigenberger Golf Resort": {
@@ -807,15 +872,15 @@
         "premium_peak": 14978.0
       },
       "Steigenberger Ras Soma": {
-        "history_max": 11758.0,
-        "premium_peak": null
+        "history_max": 12056.0,
+        "premium_peak": 12056.0
       },
       "Serenity Sky Arc": {
         "history_max": 9600.0,
         "premium_peak": null
       },
       "Jaz Elite Negma": {
-        "history_max": 11573.0,
+        "history_max": 11723.0,
         "premium_peak": null
       },
       "Novotel Sharm Beach": {
@@ -839,11 +904,11 @@
         "premium_peak": null
       },
       "Dream Lagoon & Aqua Park Resort (ex. Floriana Dream Lagoon)": {
-        "history_max": 7137.0,
+        "history_max": 7277.0,
         "premium_peak": null
       },
       "Hilton Marsa Alam Nubian Resort": {
-        "history_max": 9657.0,
+        "history_max": 9697.0,
         "premium_peak": null
       },
       "Azur One Eleven": {
@@ -855,7 +920,7 @@
         "premium_peak": null
       },
       "Dreams Beach (Marsa Alam)": {
-        "history_max": 10061.0,
+        "history_max": 10443.0,
         "premium_peak": null
       },
       "Cleopatra Luxury Resort": {
@@ -879,7 +944,7 @@
         "premium_peak": null
       },
       "Iberotel Makadi Beach": {
-        "history_max": 11800.0,
+        "history_max": 11988.0,
         "premium_peak": null
       },
       "Cleopatra Luxury Resort (Makadi Bay)": {
@@ -907,7 +972,7 @@
         "premium_peak": null
       },
       "Fantazia Resort": {
-        "history_max": 8956.0,
+        "history_max": 9209.0,
         "premium_peak": null
       },
       "Casa Mare Resort (ex. Royal Tulip Beach Resort)": {
@@ -1003,12 +1068,12 @@
         "premium_peak": null
       },
       "Albatros Sea World Resort Marsa Alam": {
-        "history_max": 9957.0,
+        "history_max": 10037.0,
         "premium_peak": null
       },
       "Jaz Elite Amara": {
-        "history_max": 12849.0,
-        "premium_peak": 12849.0
+        "history_max": 15217.0,
+        "premium_peak": 15217.0
       },
       "Concorde Moreen Beach Resort & Spa": {
         "history_max": 7957.0,
@@ -1027,7 +1092,7 @@
         "premium_peak": null
       },
       "Jaz Elite Casa Del Mar Beach": {
-        "history_max": 11414.0,
+        "history_max": 11557.0,
         "premium_peak": null
       },
       "Concorde El Salam Sport": {
@@ -1043,7 +1108,7 @@
         "premium_peak": 15808.0
       },
       "Concorde El Salam": {
-        "history_max": 10792.0,
+        "history_max": 11059.0,
         "premium_peak": null
       },
       "Jaz Elite Asteria (Hurghada)": {
@@ -1093,6 +1158,14 @@
       "Cleopatra Sidi Heneish": {
         "history_max": 13937.0,
         "premium_peak": 13937.0
+      },
+      "Mercure Hurghada": {
+        "history_max": 11785.0,
+        "premium_peak": null
+      },
+      "Royal Regency Club": {
+        "history_max": 10522.0,
+        "premium_peak": null
       }
     }
   }
