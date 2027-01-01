@@ -1,8 +1,35 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Athens Tiare By Mage Hotels",
+      "duration_bucket": "",
+      "old_price": 3799.0,
+      "new_price": 3344.0,
+      "price_change": -455.0,
+      "price_change_pct": -11.976836009476179,
+      "timestamp": "2027-01-01 22:45:46.141798+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-01T22:45:55.649299+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Athens Tiare By Mage Hotels_2027-01-01_22-45_-12.0"
+    },
+    {
+      "hotel_name": "Evita Asty Hotel",
+      "duration_bucket": "",
+      "old_price": 3879.0,
+      "new_price": 3879.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-01 22:45:46.141798+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-01T22:45:55.649327+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Evita Asty Hotel_2027-01-01_22-45_zone_out_gone"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2027-01-01T08:14:38.349154+00:00",
+    "last_processed_run": "2027-01-01T22:45:46.141798+00:00",
     "premium_state": {
       "Athens Tiare By Mage Hotels": {
         "history_max": 3799.0,
@@ -26,6 +53,10 @@
       },
       "NLH Fix": {
         "history_max": 3069.0,
+        "premium_peak": null
+      },
+      "Athens One Smart Hotel": {
+        "history_max": 3410.0,
         "premium_peak": null
       }
     }

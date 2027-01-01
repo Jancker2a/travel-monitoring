@@ -1,5 +1,642 @@
 {
   "version": 2,
-  "alerts": [],
-  "meta": {}
+  "alerts": [
+    {
+      "hotel_name": "Filion Suites Resort",
+      "duration_bucket": "",
+      "old_price": 10538.0,
+      "new_price": 11471.0,
+      "price_change": 933.0,
+      "price_change_pct": 8.853672423609794,
+      "timestamp": "2027-01-01 22:47:12.604323+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-01T22:47:43.399533+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Filion Suites Resort_2027-01-01_22-47_+8.9"
+    },
+    {
+      "hotel_name": "Aeolian Village Beach Resort",
+      "duration_bucket": "",
+      "old_price": 11989.0,
+      "new_price": 12689.0,
+      "price_change": 700.0,
+      "price_change_pct": 5.838685461673201,
+      "timestamp": "2027-01-01 22:47:12.604323+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-01T22:47:43.399587+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Aeolian Village Beach Resort_2027-01-01_22-47_zone_out_+5.8"
+    },
+    {
+      "hotel_name": "Lindos Royal (ex. COOEE)",
+      "duration_bucket": "",
+      "old_price": 11707.0,
+      "new_price": 12227.0,
+      "price_change": 520.0,
+      "price_change_pct": 4.441786965063637,
+      "timestamp": "2027-01-01 22:47:12.604323+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-01T22:47:43.399597+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lindos Royal (ex. COOEE)_2027-01-01_22-47_zone_out_+4.4"
+    },
+    {
+      "hotel_name": "Lindos White Hotel & Suites",
+      "duration_bucket": "",
+      "old_price": 11767.0,
+      "new_price": 12287.0,
+      "price_change": 520.0,
+      "price_change_pct": 4.419138268037733,
+      "timestamp": "2027-01-01 22:47:12.604323+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-01T22:47:43.399605+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Lindos White Hotel & Suites_2027-01-01_22-47_zone_out_+4.4"
+    }
+  ],
+  "meta": {
+    "last_processed_run": "2027-01-01T22:47:12.604323+00:00",
+    "premium_state": {
+      "Aeolian Village Beach Resort": {
+        "history_max": 12689.0,
+        "premium_peak": 12689.0
+      },
+      "Giannoulis Cavo Spada Luxury Sports & Leisure Resort": {
+        "history_max": 11897.0,
+        "premium_peak": null
+      },
+      "Gouves Water Park Holiday Resort": {
+        "history_max": 18732.0,
+        "premium_peak": 18732.0
+      },
+      "Princess Andriana Resort & Spa": {
+        "history_max": 14032.0,
+        "premium_peak": 14032.0
+      },
+      "Grand Blue Beach": {
+        "history_max": 12878.0,
+        "premium_peak": 12878.0
+      },
+      "Grecotel LuxMe Costa Botanica (ex. Gelina Village)": {
+        "history_max": 18319.0,
+        "premium_peak": 18319.0
+      },
+      "Porto Platanias Village": {
+        "history_max": 15228.0,
+        "premium_peak": 15228.0
+      },
+      "Grecotel LuxMe Daphnila Bay Dassia": {
+        "history_max": 17949.0,
+        "premium_peak": 17949.0
+      },
+      "Ramada Athens Attica Riviera (ex Aquamarina)": {
+        "history_max": 15567.0,
+        "premium_peak": 15567.0
+      },
+      "Hersonissos Palace": {
+        "history_max": 10297.0,
+        "premium_peak": null
+      },
+      "High Beach": {
+        "history_max": 17397.0,
+        "premium_peak": 17397.0
+      },
+      "Hydramis Palace Beach Resort": {
+        "history_max": 19407.0,
+        "premium_peak": 19407.0
+      },
+      "I Resort Beach": {
+        "history_max": 14423.0,
+        "premium_peak": 14423.0
+      },
+      "Porto Carras Meliton": {
+        "history_max": 19044.0,
+        "premium_peak": 19044.0
+      },
+      "Iberostar Selection Creta Marine": {
+        "history_max": 18423.0,
+        "premium_peak": 18423.0
+      },
+      "Ibiscus Corfu": {
+        "history_max": 11781.0,
+        "premium_peak": null
+      },
+      "Porto Angeli": {
+        "history_max": 13380.0,
+        "premium_peak": 13380.0
+      },
+      "Porto Platanias Beach (Chania)": {
+        "history_max": 16268.0,
+        "premium_peak": 16268.0
+      },
+      "Georgioupolis Suites": {
+        "history_max": 19267.0,
+        "premium_peak": 19267.0
+      },
+      "Georgioupolis Resort & Aqua Park": {
+        "history_max": 13007.0,
+        "premium_peak": 13007.0
+      },
+      "Ramada by Wyndham Loutraki Poseidon Resort": {
+        "history_max": 10023.0,
+        "premium_peak": null
+      },
+      "Electra Palace (Ialyssos)": {
+        "history_max": 19699.0,
+        "premium_peak": 19699.0
+      },
+      "Elinotel Apolamare": {
+        "history_max": 17127.0,
+        "premium_peak": 17127.0
+      },
+      "Rodos Palace": {
+        "history_max": 12491.0,
+        "premium_peak": 12491.0
+      },
+      "Elinotel Sermilia Resort (ex. Bomo Cronwell Sermilia)": {
+        "history_max": 15217.0,
+        "premium_peak": 15217.0
+      },
+      "Elios Hill": {
+        "history_max": 12400.0,
+        "premium_peak": 12400.0
+      },
+      "Rocrita Lifestyle Resort (ex. Aldiana Kreta)": {
+        "history_max": 16337.0,
+        "premium_peak": 16337.0
+      },
+      "Eliros Beach": {
+        "history_max": 17767.0,
+        "premium_peak": 17767.0
+      },
+      "Mitsis Royal Mare": {
+        "history_max": 15486.0,
+        "premium_peak": 15486.0
+      },
+      "Rethymno Palace": {
+        "history_max": 13224.0,
+        "premium_peak": 13224.0
+      },
+      "Euphoria Resort": {
+        "history_max": 16257.0,
+        "premium_peak": 16257.0
+      },
+      "Filion Suites Resort": {
+        "history_max": 11471.0,
+        "premium_peak": null
+      },
+      "Rethymno Mare Royal & Water Park (ex. Bomo)": {
+        "history_max": 14375.0,
+        "premium_peak": 14375.0
+      },
+      "Fodele Beach & Water Park Holiday Resort": {
+        "history_max": 18282.0,
+        "premium_peak": 18282.0
+      },
+      "Galaxy Beach Resort BW Premier Collection": {
+        "history_max": 12538.0,
+        "premium_peak": 12538.0
+      },
+      "Restia (Acharavi)": {
+        "history_max": 17844.0,
+        "premium_peak": 17844.0
+      },
+      "Galini Palace": {
+        "history_max": 11457.0,
+        "premium_peak": null
+      },
+      "Galini Sea View (Agia Marina)": {
+        "history_max": 10169.0,
+        "premium_peak": null
+      },
+      "Istion Club": {
+        "history_max": 14960.0,
+        "premium_peak": 14960.0
+      },
+      "Kakkos Bay": {
+        "history_max": 14583.0,
+        "premium_peak": 14583.0
+      },
+      "Portes Lithos Luxury Resort": {
+        "history_max": 17587.0,
+        "premium_peak": 17587.0
+      },
+      "Kakkos Beach": {
+        "history_max": 18030.0,
+        "premium_peak": 18030.0
+      },
+      "Nalu Resort & Spa (Chania)": {
+        "history_max": 19847.0,
+        "premium_peak": 19847.0
+      },
+      "Magique Bleu": {
+        "history_max": 10698.0,
+        "premium_peak": null
+      },
+      "Michelangelo Resort & Spa": {
+        "history_max": 16244.0,
+        "premium_peak": 16244.0
+      },
+      "Mythos Palace": {
+        "history_max": 15937.0,
+        "premium_peak": 15937.0
+      },
+      "Minos Imperial": {
+        "history_max": 14097.0,
+        "premium_peak": 14097.0
+      },
+      "Minos Mare Royal": {
+        "history_max": 14085.0,
+        "premium_peak": 14085.0
+      },
+      "Mythos Beach Resort": {
+        "history_max": 13680.0,
+        "premium_peak": 13680.0
+      },
+      "Mirage Bleu Resort": {
+        "history_max": 10848.0,
+        "premium_peak": null
+      },
+      "Mitsis Bali Paradise (ex. Bali Paradise)": {
+        "history_max": 13580.0,
+        "premium_peak": 13580.0
+      },
+      "Mitsis Summer Palace": {
+        "history_max": 16467.0,
+        "premium_peak": 16467.0
+      },
+      "Mitsis Faliraki": {
+        "history_max": 18847.0,
+        "premium_peak": 18847.0
+      },
+      "Mitsis Norida": {
+        "history_max": 16371.0,
+        "premium_peak": 16371.0
+      },
+      "Mitsis Selection Laguna": {
+        "history_max": 17614.0,
+        "premium_peak": 17614.0
+      },
+      "Mitsis Ramira": {
+        "history_max": 14756.0,
+        "premium_peak": 14756.0
+      },
+      "Mitsis Rodos Maris": {
+        "history_max": 14147.0,
+        "premium_peak": 14147.0
+      },
+      "Mitsis Selection Blue Domes": {
+        "history_max": 18867.0,
+        "premium_peak": 18867.0
+      },
+      "Mitsis Rodos Village": {
+        "history_max": 16047.0,
+        "premium_peak": 16047.0
+      },
+      "Lyttos Beach": {
+        "history_max": 17290.0,
+        "premium_peak": 17290.0
+      },
+      "Sandy Beach Resort": {
+        "history_max": 11688.0,
+        "premium_peak": null
+      },
+      "Lydia Maris Resort & Spa": {
+        "history_max": 9129.0,
+        "premium_peak": null
+      },
+      "Lindos White Hotel & Suites": {
+        "history_max": 12287.0,
+        "premium_peak": 12287.0
+      },
+      "Kakkos Terra Blu": {
+        "history_max": 15683.0,
+        "premium_peak": 15683.0
+      },
+      "Pilot Beach Resort": {
+        "history_max": 18132.0,
+        "premium_peak": 18132.0
+      },
+      "Kerkyra Blue N' Spa by Louis (Corfu)": {
+        "history_max": 19024.0,
+        "premium_peak": 19024.0
+      },
+      "Zeus Eretria Resort": {
+        "history_max": 10173.0,
+        "premium_peak": null
+      },
+      "Kiani Beach": {
+        "history_max": 12118.0,
+        "premium_peak": 12118.0
+      },
+      "King Minos Retreat (ex. King Minos Palace)": {
+        "history_max": 17745.0,
+        "premium_peak": 17745.0
+      },
+      "Pegasos Beach (Faliraki)": {
+        "history_max": 12237.0,
+        "premium_peak": 12237.0
+      },
+      "Kipriotis Maris Suites (ex Iberostar)": {
+        "history_max": 9608.0,
+        "premium_peak": null
+      },
+      "Kipriotis Panorama & Suites": {
+        "history_max": 13020.0,
+        "premium_peak": 13020.0
+      },
+      "Panorama Leptos (Kato Galatas)": {
+        "history_max": 14954.0,
+        "premium_peak": 14954.0
+      },
+      "Knossos Beach": {
+        "history_max": 15907.0,
+        "premium_peak": 15907.0
+      },
+      "Kouros Palace": {
+        "history_max": 12637.0,
+        "premium_peak": 12637.0
+      },
+      "Ostria Beach Resort & Spa": {
+        "history_max": 14217.0,
+        "premium_peak": 14217.0
+      },
+      "Levante Beach Resort By Playitas": {
+        "history_max": 13150.0,
+        "premium_peak": 13150.0
+      },
+      "Lindos Breeze Beach": {
+        "history_max": 13717.0,
+        "premium_peak": 13717.0
+      },
+      "Natura Park Village": {
+        "history_max": 12563.0,
+        "premium_peak": 12563.0
+      },
+      "Lindos Royal (ex. COOEE)": {
+        "history_max": 12227.0,
+        "premium_peak": 12227.0
+      },
+      "Nana Golden Beach": {
+        "history_max": 19887.0,
+        "premium_peak": 19887.0
+      },
+      "Eden Roc Resort": {
+        "history_max": 13629.0,
+        "premium_peak": 13629.0
+      },
+      "Eliros Mare": {
+        "history_max": 17727.0,
+        "premium_peak": 17727.0
+      },
+      "Diana Palace (Argassi)": {
+        "history_max": 16328.0,
+        "premium_peak": 16328.0
+      },
+      "White Olive Elite": {
+        "history_max": 11220.0,
+        "premium_peak": null
+      },
+      "Annabelle Village": {
+        "history_max": 13016.0,
+        "premium_peak": 13016.0
+      },
+      "Apollo Blue": {
+        "history_max": 17690.0,
+        "premium_peak": 17690.0
+      },
+      "Village Heights Resort": {
+        "history_max": 16279.0,
+        "premium_peak": 16279.0
+      },
+      "Apollonia Beach (Ammoudara)": {
+        "history_max": 16538.0,
+        "premium_peak": 16538.0
+      },
+      "Apollonion Asterias Resort & Spa": {
+        "history_max": 13044.0,
+        "premium_peak": 13044.0
+      },
+      "Valmar Corfu": {
+        "history_max": 16909.0,
+        "premium_peak": 16909.0
+      },
+      "Aquila Porto Rethymno": {
+        "history_max": 15257.0,
+        "premium_peak": 15257.0
+      },
+      "Aquila Rithymna Beach": {
+        "history_max": 16221.0,
+        "premium_peak": 16221.0
+      },
+      "Arina Beach Resort (ex Aquis Arina Sand)": {
+        "history_max": 16767.0,
+        "premium_peak": 16767.0
+      },
+      "Asterias Beach Resort": {
+        "history_max": 13231.0,
+        "premium_peak": 13231.0
+      },
+      "Thassos Grand Resort": {
+        "history_max": 13687.0,
+        "premium_peak": 13687.0
+      },
+      "Astir Odysseus": {
+        "history_max": 18818.0,
+        "premium_peak": 18818.0
+      },
+      "Atlantica Aegean Blue": {
+        "history_max": 17142.0,
+        "premium_peak": 17142.0
+      },
+      "Sunshine Ierapetra Annex": {
+        "history_max": 12017.0,
+        "premium_peak": 12017.0
+      },
+      "Annabelle Beach Resort (ex. AKS Annabelle Beach Resort)": {
+        "history_max": 12244.0,
+        "premium_peak": 12244.0
+      },
+      "Anemos Luxury Grand Resort": {
+        "history_max": 18807.0,
+        "premium_peak": 18807.0
+      },
+      "White Olive Elite Rethymno": {
+        "history_max": 10988.0,
+        "premium_peak": null
+      },
+      "Amus": {
+        "history_max": 16780.0,
+        "premium_peak": 16780.0
+      },
+      "Akasha Beach (ex Armava)": {
+        "history_max": 17159.0,
+        "premium_peak": 17159.0
+      },
+      "Zeus Eleva Mirabello Bay": {
+        "history_max": 14172.0,
+        "premium_peak": 14172.0
+      },
+      "Akti Coast Club": {
+        "history_max": 13299.0,
+        "premium_peak": 13299.0
+      },
+      "Akti Imperial Deluxe Resort (ex Capsis Rhodes)": {
+        "history_max": 14144.0,
+        "premium_peak": 14144.0
+      },
+      "Zeus Eleva Ajul (Ayios Nikolaos)": {
+        "history_max": 14059.0,
+        "premium_peak": 14059.0
+      },
+      "Aldemar Olympian Village": {
+        "history_max": 11679.0,
+        "premium_peak": null
+      },
+      "Alexandra Elegance (Potos)": {
+        "history_max": 17757.0,
+        "premium_peak": 17757.0
+      },
+      "Atlantica Caldera Palace Resort & Spa (ex Atlantica Sensatori)": {
+        "history_max": 17553.0,
+        "premium_peak": 17553.0
+      },
+      "Zeus Dolce Athens (ex Dolce Attica Riviera)": {
+        "history_max": 16807.0,
+        "premium_peak": 16807.0
+      },
+      "Alia Palace": {
+        "history_max": 19627.0,
+        "premium_peak": 19627.0
+      },
+      "All Senses Nautica Blue Exclusive Resort & Spa (ex Aegean Breeze)": {
+        "history_max": 9661.0,
+        "premium_peak": null
+      },
+      "Zante Park Resort & SPA - BW Premier Collection": {
+        "history_max": 10017.0,
+        "premium_peak": null
+      },
+      "Almyra Village": {
+        "history_max": 9917.0,
+        "premium_peak": null
+      },
+      "Almyros Beach (ex Cyprotel Almyros)": {
+        "history_max": 15120.0,
+        "premium_peak": 15120.0
+      },
+      "Xenios Anastasia Resort & Spa (ex. Anastasia Resort & Spa)": {
+        "history_max": 9554.0,
+        "premium_peak": null
+      },
+      "Amada Colossos Resort (ex Louis Beach)": {
+        "history_max": 15097.0,
+        "premium_peak": 15097.0
+      },
+      "Alexandra Golden Thassos Boutique": {
+        "history_max": 17677.0,
+        "premium_peak": 17677.0
+      },
+      "Atlantica Dreams Resort": {
+        "history_max": 17672.0,
+        "premium_peak": 17672.0
+      },
+      "The Ixian Grand (ex. Sentido Ixian Grand)": {
+        "history_max": 17227.0,
+        "premium_peak": 17227.0
+      },
+      "Mitsis Selection Azure": {
+        "history_max": 18392.0,
+        "premium_peak": 18392.0
+      },
+      "Senseana Sea Side Resort & Spa (ex. Golden Star)": {
+        "history_max": 15744.0,
+        "premium_peak": 15744.0
+      },
+      "Blue Marine Resort & SPA": {
+        "history_max": 12476.0,
+        "premium_peak": 12476.0
+      },
+      "Stella Palace Aqua Park Resort": {
+        "history_max": 15261.0,
+        "premium_peak": 15261.0
+      },
+      "Cabana Blu Hotel & Suites": {
+        "history_max": 13450.0,
+        "premium_peak": 13450.0
+      },
+      "Sensatori Resort Rhodes by Atlantica": {
+        "history_max": 17576.0,
+        "premium_peak": 17576.0
+      },
+      "Blue Lagoon Village": {
+        "history_max": 14230.0,
+        "premium_peak": 14230.0
+      },
+      "Serita Beach": {
+        "history_max": 13459.0,
+        "premium_peak": 13459.0
+      },
+      "Cabana Rossa Boutique Hotel & Suites": {
+        "history_max": 11899.0,
+        "premium_peak": null
+      },
+      "Bella Beach": {
+        "history_max": 12237.0,
+        "premium_peak": 12237.0
+      },
+      "Cactus Royal": {
+        "history_max": 18572.0,
+        "premium_peak": 18572.0
+      },
+      "Azure Resort & Spa (ex. Mediterranee)": {
+        "history_max": 9697.0,
+        "premium_peak": null
+      },
+      "Sitia Beach": {
+        "history_max": 10937.0,
+        "premium_peak": null
+      },
+      "Avra Imperial Beach Resort & Spa": {
+        "history_max": 17829.0,
+        "premium_peak": 17829.0
+      },
+      "Sea Coast Halkidiki": {
+        "history_max": 17198.0,
+        "premium_peak": 17198.0
+      },
+      "Blue Sea Beach (Stalida)": {
+        "history_max": 13959.0,
+        "premium_peak": 13959.0
+      },
+      "Atlantica Holiday Village Rhodes": {
+        "history_max": 16317.0,
+        "premium_peak": 16317.0
+      },
+      "Atrium Palace Thalasso Spa & Villas": {
+        "history_max": 19893.0,
+        "premium_peak": 19893.0
+      },
+      "Santa Marina Pearl": {
+        "history_max": 12637.0,
+        "premium_peak": 12637.0
+      },
+      "Costa Lindia Blue Star": {
+        "history_max": 12441.0,
+        "premium_peak": 12441.0
+      },
+      "Atlantica Ocean Beach Resort (ex. Creta Princess by Atlantica)": {
+        "history_max": 19886.0,
+        "premium_peak": 19886.0
+      },
+      "Solimar Aquamarine": {
+        "history_max": 10857.0,
+        "premium_peak": null
+      },
+      "Costa Lindia Beach": {
+        "history_max": 13115.0,
+        "premium_peak": 13115.0
+      }
+    }
+  }
 }

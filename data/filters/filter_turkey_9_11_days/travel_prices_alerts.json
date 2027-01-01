@@ -1,8 +1,35 @@
 {
   "version": 2,
-  "alerts": [],
+  "alerts": [
+    {
+      "hotel_name": "Viking Star",
+      "duration_bucket": "",
+      "old_price": 9007.0,
+      "new_price": 7593.0,
+      "price_change": -1414.0,
+      "price_change_pct": -15.69890085489064,
+      "timestamp": "2027-01-01 22:51:08.997098+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-01T22:51:30.666802+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Viking Star_2027-01-01_22-51_-15.7"
+    },
+    {
+      "hotel_name": "Sural Resort",
+      "duration_bucket": "",
+      "old_price": 5714.0,
+      "new_price": 6244.0,
+      "price_change": 530.0,
+      "price_change_pct": 9.27546377318866,
+      "timestamp": "2027-01-01 22:51:08.997098+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-01T22:51:30.666826+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sural Resort_2027-01-01_22-51_+9.3"
+    }
+  ],
   "meta": {
-    "last_processed_run": "2027-01-01T08:17:52.185241+00:00",
+    "last_processed_run": "2027-01-01T22:51:08.997098+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 11612.0,
@@ -141,8 +168,8 @@
         "premium_peak": null
       },
       "Nirvana Cosmopolitan (ex Kervansaray Lara)": {
-        "history_max": 12457.0,
-        "premium_peak": 12457.0
+        "history_max": 12497.0,
+        "premium_peak": 12497.0
       },
       "Sherwood Exclusive Lara (ex Sherwood Breezes)": {
         "history_max": 7680.0,
@@ -157,7 +184,7 @@
         "premium_peak": 10529.0
       },
       "Sural Resort": {
-        "history_max": 5859.0,
+        "history_max": 6244.0,
         "premium_peak": null
       },
       "Gloria Verde Resort": {
@@ -273,7 +300,7 @@
         "premium_peak": null
       },
       "Ducale Lara": {
-        "history_max": 8986.0,
+        "history_max": 9364.0,
         "premium_peak": null
       },
       "Susesi Luxury Resort": {

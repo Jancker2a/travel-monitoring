@@ -26,13 +26,39 @@
       "created_at": "2027-01-01T08:17:00.897361+00:00",
       "threshold_percent": 8.0,
       "unique_key": "ZEUS WYNDHAM GRAND ATHENS_2027-01-01_08-16_zone_out_gone"
+    },
+    {
+      "hotel_name": "NLH Fix",
+      "duration_bucket": "",
+      "old_price": 6147.0,
+      "new_price": 7227.0,
+      "price_change": 1080.0,
+      "price_change_pct": 17.569546120058565,
+      "timestamp": "2027-01-01 22:49:56.477168+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-01T22:50:11.733523+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "NLH Fix_2027-01-01_22-49_+17.6"
+    },
+    {
+      "hotel_name": "Zeus Wyndham Athens Grand",
+      "duration_bucket": "",
+      "old_price": 7917.0,
+      "new_price": 7917.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-01 22:49:56.477168+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-01T22:50:11.733549+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Zeus Wyndham Athens Grand_2027-01-01_22-49_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2027-01-01T08:16:42.491555+00:00",
+    "last_processed_run": "2027-01-01T22:49:56.477168+00:00",
     "premium_state": {
       "Adia Aluma Athens Curio Collection by H": {
-        "history_max": 7360.0,
+        "history_max": 7539.0,
         "premium_peak": null
       },
       "Life Gallery Athens Hotel": {
@@ -40,7 +66,7 @@
         "premium_peak": null
       },
       "Vanoro Hotel": {
-        "history_max": 7154.0,
+        "history_max": 7296.0,
         "premium_peak": null
       },
       "ZEUS ESSENCE WYNDHAM ATHENS RESIDENCE": {
@@ -48,11 +74,11 @@
         "premium_peak": null
       },
       "ZEUS WYNDHAM GRAND ATHENS": {
-        "history_max": 7727.0,
+        "history_max": 7997.0,
         "premium_peak": null
       },
       "NLH Fix": {
-        "history_max": 6147.0,
+        "history_max": 7227.0,
         "premium_peak": null
       },
       "Zeus Essence Wyndham Athens Residence": {

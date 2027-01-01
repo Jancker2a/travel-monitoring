@@ -159,6 +159,26 @@
       "hotel_count": 6,
       "hotel_delta": 0,
       "hot_score": 82
+    },
+    {
+      "event_time": "2027-01-01T22:45:57+0000",
+      "departure_key": "turcja|side|2027-01-23|2027-02-06|14|Katowice|",
+      "event_type": "mass_price_drop",
+      "severity": "medium",
+      "country": "turcja",
+      "region": "side",
+      "departure_date": "2027-01-23",
+      "return_date": "2027-02-06",
+      "nights": 14,
+      "days_to_departure": 22,
+      "old_min_price": "",
+      "new_min_price": 3832.0,
+      "min_drop_pct": -2.15,
+      "p10_drop_pct": -9.18,
+      "median_drop_pct": -1.57,
+      "hotel_count": 18,
+      "hotel_delta": 5,
+      "hot_score": 0
     }
   ]
 }
