@@ -572,10 +572,49 @@
       "created_at": "2027-01-02T11:35:42.298648+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Voyage Kundu_2027-01-02_11-35_zone_out_gone"
+    },
+    {
+      "hotel_name": "Akra Kemer (ex. Kemer Barut Collection)",
+      "duration_bucket": "",
+      "old_price": 12490.0,
+      "new_price": 17528.0,
+      "price_change": 5038.0,
+      "price_change_pct": 40.33626901521217,
+      "timestamp": "2027-01-02 18:25:56.260157+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-02T18:26:11.892169+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Akra Kemer (ex. Kemer Barut Collection)_2027-01-02_18-25_+40.3"
+    },
+    {
+      "hotel_name": "Mardan Palace",
+      "duration_bucket": "",
+      "old_price": 17197.0,
+      "new_price": 17197.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 18:25:56.260157+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T18:26:11.892207+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Mardan Palace_2027-01-02_18-25_zone_out_gone"
+    },
+    {
+      "hotel_name": "Pine Beach Belek (ex. Maritim Pine Beach Resort)",
+      "duration_bucket": "",
+      "old_price": 11178.0,
+      "new_price": 11178.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 18:25:56.260157+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T18:26:11.892218+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pine Beach Belek (ex. Maritim Pine Beach Resort)_2027-01-02_18-25_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2027-01-02T11:35:24.902917+00:00",
+    "last_processed_run": "2027-01-02T18:25:56.260157+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16542.0,
@@ -774,7 +813,7 @@
         "premium_peak": null
       },
       "Akra Kemer (ex. Kemer Barut Collection)": {
-        "history_max": 13420.0,
+        "history_max": 17528.0,
         "premium_peak": null
       },
       "Trendy Lara": {

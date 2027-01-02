@@ -572,10 +572,114 @@
       "created_at": "2027-01-02T11:29:36.147688+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Xanadu Makadi Bay_2027-01-02_11-28_zone_out_gone"
+    },
+    {
+      "hotel_name": "Cooee Prima Life Makadi Bay",
+      "duration_bucket": "",
+      "old_price": 5529.0,
+      "new_price": 6129.0,
+      "price_change": 600.0,
+      "price_change_pct": 10.851871947911015,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-02T18:22:58.906026+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Cooee Prima Life Makadi Bay_2027-01-02_18-21_+10.9"
+    },
+    {
+      "hotel_name": "Blend Club Aqua Resort (ex. Golden Five Club)",
+      "duration_bucket": "",
+      "old_price": 3999.0,
+      "new_price": 6366.0,
+      "price_change": 2367.0,
+      "price_change_pct": 59.18979744936234,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-02T18:22:58.906054+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Blend Club Aqua Resort (ex. Golden Five Club)_2027-01-02_18-21_+59.2"
+    },
+    {
+      "hotel_name": "Charmillion Sea Life Resort",
+      "duration_bucket": "",
+      "old_price": 5762.0,
+      "new_price": 5253.0,
+      "price_change": -509.0,
+      "price_change_pct": -8.833738285317597,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T18:22:58.906063+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Charmillion Sea Life Resort_2027-01-02_18-21_-8.8"
+    },
+    {
+      "hotel_name": "Sunny Days El Palacio Resort & SPA",
+      "duration_bucket": "",
+      "old_price": 4379.0,
+      "new_price": 4779.0,
+      "price_change": 400.0,
+      "price_change_pct": 9.134505594884677,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-02T18:22:58.906082+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sunny Days El Palacio Resort & SPA_2027-01-02_18-21_+9.1"
+    },
+    {
+      "hotel_name": "Sentido Naga Bay",
+      "duration_bucket": "",
+      "old_price": 5969.0,
+      "new_price": 6729.0,
+      "price_change": 760.0,
+      "price_change_pct": 12.732450996816889,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-02T18:22:58.906091+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Sentido Naga Bay_2027-01-02_18-21_+12.7"
+    },
+    {
+      "hotel_name": "Amarina Abu Soma Resort",
+      "duration_bucket": "",
+      "old_price": 5639.0,
+      "new_price": 6439.0,
+      "price_change": 800.0,
+      "price_change_pct": 14.186912573151266,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "price_increase",
+      "created_at": "2027-01-02T18:22:58.906103+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Amarina Abu Soma Resort_2027-01-02_18-21_+14.2"
+    },
+    {
+      "hotel_name": "Caves Beach Resort",
+      "duration_bucket": "",
+      "old_price": 5588.0,
+      "new_price": 5588.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T18:22:58.906131+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Caves Beach Resort_2027-01-02_18-21_zone_out_gone"
+    },
+    {
+      "hotel_name": "Pickalbatros Portofino Marsa Alam",
+      "duration_bucket": "",
+      "old_price": 9299.0,
+      "new_price": 9299.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 18:21:54.201347+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T18:22:58.906141+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Pickalbatros Portofino Marsa Alam_2027-01-02_18-21_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2027-01-02T11:28:18.426329+00:00",
+    "last_processed_run": "2027-01-02T18:21:54.201347+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
         "history_max": 4559.0,
@@ -654,7 +758,7 @@
         "premium_peak": null
       },
       "Onatti Beach Resort": {
-        "history_max": 3466.0,
+        "history_max": 3496.0,
         "premium_peak": null
       },
       "Old Vic Sharm Resort": {
@@ -862,7 +966,7 @@
         "premium_peak": null
       },
       "Le Pacha Resort (Hurghada)": {
-        "history_max": 4565.0,
+        "history_max": 4658.0,
         "premium_peak": null
       },
       "Lido Sharm": {
@@ -910,11 +1014,11 @@
         "premium_peak": null
       },
       "Minamark Beach Resort (Hurghada)": {
-        "history_max": 4435.0,
+        "history_max": 4528.0,
         "premium_peak": null
       },
       "Mercure Hurghada": {
-        "history_max": 5957.0,
+        "history_max": 6107.0,
         "premium_peak": null
       },
       "Meraki Resort Hurghada": {
@@ -922,7 +1026,7 @@
         "premium_peak": null
       },
       "Menaville Resort Safaga": {
-        "history_max": 4067.0,
+        "history_max": 4174.0,
         "premium_peak": null
       },
       "Marriott Hurghada Beach Resort": {
@@ -978,7 +1082,7 @@
         "premium_peak": null
       },
       "The Three Corners Equinox Beach Resort": {
-        "history_max": 4475.0,
+        "history_max": 4535.0,
         "premium_peak": null
       },
       "The Cascades Golf Resort Spa & Thalasso (ex Westin Soma Bay)": {
@@ -1006,7 +1110,7 @@
         "premium_peak": null
       },
       "The V Luxury Resort": {
-        "history_max": 6652.0,
+        "history_max": 6772.0,
         "premium_peak": null
       },
       "Swiss Heaven Sharming Inn": {
@@ -1018,7 +1122,7 @@
         "premium_peak": null
       },
       "Sunrise Serano Aqua Park Resort (ex. Riviera Aqua Park)": {
-        "history_max": 5352.0,
+        "history_max": 5502.0,
         "premium_peak": null
       },
       "Sunrise Select Garden Beach Resort & Spa": {
@@ -1082,7 +1186,7 @@
         "premium_peak": null
       },
       "Xanadu Makadi Bay": {
-        "history_max": 9269.0,
+        "history_max": 9376.0,
         "premium_peak": null
       },
       "Xanadu Club Makadi Bay": {
@@ -1110,7 +1214,7 @@
         "premium_peak": null
       },
       "Utopia Beach Club": {
-        "history_max": 6127.0,
+        "history_max": 6177.0,
         "premium_peak": null
       },
       "True Beach Resort": {
@@ -1118,7 +1222,7 @@
         "premium_peak": null
       },
       "Tropitel Sahl Hasheesh": {
-        "history_max": 7596.0,
+        "history_max": 7746.0,
         "premium_peak": null
       },
       "Tropitel Dahab Oasis": {
@@ -1158,7 +1262,7 @@
         "premium_peak": null
       },
       "Sunrise Alora Aqua Park Resort": {
-        "history_max": 5449.0,
+        "history_max": 5599.0,
         "premium_peak": null
       },
       "Sunny Days Palma De Mirette Resort": {
@@ -1170,7 +1274,7 @@
         "premium_peak": null
       },
       "Sentido Naga Bay": {
-        "history_max": 6219.0,
+        "history_max": 6729.0,
         "premium_peak": null
       },
       "Sentido Akassia Beach by Pearl Resorts": {
@@ -1194,7 +1298,7 @@
         "premium_peak": null
       },
       "Royal Star Beach Resort (ex Three Corners)": {
-        "history_max": 4103.0,
+        "history_max": 4191.0,
         "premium_peak": null
       },
       "Royal Regency Club": {
@@ -1258,11 +1362,11 @@
         "premium_peak": null
       },
       "Shams Alam Beach Resort": {
-        "history_max": 4208.0,
+        "history_max": 4268.0,
         "premium_peak": null
       },
       "Sunny Days El Palacio Resort & SPA": {
-        "history_max": 4379.0,
+        "history_max": 4779.0,
         "premium_peak": null
       },
       "Sultan Bey": {
@@ -1270,7 +1374,7 @@
         "premium_peak": null
       },
       "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)": {
-        "history_max": 6316.0,
+        "history_max": 6466.0,
         "premium_peak": null
       },
       "Stella Di Mare Beach & Spa": {
@@ -1286,7 +1390,7 @@
         "premium_peak": null
       },
       "Sphinx Resort": {
-        "history_max": 3635.0,
+        "history_max": 3714.0,
         "premium_peak": null
       },
       "Siva Golden Bay Makadi": {
@@ -1310,7 +1414,7 @@
         "premium_peak": null
       },
       "Sheraton Sharm Resort Villas & Spa": {
-        "history_max": 7745.0,
+        "history_max": 7792.0,
         "premium_peak": null
       },
       "Sheraton Miramar Resort (El Gouna)": {
@@ -1438,7 +1542,7 @@
         "premium_peak": null
       },
       "Amwaj Beach Club Resort (ex. Pickalbatros Beach Club)": {
-        "history_max": 4064.0,
+        "history_max": 4179.0,
         "premium_peak": null
       },
       "El Faraana Reef Resort": {
@@ -1490,7 +1594,7 @@
         "premium_peak": null
       },
       "Beach Safari Nubian Resort": {
-        "history_max": 3250.0,
+        "history_max": 3284.0,
         "premium_peak": null
       },
       "Charmillion Club Aqua Park": {
@@ -1542,7 +1646,7 @@
         "premium_peak": null
       },
       "Cardina Resort by Sunrise": {
-        "history_max": 3666.0,
+        "history_max": 3696.0,
         "premium_peak": null
       },
       "Club Reef (Sharm El Sheikh)": {
@@ -1586,7 +1690,7 @@
         "premium_peak": null
       },
       "Cooee Prima Life Makadi Bay": {
-        "history_max": 5929.0,
+        "history_max": 6129.0,
         "premium_peak": null
       },
       "Blend Club Aqua Resort (ex. Golden Five Club)": {
@@ -1642,11 +1746,11 @@
         "premium_peak": null
       },
       "Amarina Abu Soma Resort": {
-        "history_max": 6039.0,
+        "history_max": 6439.0,
         "premium_peak": null
       },
       "Gravity Hotel & Aquapark Hurghada (ex. Samra Bay Resort)": {
-        "history_max": 5716.0,
+        "history_max": 5866.0,
         "premium_peak": null
       },
       "Gewan Momento Resort & Aqua Park": {
@@ -1674,7 +1778,7 @@
         "premium_peak": null
       },
       "Gemma Resort (ex. Labranda Gemma Premium Resort)": {
-        "history_max": 5622.0,
+        "history_max": 5623.0,
         "premium_peak": null
       },
       "Aldiana Club Naga Bay": {
@@ -1755,6 +1859,10 @@
       },
       "Novotel Sharm Beach": {
         "history_max": 9324.0,
+        "premium_peak": null
+      },
+      "Jaz Belvedere": {
+        "history_max": 9391.0,
         "premium_peak": null
       }
     }
