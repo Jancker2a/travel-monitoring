@@ -78,22 +78,113 @@
       "created_at": "2027-01-02T03:30:56.934531+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Jaz Palmariva Beach_2027-01-02_03-30_zone_out_+4.3"
+    },
+    {
+      "hotel_name": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)",
+      "duration_bucket": "",
+      "old_price": 8948.0,
+      "new_price": 8051.0,
+      "price_change": -897.0,
+      "price_change_pct": -10.024586499776486,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T11:32:39.368654+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Swisstouch Oriental Resort (ex. Hotelux Oriental Coast)_2027-01-02_11-31_-10.0"
+    },
+    {
+      "hotel_name": "Rewaya Majestic Resort",
+      "duration_bucket": "",
+      "old_price": 8707.0,
+      "new_price": 7597.0,
+      "price_change": -1110.0,
+      "price_change_pct": -12.748363385781555,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T11:32:39.368692+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Majestic Resort_2027-01-02_11-31_-12.7"
+    },
+    {
+      "hotel_name": "Rewaya Luxury Resort",
+      "duration_bucket": "",
+      "old_price": 8167.0,
+      "new_price": 6937.0,
+      "price_change": -1230.0,
+      "price_change_pct": -15.060609771029753,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T11:32:39.368705+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Rewaya Luxury Resort_2027-01-02_11-31_-15.1"
+    },
+    {
+      "hotel_name": "V Grand Beach Resort Sahl Hasheesh",
+      "duration_bucket": "",
+      "old_price": 9967.0,
+      "new_price": 8297.0,
+      "price_change": -1670.0,
+      "price_change_pct": -16.755292465134946,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T11:32:39.368719+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "V Grand Beach Resort Sahl Hasheesh_2027-01-02_11-31_-16.8"
+    },
+    {
+      "hotel_name": "Serenity Alpha Beach (ex. Serenity Makadi Beach)",
+      "duration_bucket": "",
+      "old_price": 9747.0,
+      "new_price": 8077.0,
+      "price_change": -1670.0,
+      "price_change_pct": -17.13347696727198,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T11:32:39.368731+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Serenity Alpha Beach (ex. Serenity Makadi Beach)_2027-01-02_11-31_-17.1"
+    },
+    {
+      "hotel_name": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)",
+      "duration_bucket": "",
+      "old_price": 8778.0,
+      "new_price": 11495.0,
+      "price_change": 2717.0,
+      "price_change_pct": 30.952380952380953,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T11:32:39.368755+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "AMC Royal Hotel & Spa (ex. AMC Azur Resort)_2027-01-02_11-31_zone_out_+31.0"
+    },
+    {
+      "hotel_name": "Jaz Palmariva Beach",
+      "duration_bucket": "",
+      "old_price": 10131.0,
+      "new_price": 8797.0,
+      "price_change": -1334.0,
+      "price_change_pct": -13.167505675649,
+      "timestamp": "2027-01-02 11:31:50.476211+00:00",
+      "alert_type": "premium_comeback",
+      "created_at": "2027-01-02T11:32:39.368788+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Jaz Palmariva Beach_2027-01-02_11-31_comeback_13.2"
     }
   ],
   "meta": {
-    "last_processed_run": "2027-01-02T03:30:13.986123+00:00",
+    "last_processed_run": "2027-01-02T11:31:50.476211+00:00",
     "premium_state": {
       "AMC Royal Hotel & Spa (ex. AMC Azur Resort)": {
-        "history_max": 8778.0,
-        "premium_peak": null
+        "history_max": 11495.0,
+        "premium_peak": 11495.0
       },
       "Jaz Grand Marsa (ex Resta Grand Resort)": {
         "history_max": 9267.0,
         "premium_peak": null
       },
       "Sentido Naga Bay": {
-        "history_max": 10331.0,
-        "premium_peak": 10331.0
+        "history_max": 11307.0,
+        "premium_peak": 11307.0
       },
       "Serenity Alma Heights (ex. Serenity Fun City)": {
         "history_max": 10795.0,
@@ -108,20 +199,20 @@
         "premium_peak": 10907.0
       },
       "Jaz Aquamarine Resort": {
-        "history_max": 10837.0,
-        "premium_peak": 10837.0
+        "history_max": 11077.0,
+        "premium_peak": 11077.0
       },
       "Jasmine Palace": {
         "history_max": 9857.0,
         "premium_peak": null
       },
       "Shams Safaga": {
-        "history_max": 9154.0,
+        "history_max": 9304.0,
         "premium_peak": null
       },
       "Imperial Shams Abu Soma Resort": {
-        "history_max": 10284.0,
-        "premium_peak": 10284.0
+        "history_max": 10434.0,
+        "premium_peak": 10434.0
       },
       "Sharm Grand Plaza Resort": {
         "history_max": 9047.0,
@@ -228,8 +319,8 @@
         "premium_peak": null
       },
       "Old Palace Resort": {
-        "history_max": 10617.0,
-        "premium_peak": 10617.0
+        "history_max": 10737.0,
+        "premium_peak": 10737.0
       },
       "Pickalbatros Vita Resort Portofino": {
         "history_max": 9787.0,
@@ -328,8 +419,8 @@
         "premium_peak": null
       },
       "The V Luxury Resort": {
-        "history_max": 11420.0,
-        "premium_peak": 11420.0
+        "history_max": 11527.0,
+        "premium_peak": 11527.0
       },
       "Titanic Palace Resort": {
         "history_max": 9767.0,
@@ -400,8 +491,8 @@
         "premium_peak": null
       },
       "Tropitel Sahl Hasheesh": {
-        "history_max": 11740.0,
-        "premium_peak": 11740.0
+        "history_max": 11800.0,
+        "premium_peak": 11800.0
       },
       "True Beach Resort": {
         "history_max": 11068.0,
@@ -480,8 +571,8 @@
         "premium_peak": 16541.0
       },
       "V Hotel Sharm": {
-        "history_max": 11823.0,
-        "premium_peak": 11823.0
+        "history_max": 11971.0,
+        "premium_peak": 11971.0
       },
       "Pickalbatros Water Valley Resort Neverland": {
         "history_max": 15456.0,
@@ -564,8 +655,8 @@
         "premium_peak": 11387.0
       },
       "Sunrise Montemare Resort": {
-        "history_max": 16887.0,
-        "premium_peak": 16887.0
+        "history_max": 17187.0,
+        "premium_peak": 17187.0
       },
       "Sentido Akassia Beach by Pearl Resorts": {
         "history_max": 14394.0,
@@ -604,8 +695,8 @@
         "premium_peak": 15559.0
       },
       "Creek Hotel and Residences": {
-        "history_max": 11180.0,
-        "premium_peak": 11180.0
+        "history_max": 11330.0,
+        "premium_peak": 11330.0
       },
       "Desert Rose Resort": {
         "history_max": 14621.0,
@@ -628,8 +719,8 @@
         "premium_peak": 11431.0
       },
       "Fantazia Royal Resort": {
-        "history_max": 11817.0,
-        "premium_peak": 11817.0
+        "history_max": 11847.0,
+        "premium_peak": 11847.0
       },
       "Gorgonia Beach": {
         "history_max": 12606.0,
@@ -732,8 +823,8 @@
         "premium_peak": 14743.0
       },
       "Palm Royale Soma Bay": {
-        "history_max": 13405.0,
-        "premium_peak": 13405.0
+        "history_max": 13450.0,
+        "premium_peak": 13450.0
       },
       "Park Regency Resort (ex. Hyatt)": {
         "history_max": 13336.0,
@@ -796,8 +887,8 @@
         "premium_peak": 19547.0
       },
       "Jaz Fanara Resort (ex Iberotel Club Fanara)": {
-        "history_max": 16396.0,
-        "premium_peak": 16396.0
+        "history_max": 18072.0,
+        "premium_peak": 18072.0
       },
       "Jaz Lamaya Resort (ex Iberotel)": {
         "history_max": 13227.0,
@@ -832,12 +923,20 @@
         "premium_peak": 11799.0
       },
       "Jaz Sharm Dreams Resort": {
-        "history_max": 11547.0,
-        "premium_peak": 11547.0
+        "history_max": 12106.0,
+        "premium_peak": 12106.0
       },
       "Jaz Solaya Resort (ex Sol Y Mar Solaya)": {
         "history_max": 13107.0,
         "premium_peak": 13107.0
+      },
+      "Baron Palms": {
+        "history_max": 17668.0,
+        "premium_peak": 17668.0
+      },
+      "Double Tree by Hilton Mangroovy El Gouna Resort": {
+        "history_max": 12277.0,
+        "premium_peak": 12277.0
       }
     }
   }
