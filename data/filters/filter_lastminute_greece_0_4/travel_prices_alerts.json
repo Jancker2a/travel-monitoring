@@ -52,17 +52,56 @@
       "created_at": "2027-01-01T22:51:44.822143+00:00",
       "threshold_percent": 8.0,
       "unique_key": "SpotApart_2027-01-01_22-51_zone_out_gone"
+    },
+    {
+      "hotel_name": "Marina Athens Hotel",
+      "duration_bucket": "",
+      "old_price": 5997.0,
+      "new_price": 5997.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 03:32:38.030968+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T03:32:48.983738+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Marina Athens Hotel_2027-01-02_03-32_zone_out_gone"
+    },
+    {
+      "hotel_name": "Stalis Hotel Athens",
+      "duration_bucket": "",
+      "old_price": 5537.0,
+      "new_price": 5537.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 03:32:38.030968+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T03:32:48.983765+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Stalis Hotel Athens_2027-01-02_03-32_zone_out_gone"
+    },
+    {
+      "hotel_name": "The Alassia Hotel",
+      "duration_bucket": "",
+      "old_price": 6377.0,
+      "new_price": 6377.0,
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "timestamp": "2027-01-02 03:32:38.030968+00:00",
+      "alert_type": "zone_exit",
+      "created_at": "2027-01-02T03:32:48.983776+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "The Alassia Hotel_2027-01-02_03-32_zone_out_gone"
     }
   ],
   "meta": {
-    "last_processed_run": "2027-01-01T22:51:35.051229+00:00",
+    "last_processed_run": "2027-01-02T03:32:38.030968+00:00",
     "premium_state": {
       "Acropolis Select": {
-        "history_max": 4492.0,
+        "history_max": 4514.0,
         "premium_peak": null
       },
       "Apollo Hotel Athens": {
-        "history_max": 4401.0,
+        "history_max": 4423.0,
         "premium_peak": null
       },
       "Evita Asty Hotel": {
@@ -87,6 +126,10 @@
       },
       "The Alassia Hotel": {
         "history_max": 6377.0,
+        "premium_peak": null
+      },
+      "Arion Athens Hotel": {
+        "history_max": 4811.0,
         "premium_peak": null
       }
     }

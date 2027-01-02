@@ -39,10 +39,23 @@
       "created_at": "2027-01-01T22:52:30.828084+00:00",
       "threshold_percent": 8.0,
       "unique_key": "Pine Beach Belek (ex. Maritim Pine Beach Resort)_2027-01-01_22-52_zone_out_gone"
+    },
+    {
+      "hotel_name": "Innvista Belek (ex. Vera Verde)",
+      "duration_bucket": "",
+      "old_price": 12302.0,
+      "new_price": 8811.0,
+      "price_change": -3491.0,
+      "price_change_pct": -28.37749959356202,
+      "timestamp": "2027-01-02 03:33:15.621878+00:00",
+      "alert_type": "price_drop",
+      "created_at": "2027-01-02T03:33:36.119789+00:00",
+      "threshold_percent": 8.0,
+      "unique_key": "Innvista Belek (ex. Vera Verde)_2027-01-02_03-33_-28.4"
     }
   ],
   "meta": {
-    "last_processed_run": "2027-01-01T22:52:13.152498+00:00",
+    "last_processed_run": "2027-01-02T03:33:15.621878+00:00",
     "premium_state": {
       "Acanthus & Cennet Barut Collection": {
         "history_max": 16542.0,
@@ -318,6 +331,18 @@
       },
       "Spice": {
         "history_max": 13167.0,
+        "premium_peak": null
+      },
+      "MegaSaray Club Belek": {
+        "history_max": 12929.0,
+        "premium_peak": null
+      },
+      "Orange Palace": {
+        "history_max": 9582.0,
+        "premium_peak": null
+      },
+      "Orange County Belek": {
+        "history_max": 7905.0,
         "premium_peak": null
       }
     }
